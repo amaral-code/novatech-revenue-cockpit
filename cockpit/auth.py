@@ -1,4 +1,5 @@
 """Login com senha em hash bcrypt e bloqueio depois de 5 erros seguidos."""
+import os
 import threading
 import time
 import tomllib
@@ -19,9 +20,11 @@ _trava = threading.Lock()
 
 
 def carregar_usuarios(secrets: Mapping | None = None) -> dict[str, dict]:
-    """Usa st.secrets["usuarios"] quando existe; senão, os usuários de demonstração."""
+    """Ordem: st.secrets["usuarios"]; a variável COCKPIT_USUARIOS (TOML, no container); os usuários de demonstração."""
     if secrets and "usuarios" in secrets:
         return {k: dict(v) for k, v in secrets["usuarios"].items()}
+    if os.environ.get("COCKPIT_USUARIOS"):
+        return tomllib.loads(os.environ["COCKPIT_USUARIOS"])["usuarios"]
     return tomllib.loads(DEMO.read_text(encoding="utf-8"))["usuarios"]
 
 

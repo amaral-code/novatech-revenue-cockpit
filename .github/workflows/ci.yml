@@ -1,0 +1,61 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest -q -p no:warnings
+      - name: falhas provocadas, nenhuma exceção e nenhum painel quebrado sem aviso
+        run: |
+          python -m experimentos.falhas
+          python -c "
+          import pandas as pd
+          r = pd.read_csv('relatorio/falhas.csv')
+          assert r.excecoes.sum() == 0, 'uma falha de modelo derrubou uma página'
+          n = r[r.cenario == 'normal']
+          assert n.avisos_de_erro.sum() == 0 and n.avisos_de_velho.sum() == 0
+          assert (r[r.cenario != 'normal'].groupby('cenario').avisos_de_erro.sum() + r[r.cenario != 'normal'].groupby('cenario').avisos_de_velho.sum()).min() > 0"
+      - name: tempo de abertura abaixo de 1,5 s no p95
+        run: |
+          python -m experimentos.tempo
+          python -c "
+          import pandas as pd
+          assert pd.read_csv('relatorio/tempo.csv').p95_s.max() < 1.5, 'página lenta'"
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t cockpit .
+      - name: sobe o container e espera o healthcheck
+        run: |
+          docker run -d --name cockpit -p 8501:8501 cockpit
+          for i in $(seq 1 30); do
+            s=$(docker inspect -f '{{.State.Health.Status}}' cockpit)
+            [ "$s" = healthy ] && break
+            sleep 3
+          done
+          docker inspect -f '{{.State.Health.Status}}' cockpit | grep -qx healthy
+          curl -fsS localhost:8501/_stcore/health
+          test "$(docker exec cockpit whoami)" = cockpit
+
+  terraform:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: infra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: terraform fmt -check
+      - run: terraform init -backend=false -input=false
+      - run: terraform validate

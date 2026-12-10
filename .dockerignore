@@ -1,0 +1,14 @@
+.venv
+.git
+.github
+__pycache__
+.pytest_cache
+logs
+infra
+tests
+experimentos
+relatorio
+imagens
+.streamlit/secrets.toml
+docs
+requirements-dev.txt

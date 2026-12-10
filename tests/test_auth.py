@@ -51,3 +51,10 @@ def test_secrets_substituem_os_usuarios_de_demo():
     s = {"usuarios": {"ana": {"nome": "Ana", "papel": "diretoria", "senha_hash": auth.hash_de("s3nha")}}}
     us = auth.carregar_usuarios(s)
     assert set(us) == {"ana"} and auth.entrar("ana", "s3nha", us)[1] == "ok"
+
+
+def test_variavel_de_ambiente_substitui_os_usuarios_de_demo(monkeypatch):
+    h = auth.hash_de("outra")
+    monkeypatch.setenv("COCKPIT_USUARIOS", f'[usuarios.bia]\nnome = "Bia"\npapel = "gerente"\nregiao = "Sul"\nsenha_hash = "{h}"\n')
+    us = auth.carregar_usuarios()
+    assert set(us) == {"bia"} and auth.entrar("bia", "outra", us)[0].regiao == "Sul"
