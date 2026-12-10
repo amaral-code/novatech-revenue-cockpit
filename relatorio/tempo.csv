@@ -1,0 +1,13 @@
+papel,pagina,mediana_s,p95_s,max_s
+diretoria,Visão geral,0.174,0.192,0.196
+diretoria,Previsão,0.23,0.575,0.815
+diretoria,Pipeline,0.268,0.399,0.486
+diretoria,Leads quentes,0.141,0.153,0.188
+diretoria,Clientes em risco,0.13,0.143,0.161
+diretoria,Cross-sell,0.137,0.207,0.209
+vendedor,Visão geral,0.185,0.215,0.232
+vendedor,Previsão,0.135,0.146,0.149
+vendedor,Pipeline,0.145,0.16,0.187
+vendedor,Leads quentes,0.146,0.161,0.182
+vendedor,Clientes em risco,0.133,0.17,0.181
+vendedor,Cross-sell,0.13,0.146,0.165
