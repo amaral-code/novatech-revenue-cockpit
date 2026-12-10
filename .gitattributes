@@ -1,3 +1,5 @@
 # o relatório é comparado com o que o código gera: mesmo fim de linha em qualquer clone
 * text=auto eol=lf
 *.png binary
+
+dados/modelos/*.csv -text
