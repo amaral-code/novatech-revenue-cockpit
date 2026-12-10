@@ -43,3 +43,11 @@ O pipeline e os donos de cada conta e de cada lead vêm do gerador (projeto 01),
 - **Streamlit Community Cloud,** a partir deste repositório, com os usuários de demonstração nos secrets do app. É de graça e não pede cartão.
 - **Dockerfile** com healthcheck, construído e testado no CI.
 - **Terraform para AWS App Runner,** validado no CI e **não aplicado**: a conta AWS da série não tem cartão.
+
+## Desvios
+
+1. **Pergunta 3, "leads sem dono".** Os 697 leads abertos têm dono no gerador, então "sem dono" daria sempre 0. O card mostra os leads quentes e quantos estão **parados** há mais de 60 dias (21 de 89).
+2. **Falha "coluna renomeada" e "valor alterado".** No experimento, os dois são barrados pelo hash, antes de o app olhar as colunas. A checagem de colunas e de faixas é testada à parte, com o hash recalculado (`tests/test_contratos.py`), para provar que ela também segura o erro.
+3. **Achado do experimento de falhas, corrigido.** Com o arquivo do score estragado, a visão geral mostrava **"Leads quentes: 0"** em vez de avisar. O commit `4d88885` registra o achado; o seguinte troca o card por um aviso e acrescenta um teste. Depois disso, nenhum dos 7 cenários mostra número falso.
+4. **Usuários por variável de ambiente.** O protocolo previa só `st.secrets`. O Streamlit não lê secrets do ambiente, e no container eles chegam pelo Secrets Manager. Por isso o app aceita também `COCKPIT_USUARIOS`, no mesmo formato.
+5. **O tempo medido é o do servidor.** O AppTest roda o script inteiro, mas não mede a rede nem a renderização no navegador. No uso real, a tela demora mais do que os 0,58 s do pior p95.
