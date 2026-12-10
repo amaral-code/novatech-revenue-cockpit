@@ -129,9 +129,10 @@ def visao_geral(u: Usuario, filtro: Filtro = Filtro(), hoje: date | None = None)
                            "meses": list(rec.mes)}
     op = aplicar_escopo(oportunidades(), u, filtro)
     out["pipeline"] = {"aberto": op.amount.sum(), "ponderado": op.ponderado.sum(), "n": len(op)}
-    ld = aplicar_escopo(leads(cg["leads"]), u, filtro)
-    quentes = ld[ld.faixa == "Quente"]
-    out["leads"] = {"quentes": len(quentes), "parados": int(quentes.parado.sum()), "abertos": len(ld)}
+    if cg["leads"].ok:  # sem o score, "0 leads quentes" seria um número falso: o card vira aviso
+        ld = aplicar_escopo(leads(cg["leads"]), u, filtro)
+        quentes = ld[ld.faixa == "Quente"]
+        out["leads"] = {"quentes": len(quentes), "parados": int(quentes.parado.sum()), "abertos": len(ld)}
     rk = aplicar_escopo(risco(cg["churn"]), u, filtro)
     if not rk.empty:
         contatar = rk[rk.Contatar == "sim"]
@@ -149,9 +150,12 @@ def atencao(u: Usuario, filtro: Filtro = Filtro(), hoje: date | None = None) -> 
     cg = cargas(hoje)
     base = aplicar_escopo(reps(), u, filtro)[["rep_id", "vendedor", "regiao"]].set_index("rep_id")
     base["pipeline_ponderado"] = aplicar_escopo(oportunidades(), u, filtro).groupby("rep_id").ponderado.sum()
-    ld = aplicar_escopo(leads(cg["leads"]), u, filtro)
-    base["quentes_parados"] = ld[(ld.faixa == "Quente") & ld.parado].groupby("rep_id").size()
+    ordem = ["pipeline_ponderado"]
+    if cg["leads"].ok:
+        ld = aplicar_escopo(leads(cg["leads"]), u, filtro)
+        base["quentes_parados"] = ld[(ld.faixa == "Quente") & ld.parado].groupby("rep_id").size()
+        ordem = ["quentes_parados", *ordem]
     rk = aplicar_escopo(risco(cg["churn"]), u, filtro)
     if not rk.empty:
         base["mrr_em_risco"] = rk[rk.Contatar == "sim"].groupby("rep_id").MRR.sum()
-    return base.fillna(0).round(0).sort_values(["quentes_parados", "pipeline_ponderado"], ascending=[False, True]).reset_index()
+    return base.fillna(0).round(0).sort_values(ordem, ascending=[False] * (len(ordem) - 1) + [True]).reset_index()

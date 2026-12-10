@@ -11,7 +11,7 @@ previsão ausente,Pipeline,0,0,0,0,1,
 previsão ausente,Leads quentes,0,0,0,0,1,
 previsão ausente,Clientes em risco,0,0,0,0,1,
 previsão ausente,Cross-sell,0,0,0,0,1,
-coluna do score renomeada,Visão geral,0,1,0,5,1,Painel indisponível: o arquivo não é o da release v1
+coluna do score renomeada,Visão geral,0,2,0,4,1,Score dos leads indisponível; Painel indisponível: o arquivo não é o da release v1
 coluna do score renomeada,Previsão,0,0,0,0,1,
 coluna do score renomeada,Pipeline,0,0,0,0,1,
 coluna do score renomeada,Leads quentes,0,1,0,0,1,Painel indisponível: o arquivo não é o da release v1
@@ -29,7 +29,7 @@ cross-sell truncado no meio,Pipeline,0,0,0,0,1,
 cross-sell truncado no meio,Leads quentes,0,0,0,0,1,
 cross-sell truncado no meio,Clientes em risco,0,0,0,0,1,
 cross-sell truncado no meio,Cross-sell,0,1,0,0,0,Painel indisponível: o arquivo não é o da release v1
-os 4 ausentes,Visão geral,0,7,0,2,1,Previsão indisponível; Lista de churn indisponível; Ofertas indisponíveis; Painel indisponível: arquivo proximo_trimestr
+os 4 ausentes,Visão geral,0,8,0,1,1,Previsão indisponível; Score dos leads indisponível; Lista de churn indisponível; Ofertas indisponíveis; Painel indispon
 os 4 ausentes,Previsão,0,1,0,0,0,Painel indisponível: arquivo proximo_trimestre
 os 4 ausentes,Pipeline,0,0,0,0,1,
 os 4 ausentes,Leads quentes,0,1,0,0,1,Painel indisponível: arquivo score_dos_leads

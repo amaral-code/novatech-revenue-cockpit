@@ -53,9 +53,12 @@ def visao_geral() -> None:
     pp = v["pipeline"]
     c2.metric("Pipeline aberto", mil(pp["aberto"]), help="Oportunidades abertas no escopo")
     c2.caption(f"{mil(pp['ponderado'])} pela taxa histórica de cada etapa · {pp['n']} oportunidades")
-    ld = v["leads"]
-    c3.metric("Leads quentes", ld["quentes"], help="Faixa Quente do lead scoring (projeto 14)")
-    c3.caption(f"{ld['parados']} parados há mais de {D.PARADO_DIAS} dias")
+    if "leads" in v:
+        ld = v["leads"]
+        c3.metric("Leads quentes", ld["quentes"], help="Faixa Quente do lead scoring (projeto 14)")
+        c3.caption(f"{ld['parados']} parados há mais de {D.PARADO_DIAS} dias")
+    else:
+        c3.error("Score dos leads indisponível")
     c4, c5, _ = st.columns(3)
     if "risco" in v:
         r = v["risco"]

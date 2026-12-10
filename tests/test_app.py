@@ -59,3 +59,17 @@ def test_id_de_outro_vendedor_na_url_nao_abre_nada():
     assert not at.exception
     assert at.session_state["filtro"].reps == ("REP-000001",)
     assert [m.value for m in at.metric][1:3] == ["R$ 0 mil", "0"]
+
+
+def test_sem_o_score_a_visao_geral_avisa_em_vez_de_mostrar_zero(tmp_path, monkeypatch):
+    import shutil
+
+    from cockpit.contratos import FONTES, PASTA
+    for f in FONTES.values():
+        if f.nome != "leads":
+            shutil.copy(PASTA / f.arquivo, tmp_path)
+    monkeypatch.setenv("COCKPIT_MODELOS", str(tmp_path))
+    at = pagina("Visão geral", USUARIOS["diretoria"])
+    assert not at.exception
+    assert "Leads quentes" not in [m.label for m in at.metric]
+    assert any("Score dos leads indisponível" in e.value for e in at.error)
