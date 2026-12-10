@@ -1,0 +1,43 @@
+cenario,pagina,excecoes,avisos_de_erro,avisos_de_velho,numeros,tabelas,motivo
+normal,Visão geral,0,0,0,5,1,
+normal,Previsão,0,0,0,0,1,
+normal,Pipeline,0,0,0,0,1,
+normal,Leads quentes,0,0,0,0,1,
+normal,Clientes em risco,0,0,0,0,1,
+normal,Cross-sell,0,0,0,0,1,
+previsão ausente,Visão geral,0,2,0,4,1,Previsão indisponível; Painel indisponível: arquivo proximo_trimestre
+previsão ausente,Previsão,0,1,0,0,0,Painel indisponível: arquivo proximo_trimestre
+previsão ausente,Pipeline,0,0,0,0,1,
+previsão ausente,Leads quentes,0,0,0,0,1,
+previsão ausente,Clientes em risco,0,0,0,0,1,
+previsão ausente,Cross-sell,0,0,0,0,1,
+coluna do score renomeada,Visão geral,0,1,0,5,1,Painel indisponível: o arquivo não é o da release v1
+coluna do score renomeada,Previsão,0,0,0,0,1,
+coluna do score renomeada,Pipeline,0,0,0,0,1,
+coluna do score renomeada,Leads quentes,0,1,0,0,1,Painel indisponível: o arquivo não é o da release v1
+coluna do score renomeada,Clientes em risco,0,0,0,0,1,
+coluna do score renomeada,Cross-sell,0,0,0,0,1,
+uma chance de churn alterada,Visão geral,0,2,0,4,1,Lista de churn indisponível; Painel indisponível: o arquivo não é o da release v1
+uma chance de churn alterada,Previsão,0,0,0,0,1,
+uma chance de churn alterada,Pipeline,0,0,0,0,1,
+uma chance de churn alterada,Leads quentes,0,0,0,0,1,
+uma chance de churn alterada,Clientes em risco,0,1,0,0,0,Painel indisponível: o arquivo não é o da release v1
+uma chance de churn alterada,Cross-sell,0,0,0,0,1,
+cross-sell truncado no meio,Visão geral,0,2,0,4,1,Ofertas indisponíveis; Painel indisponível: o arquivo não é o da release v1
+cross-sell truncado no meio,Previsão,0,0,0,0,1,
+cross-sell truncado no meio,Pipeline,0,0,0,0,1,
+cross-sell truncado no meio,Leads quentes,0,0,0,0,1,
+cross-sell truncado no meio,Clientes em risco,0,0,0,0,1,
+cross-sell truncado no meio,Cross-sell,0,1,0,0,0,Painel indisponível: o arquivo não é o da release v1
+os 4 ausentes,Visão geral,0,7,0,2,1,Previsão indisponível; Lista de churn indisponível; Ofertas indisponíveis; Painel indisponível: arquivo proximo_trimestr
+os 4 ausentes,Previsão,0,1,0,0,0,Painel indisponível: arquivo proximo_trimestre
+os 4 ausentes,Pipeline,0,0,0,0,1,
+os 4 ausentes,Leads quentes,0,1,0,0,1,Painel indisponível: arquivo score_dos_leads
+os 4 ausentes,Clientes em risco,0,1,0,0,0,Painel indisponível: arquivo lista_de_retencao
+os 4 ausentes,Cross-sell,0,1,0,0,0,Painel indisponível: arquivo ofertas_por_cliente
+60 dias sem release nova,Visão geral,0,0,4,5,1,
+60 dias sem release nova,Previsão,0,0,1,0,1,
+60 dias sem release nova,Pipeline,0,0,0,0,1,
+60 dias sem release nova,Leads quentes,0,0,1,0,1,
+60 dias sem release nova,Clientes em risco,0,0,1,0,1,
+60 dias sem release nova,Cross-sell,0,0,1,0,1,
