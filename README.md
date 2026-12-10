@@ -71,7 +71,7 @@ A taxa histórica de cada etapa foi medida nas oportunidades fechadas que passar
 | os 4 ausentes | 0 | 5 | 1 (pipeline, que vem do CRM) |
 | 60 dias sem release nova | 0 | 5 com selo amarelo | 5 de 5 |
 
-**O experimento achou um erro.** Na primeira rodada, sem o arquivo do score, a visão geral mostrava **"Leads quentes: 0"** em vez de avisar. Um zero falso é pior do que um painel vazio. O commit [`4d88885`](https://github.com/amaral-code/novatech-revenue-cockpit/commit/4d88885) registra o achado; o seguinte troca o card por um aviso e acrescenta um teste.
+**O experimento achou um erro.** Na primeira rodada, sem o arquivo do score, a visão geral mostrava **"Leads quentes: 0"** em vez de avisar. Um zero falso é pior do que um painel vazio. O commit [`eba08be`](https://github.com/amaral-code/novatech-revenue-cockpit/commit/eba08be) registra o achado; o seguinte troca o card por um aviso e acrescenta um teste.
 
 ## Limites
 
@@ -157,7 +157,7 @@ There are 65 tests in CI.
 Seven scenarios were run: a missing file, a renamed column, an altered value, a truncated file, all four files missing, and a release 60 days old.
 
 - **0 exceptions.** The affected panels show a warning, and the others keep working.
-- **The first run found a bug.** Without the lead-score file, the overview showed "Hot leads: 0" instead of a warning. It was fixed and is now covered by a test (see commit `4d88885` and the one after it).
+- **The first run found a bug.** Without the lead-score file, the overview showed "Hot leads: 0" instead of a warning. It was fixed and is now covered by a test (see commit `eba08be` and the one after it).
 
 ### Limits
 
