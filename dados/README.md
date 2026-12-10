@@ -1,0 +1,2 @@
+- `modelos/`: os 4 arquivos das releases v1.0.0, iguais byte a byte aos publicados (o hash de cada um está em `cockpit/contratos.py`).
+- `crm/`: oportunidades abertas, contas, leads abertos e vendedores do [gerador](https://github.com/amaral-code/novatech-data-generator) (commit `c2c5a84`), sem nome de contato, e-mail nem telefone. São gerados por `python -m cockpit.crm <pasta do gerador>`. A data de referência é 30/11/2026, o último dia do gerador.

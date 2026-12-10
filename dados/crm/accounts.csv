@@ -1,0 +1,1654 @@
+account_id,name,industry,company_size,state,owner_rep_id
+ACC-000001,da Rocha da Cunha - ME,Serviços Financeiros,51-200,RO,REP-000004
+ACC-000002,da Paz,Serviços Financeiros,11-50,BA,REP-000009
+ACC-000003,Ribeiro Ferreira S.A.,Indústria,201-1000,SC,REP-000004
+ACC-000004,Nogueira,Indústria,1000+,TO,REP-000011
+ACC-000005,Rocha Sales - ME,Serviços Financeiros,11-50,SC,REP-000005
+ACC-000006,da Cruz S/A,Educação,11-50,PI,REP-000004
+ACC-000007,Lima,Serviços Financeiros,51-200,CE,REP-000005
+ACC-000008,Borges,Serviços Financeiros,201-1000,PR,REP-000004
+ACC-000009,Macedo Caldeira e Filhos,Serviços Financeiros,11-50,AP,REP-000008
+ACC-000010,Nascimento Lima - ME,Saúde,51-200,MG,REP-000003
+ACC-000011,Pimenta S/A,Logística,51-200,AC,REP-000011
+ACC-000012,Mendes S.A.,Agronegócio,51-200,SC,REP-000013
+ACC-000013,Rezende,Saúde,51-200,RS,REP-000011
+ACC-000014,Nascimento Montenegro - ME,Agronegócio,1000+,MS,REP-000007
+ACC-000015,Fonseca,Saúde,201-1000,RN,REP-000012
+ACC-000016,Pimenta e Filhos,Agronegócio,201-1000,AL,REP-000011
+ACC-000017,Macedo,Agronegócio,11-50,MS,REP-000011
+ACC-000018,Machado Fogaça - ME,Serviços Financeiros,11-50,PI,REP-000005
+ACC-000019,Pacheco S.A.,Indústria,201-1000,AL,REP-000013
+ACC-000020,Vargas - ME,Educação,1000+,RJ,REP-000005
+ACC-000021,da Rosa,Serviços Financeiros,1-10,PA,REP-000009
+ACC-000022,Cunha e Filhos,Indústria,51-200,RJ,REP-000015
+ACC-000023,Ribeiro,Serviços Financeiros,1000+,ES,REP-000006
+ACC-000024,Alves,Educação,51-200,GO,REP-000013
+ACC-000025,Almeida,Serviços Financeiros,1000+,SP,REP-000002
+ACC-000026,da Cruz,Educação,11-50,ES,REP-000003
+ACC-000027,Mendes Almeida e Filhos,Varejo,11-50,CE,REP-000014
+ACC-000028,Jesus Cardoso - EI,Logística,51-200,RJ,REP-000008
+ACC-000029,Sousa Câmara S.A.,Indústria,11-50,DF,REP-000004
+ACC-000030,Gonçalves,Educação,201-1000,GO,REP-000009
+ACC-000031,Borges e Filhos,Serviços Financeiros,51-200,SE,REP-000006
+ACC-000032,Oliveira - EI,Saúde,1-10,MA,REP-000001
+ACC-000033,Brito,Indústria,51-200,RR,REP-000008
+ACC-000034,Martins Nascimento - EI,Varejo,1-10,DF,REP-000014
+ACC-000035,Montenegro e Filhos,Agronegócio,201-1000,DF,REP-000004
+ACC-000036,Moura,Serviços Financeiros,11-50,PI,REP-000001
+ACC-000037,Almeida,Agronegócio,51-200,SC,REP-000004
+ACC-000038,Fonseca,Varejo,51-200,PE,REP-000008
+ACC-000039,Pimenta,Agronegócio,201-1000,MG,REP-000012
+ACC-000040,Alves,Educação,11-50,MT,REP-000006
+ACC-000041,Moreira Rodrigues Ltda.,Indústria,201-1000,PI,REP-000008
+ACC-000042,Nogueira,Serviços Financeiros,51-200,MA,REP-000013
+ACC-000043,Carvalho,Logística,201-1000,CE,REP-000011
+ACC-000044,Moura,Educação,11-50,PB,REP-000001
+ACC-000045,Souza Sales S/A,Serviços Financeiros,1-10,SC,REP-000013
+ACC-000046,Novais,Saúde,11-50,PE,REP-000009
+ACC-000047,Azevedo,Logística,11-50,PA,REP-000005
+ACC-000048,Porto,Indústria,201-1000,CE,REP-000008
+ACC-000049,das Neves,Logística,51-200,MT,REP-000005
+ACC-000050,Brito Ltda.,Serviços Financeiros,51-200,SC,REP-000006
+ACC-000051,Rocha,Indústria,11-50,BA,REP-000005
+ACC-000052,Teixeira Almeida Ltda.,Saúde,51-200,DF,REP-000007
+ACC-000053,Cavalcante,Tecnologia,51-200,RO,REP-000007
+ACC-000054,Andrade,Saúde,201-1000,DF,REP-000006
+ACC-000055,da Mata S/A,Varejo,1-10,PA,REP-000005
+ACC-000056,Aragão Cassiano - ME,Tecnologia,201-1000,AM,REP-000014
+ACC-000057,Caldeira - EI,Agronegócio,11-50,MA,REP-000007
+ACC-000058,Peixoto,Logística,51-200,RO,REP-000001
+ACC-000059,Pacheco da Cunha - EI,Saúde,51-200,RS,REP-000001
+ACC-000060,Jesus,Saúde,11-50,RR,REP-000011
+ACC-000061,da Costa - ME,Logística,51-200,MG,REP-000009
+ACC-000062,Oliveira S/A,Saúde,51-200,ES,REP-000004
+ACC-000063,Cardoso - ME,Tecnologia,11-50,BA,REP-000014
+ACC-000064,Pereira S/A,Tecnologia,1-10,AM,REP-000007
+ACC-000065,Ferreira Martins S.A.,Agronegócio,51-200,PI,REP-000011
+ACC-000066,Macedo Sales - EI,Indústria,11-50,PA,REP-000005
+ACC-000067,Moraes e Filhos,Saúde,201-1000,MA,REP-000008
+ACC-000068,Nogueira - EI,Serviços Financeiros,201-1000,MS,REP-000007
+ACC-000069,Dias,Varejo,1-10,MS,REP-000010
+ACC-000070,Porto Mendonça - ME,Educação,11-50,DF,REP-000012
+ACC-000071,Souza,Saúde,11-50,TO,REP-000005
+ACC-000072,Jesus - EI,Serviços Financeiros,11-50,PA,REP-000005
+ACC-000073,Pacheco,Agronegócio,1-10,RS,REP-000011
+ACC-000074,Teixeira S/A,Varejo,201-1000,SE,REP-000015
+ACC-000075,Mendonça,Logística,201-1000,ES,REP-000013
+ACC-000076,Porto,Serviços Financeiros,11-50,DF,REP-000002
+ACC-000077,Sampaio - ME,Educação,201-1000,PI,REP-000004
+ACC-000078,Vargas,Serviços Financeiros,1000+,AL,REP-000002
+ACC-000079,Vasconcelos Ltda.,Tecnologia,201-1000,SC,REP-000013
+ACC-000080,Souza Cardoso - EI,Agronegócio,1-10,BA,REP-000012
+ACC-000081,Santos Ltda.,Varejo,51-200,AM,REP-000015
+ACC-000082,Montenegro,Logística,51-200,AP,REP-000003
+ACC-000083,Azevedo,Varejo,1-10,AM,REP-000012
+ACC-000084,Ramos Ltda.,Agronegócio,11-50,AC,REP-000006
+ACC-000085,Freitas - ME,Agronegócio,51-200,ES,REP-000009
+ACC-000086,da Conceição Lopes S/A,Agronegócio,1-10,RR,REP-000007
+ACC-000087,Guerra Cavalcante Ltda.,Agronegócio,1000+,AP,REP-000011
+ACC-000088,da Mota,Logística,11-50,AC,REP-000011
+ACC-000089,Costa,Serviços Financeiros,1-10,AM,REP-000012
+ACC-000090,Abreu - ME,Logística,51-200,MA,REP-000002
+ACC-000091,da Mota S.A.,Varejo,51-200,AL,REP-000007
+ACC-000092,Garcia Rios S/A,Logística,201-1000,DF,REP-000003
+ACC-000093,Rodrigues Fogaça Ltda.,Educação,11-50,PB,REP-000007
+ACC-000094,Vasconcelos Azevedo - EI,Tecnologia,11-50,DF,REP-000012
+ACC-000095,Pimenta,Varejo,11-50,MS,REP-000005
+ACC-000096,da Cunha Montenegro e Filhos,Indústria,201-1000,MG,REP-000008
+ACC-000097,Barbosa,Tecnologia,1-10,MS,REP-000003
+ACC-000098,da Costa,Tecnologia,201-1000,SC,REP-000003
+ACC-000099,Lima,Tecnologia,11-50,SP,REP-000001
+ACC-000100,Peixoto,Logística,201-1000,SC,REP-000002
+ACC-000101,Siqueira,Educação,11-50,AP,REP-000002
+ACC-000102,Oliveira Rios - EI,Tecnologia,11-50,BA,REP-000002
+ACC-000103,Casa Grande,Educação,11-50,PB,REP-000015
+ACC-000104,Albuquerque S.A.,Agronegócio,1-10,MT,REP-000003
+ACC-000105,Silva,Varejo,1-10,PB,REP-000011
+ACC-000106,Garcia - EI,Agronegócio,1-10,PE,REP-000007
+ACC-000107,Nascimento Barbosa - EI,Logística,1000+,MG,REP-000010
+ACC-000108,Fonseca,Logística,51-200,SC,REP-000001
+ACC-000109,Fernandes - ME,Logística,51-200,AL,REP-000001
+ACC-000110,Silva,Varejo,1-10,RR,REP-000010
+ACC-000111,Costela Martins S.A.,Serviços Financeiros,11-50,ES,REP-000014
+ACC-000112,Gonçalves,Logística,1-10,MS,REP-000001
+ACC-000113,Sousa Oliveira S/A,Tecnologia,1-10,CE,REP-000004
+ACC-000114,Fonseca S.A.,Indústria,1000+,AP,REP-000008
+ACC-000115,Novais Pastor - ME,Educação,51-200,RN,REP-000015
+ACC-000116,Gomes,Varejo,201-1000,RJ,REP-000011
+ACC-000117,Oliveira e Filhos,Indústria,11-50,PB,REP-000012
+ACC-000118,Caldeira Cirino S/A,Educação,1-10,RS,REP-000015
+ACC-000119,Leão,Logística,51-200,RO,REP-000002
+ACC-000120,Monteiro S.A.,Serviços Financeiros,201-1000,AL,REP-000006
+ACC-000121,Lopes,Saúde,51-200,RJ,REP-000008
+ACC-000122,Campos Oliveira e Filhos,Tecnologia,51-200,MS,REP-000010
+ACC-000123,Barros,Serviços Financeiros,51-200,BA,REP-000007
+ACC-000124,Duarte Mendonça - ME,Tecnologia,1-10,SC,REP-000002
+ACC-000125,Camargo Aparecida - EI,Saúde,201-1000,MT,REP-000005
+ACC-000126,Pinto - EI,Serviços Financeiros,11-50,DF,REP-000008
+ACC-000127,Novaes,Tecnologia,51-200,PR,REP-000015
+ACC-000128,Costa S/A,Indústria,51-200,MS,REP-000015
+ACC-000129,Câmara,Agronegócio,51-200,TO,REP-000005
+ACC-000130,Nogueira Peixoto S.A.,Serviços Financeiros,51-200,AP,REP-000010
+ACC-000131,Albuquerque,Tecnologia,1-10,SE,REP-000002
+ACC-000132,Nunes Souza Ltda.,Educação,51-200,MG,REP-000015
+ACC-000133,Campos Alves S.A.,Agronegócio,1-10,MA,REP-000013
+ACC-000134,da Luz da Cruz S/A,Educação,11-50,RR,REP-000010
+ACC-000135,Silva,Serviços Financeiros,11-50,RJ,REP-000009
+ACC-000136,Sampaio,Logística,1-10,PE,REP-000012
+ACC-000137,Vargas Abreu - ME,Varejo,201-1000,SE,REP-000013
+ACC-000138,Rocha,Tecnologia,11-50,AP,REP-000010
+ACC-000139,Lima Oliveira e Filhos,Serviços Financeiros,51-200,CE,REP-000012
+ACC-000140,Ferreira S/A,Serviços Financeiros,11-50,MS,REP-000008
+ACC-000141,Martins,Tecnologia,201-1000,GO,REP-000013
+ACC-000142,Freitas da Mota S/A,Indústria,11-50,CE,REP-000014
+ACC-000143,Cassiano e Filhos,Tecnologia,201-1000,SP,REP-000004
+ACC-000144,Aragão e Filhos,Agronegócio,51-200,MT,REP-000005
+ACC-000145,Aragão Ltda.,Educação,51-200,PB,REP-000007
+ACC-000146,Castro S.A.,Tecnologia,51-200,PA,REP-000002
+ACC-000147,Garcia Ltda.,Tecnologia,11-50,SC,REP-000003
+ACC-000148,Dias Martins - EI,Agronegócio,201-1000,PR,REP-000006
+ACC-000149,Machado Lima Ltda.,Tecnologia,11-50,RO,REP-000002
+ACC-000150,da Paz Cavalcanti e Filhos,Agronegócio,51-200,MT,REP-000006
+ACC-000151,Teixeira Barbosa - EI,Tecnologia,11-50,AP,REP-000002
+ACC-000152,Rezende Pacheco - ME,Agronegócio,1000+,MS,REP-000004
+ACC-000153,Novaes - EI,Serviços Financeiros,11-50,MT,REP-000010
+ACC-000154,Moraes,Logística,11-50,PI,REP-000001
+ACC-000155,Cassiano,Saúde,11-50,GO,REP-000005
+ACC-000156,Freitas - EI,Educação,51-200,AM,REP-000002
+ACC-000157,Jesus,Serviços Financeiros,1-10,MT,REP-000011
+ACC-000158,Costela,Saúde,1-10,AM,REP-000009
+ACC-000159,Fonseca,Indústria,11-50,PB,REP-000001
+ACC-000160,Fonseca,Saúde,1-10,SE,REP-000012
+ACC-000161,Azevedo,Saúde,201-1000,TO,REP-000009
+ACC-000162,Ferreira Azevedo e Filhos,Saúde,1000+,PI,REP-000014
+ACC-000163,Rocha,Indústria,11-50,SE,REP-000011
+ACC-000164,Jesus Jesus Ltda.,Serviços Financeiros,201-1000,DF,REP-000010
+ACC-000165,Montenegro,Tecnologia,11-50,BA,REP-000003
+ACC-000166,Lopes,Serviços Financeiros,11-50,GO,REP-000010
+ACC-000167,Carvalho,Serviços Financeiros,11-50,TO,REP-000006
+ACC-000168,Pereira,Saúde,11-50,AP,REP-000002
+ACC-000169,Monteiro,Logística,11-50,AC,REP-000010
+ACC-000170,Sá,Tecnologia,11-50,RS,REP-000008
+ACC-000171,Moraes e Filhos,Serviços Financeiros,11-50,SC,REP-000004
+ACC-000172,Aparecida,Logística,1000+,PE,REP-000008
+ACC-000173,Borges,Tecnologia,1-10,AC,REP-000001
+ACC-000174,Fogaça,Varejo,51-200,MT,REP-000012
+ACC-000175,Azevedo,Indústria,11-50,SE,REP-000008
+ACC-000176,Fonseca - ME,Educação,51-200,AL,REP-000002
+ACC-000177,Teixeira Nascimento S/A,Tecnologia,11-50,MA,REP-000008
+ACC-000178,Rios,Educação,11-50,MS,REP-000005
+ACC-000179,Câmara,Varejo,51-200,RJ,REP-000007
+ACC-000180,Viana,Logística,51-200,TO,REP-000015
+ACC-000181,Brito,Educação,1000+,RS,REP-000003
+ACC-000182,Garcia,Educação,1-10,PA,REP-000006
+ACC-000183,Pacheco,Logística,1-10,RO,REP-000005
+ACC-000184,Caldeira,Agronegócio,51-200,SC,REP-000007
+ACC-000185,Nascimento Ltda.,Tecnologia,51-200,PE,REP-000005
+ACC-000186,Duarte e Filhos,Saúde,51-200,RN,REP-000011
+ACC-000187,Pires,Saúde,11-50,MA,REP-000004
+ACC-000188,Jesus,Serviços Financeiros,201-1000,RS,REP-000004
+ACC-000189,Sousa,Saúde,11-50,MG,REP-000012
+ACC-000190,Mendes S.A.,Serviços Financeiros,11-50,RR,REP-000006
+ACC-000191,Caldeira e Filhos,Saúde,51-200,AP,REP-000013
+ACC-000192,Viana S.A.,Logística,201-1000,PI,REP-000004
+ACC-000193,Cavalcanti,Agronegócio,1-10,MG,REP-000006
+ACC-000194,Lopes,Logística,11-50,RJ,REP-000003
+ACC-000195,Ribeiro Gonçalves S/A,Indústria,1-10,GO,REP-000003
+ACC-000196,Sales e Filhos,Varejo,51-200,MG,REP-000001
+ACC-000197,Fonseca,Varejo,201-1000,SE,REP-000014
+ACC-000198,Vieira Mendonça Ltda.,Tecnologia,51-200,AL,REP-000002
+ACC-000199,Siqueira da Conceição e Filhos,Tecnologia,51-200,AM,REP-000001
+ACC-000200,Ribeiro - EI,Tecnologia,51-200,RR,REP-000015
+ACC-000201,da Cunha Oliveira - EI,Agronegócio,201-1000,CE,REP-000003
+ACC-000202,Souza Machado e Filhos,Educação,1-10,MA,REP-000002
+ACC-000203,Martins S/A,Varejo,51-200,MG,REP-000004
+ACC-000204,Macedo - EI,Serviços Financeiros,51-200,ES,REP-000010
+ACC-000205,Lima,Varejo,1-10,RO,REP-000010
+ACC-000206,Pimenta,Saúde,11-50,MS,REP-000008
+ACC-000207,Sampaio S.A.,Tecnologia,11-50,MT,REP-000003
+ACC-000208,Azevedo da Mata S/A,Agronegócio,1000+,AM,REP-000010
+ACC-000209,Ribeiro Lima - EI,Saúde,11-50,RN,REP-000008
+ACC-000210,Ramos,Serviços Financeiros,11-50,GO,REP-000013
+ACC-000211,Porto S/A,Varejo,1-10,SE,REP-000001
+ACC-000212,Andrade - ME,Tecnologia,11-50,PA,REP-000012
+ACC-000213,Gonçalves Gomes - EI,Serviços Financeiros,201-1000,AC,REP-000004
+ACC-000214,Pimenta Siqueira S.A.,Tecnologia,1-10,MA,REP-000002
+ACC-000215,Andrade Costela S.A.,Tecnologia,201-1000,RJ,REP-000007
+ACC-000216,Lima S/A,Logística,51-200,RS,REP-000011
+ACC-000217,Brito S/A,Saúde,201-1000,SC,REP-000013
+ACC-000218,Câmara Ltda.,Tecnologia,1-10,MT,REP-000001
+ACC-000219,Viana,Varejo,201-1000,PE,REP-000007
+ACC-000220,Silveira Moreira S/A,Logística,11-50,PR,REP-000006
+ACC-000221,Fogaça - EI,Varejo,51-200,AM,REP-000014
+ACC-000222,Sá S.A.,Tecnologia,1-10,SE,REP-000004
+ACC-000223,Montenegro,Tecnologia,11-50,AP,REP-000011
+ACC-000224,Rios - EI,Agronegócio,11-50,PR,REP-000001
+ACC-000225,da Paz Sampaio S/A,Logística,51-200,PB,REP-000015
+ACC-000226,Montenegro,Saúde,51-200,PR,REP-000008
+ACC-000227,Cirino Ltda.,Educação,51-200,MG,REP-000006
+ACC-000228,da Paz,Tecnologia,11-50,SP,REP-000003
+ACC-000229,Novais,Educação,51-200,CE,REP-000010
+ACC-000230,Moreira,Agronegócio,11-50,AC,REP-000011
+ACC-000231,Mendes,Agronegócio,11-50,MS,REP-000003
+ACC-000232,Moura,Serviços Financeiros,51-200,BA,REP-000014
+ACC-000233,Rezende - EI,Indústria,11-50,PI,REP-000013
+ACC-000234,Silva - ME,Serviços Financeiros,11-50,PE,REP-000007
+ACC-000235,Dias - EI,Educação,51-200,MG,REP-000008
+ACC-000236,Gomes,Logística,51-200,ES,REP-000011
+ACC-000237,da Conceição,Tecnologia,11-50,PR,REP-000001
+ACC-000238,Campos,Indústria,11-50,MS,REP-000009
+ACC-000239,Azevedo,Indústria,201-1000,CE,REP-000014
+ACC-000240,Fernandes,Agronegócio,11-50,AM,REP-000014
+ACC-000241,Carvalho,Indústria,51-200,SP,REP-000011
+ACC-000242,Martins Peixoto e Filhos,Tecnologia,51-200,SE,REP-000010
+ACC-000243,Pacheco Jesus - ME,Saúde,1-10,SP,REP-000007
+ACC-000244,Nogueira Ramos S.A.,Saúde,11-50,MT,REP-000002
+ACC-000245,Souza Mendes - ME,Logística,11-50,BA,REP-000002
+ACC-000246,Lima,Logística,51-200,AC,REP-000007
+ACC-000247,Almeida Nogueira - EI,Tecnologia,51-200,SC,REP-000006
+ACC-000248,Melo,Serviços Financeiros,51-200,SP,REP-000010
+ACC-000249,Sousa S/A,Serviços Financeiros,1-10,CE,REP-000011
+ACC-000250,Cavalcante Albuquerque - EI,Logística,201-1000,BA,REP-000015
+ACC-000251,Andrade,Saúde,11-50,AP,REP-000013
+ACC-000252,Sales Monteiro Ltda.,Saúde,11-50,AL,REP-000004
+ACC-000253,Sampaio S.A.,Varejo,1-10,AP,REP-000013
+ACC-000254,Ferreira,Varejo,51-200,TO,REP-000015
+ACC-000255,da Mata,Varejo,11-50,RJ,REP-000015
+ACC-000256,da Costa Jesus e Filhos,Tecnologia,51-200,RR,REP-000014
+ACC-000257,Barbosa Caldeira e Filhos,Logística,201-1000,RO,REP-000007
+ACC-000258,Pacheco,Logística,11-50,PI,REP-000006
+ACC-000259,Camargo S.A.,Logística,201-1000,TO,REP-000009
+ACC-000260,Albuquerque da Cruz - EI,Serviços Financeiros,201-1000,TO,REP-000014
+ACC-000261,Silva,Educação,51-200,MG,REP-000015
+ACC-000262,Costa,Educação,11-50,AP,REP-000013
+ACC-000263,Vargas,Agronegócio,51-200,MA,REP-000014
+ACC-000264,Jesus,Tecnologia,51-200,MA,REP-000002
+ACC-000265,Rezende,Agronegócio,11-50,GO,REP-000010
+ACC-000266,Viana,Agronegócio,1-10,PI,REP-000005
+ACC-000267,da Mata,Indústria,51-200,BA,REP-000005
+ACC-000268,Andrade Pinto S/A,Agronegócio,201-1000,SP,REP-000007
+ACC-000269,da Rosa e Filhos,Tecnologia,51-200,SC,REP-000005
+ACC-000270,Siqueira,Saúde,11-50,AM,REP-000015
+ACC-000271,da Luz S.A.,Tecnologia,51-200,RS,REP-000015
+ACC-000272,Viana Araújo - ME,Serviços Financeiros,51-200,RN,REP-000011
+ACC-000273,Gomes - ME,Serviços Financeiros,201-1000,PE,REP-000007
+ACC-000274,Nascimento,Tecnologia,1000+,RR,REP-000013
+ACC-000275,Peixoto S/A,Logística,201-1000,AM,REP-000003
+ACC-000276,Macedo,Logística,201-1000,RJ,REP-000006
+ACC-000277,Fogaça Câmara - ME,Saúde,51-200,DF,REP-000013
+ACC-000278,Fonseca,Agronegócio,51-200,PA,REP-000001
+ACC-000279,Novaes,Saúde,51-200,PI,REP-000003
+ACC-000280,da Conceição,Saúde,51-200,RN,REP-000007
+ACC-000281,Martins,Serviços Financeiros,11-50,GO,REP-000002
+ACC-000282,Silveira da Cunha - EI,Agronegócio,201-1000,AL,REP-000011
+ACC-000283,Andrade S/A,Educação,1-10,RS,REP-000012
+ACC-000284,Gonçalves Ltda.,Tecnologia,11-50,AM,REP-000005
+ACC-000285,Câmara da Rocha Ltda.,Logística,11-50,DF,REP-000014
+ACC-000286,das Neves,Indústria,51-200,AM,REP-000003
+ACC-000287,Duarte,Indústria,11-50,RJ,REP-000005
+ACC-000288,Peixoto,Varejo,201-1000,RR,REP-000013
+ACC-000289,Rezende Ltda.,Indústria,201-1000,PA,REP-000008
+ACC-000290,Cirino,Serviços Financeiros,1-10,MT,REP-000003
+ACC-000291,Novaes,Tecnologia,201-1000,AP,REP-000003
+ACC-000292,Cavalcante,Educação,201-1000,MG,REP-000005
+ACC-000293,Teixeira,Tecnologia,11-50,RS,REP-000009
+ACC-000294,Cirino,Logística,51-200,RR,REP-000005
+ACC-000295,Almeida,Agronegócio,51-200,SP,REP-000001
+ACC-000296,da Mata,Varejo,1000+,PA,REP-000010
+ACC-000297,Castro,Educação,11-50,PI,REP-000010
+ACC-000298,Brito,Logística,201-1000,AM,REP-000015
+ACC-000299,Rios,Logística,51-200,PR,REP-000007
+ACC-000300,Moraes Correia Ltda.,Logística,1-10,PB,REP-000001
+ACC-000301,Moreira,Serviços Financeiros,201-1000,PA,REP-000011
+ACC-000302,das Neves Garcia - ME,Logística,11-50,RJ,REP-000001
+ACC-000303,da Conceição Brito S.A.,Varejo,11-50,RR,REP-000002
+ACC-000304,Montenegro,Tecnologia,1-10,AM,REP-000009
+ACC-000305,Siqueira S/A,Tecnologia,51-200,SE,REP-000009
+ACC-000306,Nunes Ltda.,Varejo,11-50,AP,REP-000006
+ACC-000307,da Cruz,Serviços Financeiros,11-50,GO,REP-000011
+ACC-000308,Leão,Educação,1-10,MA,REP-000011
+ACC-000309,Cirino,Agronegócio,201-1000,RJ,REP-000013
+ACC-000310,Moreira Ltda.,Saúde,11-50,RS,REP-000009
+ACC-000311,da Rocha Caldeira e Filhos,Agronegócio,11-50,RO,REP-000015
+ACC-000312,Santos,Educação,11-50,BA,REP-000014
+ACC-000313,Pereira e Filhos,Agronegócio,1000+,RR,REP-000002
+ACC-000314,Rios,Educação,51-200,RJ,REP-000013
+ACC-000315,Câmara e Filhos,Logística,11-50,SE,REP-000004
+ACC-000316,Garcia,Logística,201-1000,CE,REP-000005
+ACC-000317,Nogueira,Varejo,201-1000,RO,REP-000003
+ACC-000318,Duarte,Varejo,1-10,MG,REP-000010
+ACC-000319,Siqueira,Saúde,51-200,AM,REP-000015
+ACC-000320,Pacheco,Agronegócio,11-50,CE,REP-000003
+ACC-000321,da Cunha e Filhos,Logística,1-10,AP,REP-000004
+ACC-000322,Silveira da Cruz Ltda.,Tecnologia,51-200,DF,REP-000005
+ACC-000323,Pires,Agronegócio,201-1000,SE,REP-000015
+ACC-000324,Gonçalves - EI,Logística,11-50,AM,REP-000002
+ACC-000325,Cavalcanti e Filhos,Tecnologia,51-200,RR,REP-000009
+ACC-000326,Souza,Tecnologia,51-200,RN,REP-000004
+ACC-000327,Nascimento,Tecnologia,11-50,TO,REP-000014
+ACC-000328,Novaes Santos S/A,Serviços Financeiros,1-10,SC,REP-000001
+ACC-000329,Peixoto,Indústria,11-50,MS,REP-000015
+ACC-000330,Sales,Varejo,201-1000,GO,REP-000014
+ACC-000331,Jesus,Tecnologia,11-50,MA,REP-000001
+ACC-000332,Porto,Tecnologia,51-200,RS,REP-000015
+ACC-000333,Mendonça Melo - ME,Saúde,11-50,PR,REP-000011
+ACC-000334,Borges Cavalcante S.A.,Agronegócio,1000+,RR,REP-000015
+ACC-000335,Teixeira S.A.,Varejo,11-50,MG,REP-000009
+ACC-000336,Teixeira,Agronegócio,11-50,MG,REP-000008
+ACC-000337,Sales,Indústria,11-50,RS,REP-000012
+ACC-000338,da Rosa,Tecnologia,1000+,MA,REP-000014
+ACC-000339,Costa,Tecnologia,51-200,RN,REP-000014
+ACC-000340,Cunha,Varejo,11-50,CE,REP-000013
+ACC-000341,Araújo,Logística,11-50,RR,REP-000006
+ACC-000342,Rocha,Serviços Financeiros,51-200,PE,REP-000010
+ACC-000343,Nogueira,Serviços Financeiros,51-200,AP,REP-000015
+ACC-000344,Abreu,Serviços Financeiros,1-10,CE,REP-000004
+ACC-000345,Silveira Jesus e Filhos,Logística,11-50,SC,REP-000013
+ACC-000346,Sampaio Sousa S.A.,Indústria,1-10,ES,REP-000005
+ACC-000347,Melo,Agronegócio,11-50,PR,REP-000001
+ACC-000348,Monteiro - EI,Logística,1-10,GO,REP-000015
+ACC-000349,Novaes - EI,Educação,1-10,SE,REP-000011
+ACC-000350,Gonçalves,Agronegócio,11-50,AL,REP-000014
+ACC-000351,Barros Mendes - ME,Serviços Financeiros,51-200,PI,REP-000011
+ACC-000352,Alves,Indústria,11-50,MA,REP-000007
+ACC-000353,Ramos da Cunha - EI,Logística,11-50,SP,REP-000003
+ACC-000354,das Neves Cardoso S.A.,Varejo,51-200,AM,REP-000005
+ACC-000355,Sousa,Indústria,51-200,SP,REP-000001
+ACC-000356,Rios,Indústria,1-10,RJ,REP-000008
+ACC-000357,Vieira,Serviços Financeiros,11-50,AL,REP-000001
+ACC-000358,Araújo,Indústria,51-200,AP,REP-000014
+ACC-000359,Ribeiro,Agronegócio,51-200,MT,REP-000010
+ACC-000360,Mendonça Sampaio - ME,Indústria,201-1000,PI,REP-000010
+ACC-000361,Gomes S/A,Saúde,11-50,AC,REP-000012
+ACC-000362,Porto,Educação,201-1000,CE,REP-000015
+ACC-000363,Aragão,Tecnologia,1000+,AC,REP-000004
+ACC-000364,Azevedo,Logística,51-200,SC,REP-000013
+ACC-000365,da Rocha Pires e Filhos,Serviços Financeiros,51-200,MS,REP-000003
+ACC-000366,Rios Ramos e Filhos,Serviços Financeiros,11-50,CE,REP-000001
+ACC-000367,Moraes Ltda.,Logística,1000+,CE,REP-000011
+ACC-000368,Mendonça e Filhos,Indústria,201-1000,ES,REP-000010
+ACC-000369,Silveira,Saúde,11-50,PE,REP-000008
+ACC-000370,Costa S/A,Saúde,1000+,ES,REP-000006
+ACC-000371,Fernandes Ltda.,Agronegócio,1-10,MA,REP-000012
+ACC-000372,Dias Pastor S.A.,Tecnologia,1-10,AP,REP-000015
+ACC-000373,Peixoto,Serviços Financeiros,201-1000,DF,REP-000004
+ACC-000374,Monteiro Ltda.,Agronegócio,51-200,AM,REP-000004
+ACC-000375,Mendonça - ME,Serviços Financeiros,1-10,PA,REP-000006
+ACC-000376,Cirino - EI,Indústria,11-50,RO,REP-000005
+ACC-000377,Nogueira,Educação,1000+,CE,REP-000004
+ACC-000378,Garcia Aparecida - ME,Indústria,51-200,SE,REP-000015
+ACC-000379,Câmara Cassiano Ltda.,Serviços Financeiros,11-50,MG,REP-000013
+ACC-000380,da Mata,Saúde,11-50,RO,REP-000011
+ACC-000381,Rocha Mendes e Filhos,Tecnologia,201-1000,BA,REP-000005
+ACC-000382,Nascimento,Saúde,11-50,PB,REP-000005
+ACC-000383,Costela - ME,Varejo,11-50,ES,REP-000003
+ACC-000384,Viana Castro - ME,Indústria,51-200,GO,REP-000008
+ACC-000385,Sousa,Varejo,51-200,CE,REP-000008
+ACC-000386,Freitas,Educação,1-10,RR,REP-000010
+ACC-000387,Nunes,Tecnologia,1-10,RR,REP-000015
+ACC-000388,Teixeira - ME,Serviços Financeiros,11-50,MG,REP-000014
+ACC-000389,Novais,Educação,51-200,SC,REP-000010
+ACC-000390,Lopes,Serviços Financeiros,51-200,PE,REP-000006
+ACC-000391,Mendonça S/A,Saúde,1-10,SC,REP-000001
+ACC-000392,Câmara,Indústria,11-50,RN,REP-000013
+ACC-000393,Aragão,Indústria,1-10,AC,REP-000012
+ACC-000394,Rocha,Saúde,201-1000,RO,REP-000002
+ACC-000395,Ramos das Neves - EI,Educação,1-10,PI,REP-000014
+ACC-000396,Dias - EI,Serviços Financeiros,1-10,PE,REP-000005
+ACC-000397,Rezende - ME,Saúde,1000+,MA,REP-000003
+ACC-000398,da Conceição Moraes - ME,Educação,11-50,SP,REP-000006
+ACC-000399,Câmara,Saúde,1-10,RN,REP-000015
+ACC-000400,Borges,Agronegócio,201-1000,MT,REP-000002
+ACC-000401,da Cunha,Tecnologia,11-50,PI,REP-000015
+ACC-000402,Pereira,Saúde,51-200,RO,REP-000005
+ACC-000403,Campos - EI,Varejo,1-10,RS,REP-000015
+ACC-000404,Aparecida,Serviços Financeiros,51-200,AM,REP-000009
+ACC-000405,da Mota,Saúde,201-1000,AP,REP-000013
+ACC-000406,Andrade,Varejo,1000+,PI,REP-000002
+ACC-000407,Mendonça Freitas - EI,Agronegócio,11-50,PI,REP-000010
+ACC-000408,Marques Ltda.,Tecnologia,51-200,SE,REP-000001
+ACC-000409,Ramos da Paz S.A.,Varejo,201-1000,BA,REP-000002
+ACC-000410,Borges Moraes - EI,Tecnologia,51-200,SP,REP-000011
+ACC-000411,Novais,Serviços Financeiros,201-1000,AL,REP-000014
+ACC-000412,Costela,Agronegócio,51-200,CE,REP-000002
+ACC-000413,Moura Nogueira Ltda.,Logística,201-1000,ES,REP-000002
+ACC-000414,Cassiano,Educação,1-10,BA,REP-000004
+ACC-000415,Machado - ME,Educação,11-50,SE,REP-000007
+ACC-000416,Ribeiro da Cunha S/A,Indústria,1-10,BA,REP-000005
+ACC-000417,Gomes,Serviços Financeiros,11-50,CE,REP-000002
+ACC-000418,Sá Mendonça Ltda.,Logística,51-200,PE,REP-000008
+ACC-000419,Gonçalves,Indústria,51-200,CE,REP-000005
+ACC-000420,Cavalcanti,Serviços Financeiros,11-50,BA,REP-000003
+ACC-000421,Campos das Neves - EI,Logística,11-50,RJ,REP-000012
+ACC-000422,Aragão Ltda.,Varejo,1-10,PR,REP-000002
+ACC-000423,Farias,Indústria,51-200,AC,REP-000015
+ACC-000424,Albuquerque,Serviços Financeiros,1-10,PB,REP-000007
+ACC-000425,Sousa,Agronegócio,1000+,SE,REP-000004
+ACC-000426,Jesus,Tecnologia,1-10,MS,REP-000014
+ACC-000427,Souza,Agronegócio,1000+,PA,REP-000002
+ACC-000428,Sá,Varejo,51-200,PR,REP-000012
+ACC-000429,Andrade,Agronegócio,11-50,PE,REP-000008
+ACC-000430,Freitas,Educação,11-50,DF,REP-000005
+ACC-000431,Araújo Costa S/A,Indústria,11-50,RN,REP-000006
+ACC-000432,Cavalcanti S.A.,Logística,11-50,TO,REP-000004
+ACC-000433,Guerra Porto S/A,Educação,51-200,SC,REP-000004
+ACC-000434,Ferreira S/A,Saúde,201-1000,PA,REP-000008
+ACC-000435,Ferreira,Saúde,51-200,MS,REP-000014
+ACC-000436,Aparecida Ltda.,Tecnologia,201-1000,RO,REP-000008
+ACC-000437,Cunha e Filhos,Serviços Financeiros,51-200,PA,REP-000004
+ACC-000438,Souza,Educação,51-200,AM,REP-000006
+ACC-000439,Fogaça,Tecnologia,1-10,AM,REP-000009
+ACC-000440,Cassiano,Serviços Financeiros,201-1000,MA,REP-000011
+ACC-000441,Aparecida,Tecnologia,11-50,AM,REP-000003
+ACC-000442,Moura Brito - EI,Serviços Financeiros,1-10,MT,REP-000015
+ACC-000443,da Conceição - ME,Agronegócio,11-50,RR,REP-000001
+ACC-000444,da Luz Ltda.,Tecnologia,201-1000,RR,REP-000010
+ACC-000445,da Luz,Educação,201-1000,RJ,REP-000009
+ACC-000446,Silveira,Logística,201-1000,SC,REP-000002
+ACC-000447,Macedo Ramos e Filhos,Indústria,1-10,SP,REP-000012
+ACC-000448,Santos,Varejo,201-1000,PA,REP-000011
+ACC-000449,Marques,Serviços Financeiros,11-50,SE,REP-000015
+ACC-000450,Viana,Tecnologia,201-1000,BA,REP-000002
+ACC-000451,Sousa Azevedo - EI,Agronegócio,51-200,PB,REP-000005
+ACC-000452,Araújo - EI,Serviços Financeiros,51-200,MA,REP-000014
+ACC-000453,Azevedo,Varejo,1-10,RO,REP-000015
+ACC-000454,Fonseca S.A.,Serviços Financeiros,11-50,PA,REP-000003
+ACC-000455,Carvalho Barros e Filhos,Agronegócio,1000+,MS,REP-000007
+ACC-000456,Montenegro Monteiro - ME,Agronegócio,51-200,AC,REP-000010
+ACC-000457,da Paz,Indústria,11-50,BA,REP-000001
+ACC-000458,Teixeira,Serviços Financeiros,1000+,RJ,REP-000002
+ACC-000459,Lima - ME,Educação,201-1000,AC,REP-000007
+ACC-000460,Moura,Varejo,11-50,AL,REP-000007
+ACC-000461,Cunha,Saúde,201-1000,AP,REP-000009
+ACC-000462,Macedo,Logística,1000+,AP,REP-000011
+ACC-000463,Azevedo Pereira S/A,Agronegócio,11-50,RR,REP-000013
+ACC-000464,Pastor - ME,Logística,1-10,PI,REP-000008
+ACC-000465,da Paz Pastor e Filhos,Indústria,1000+,DF,REP-000014
+ACC-000466,Aragão,Agronegócio,11-50,SP,REP-000008
+ACC-000467,Novaes,Agronegócio,51-200,ES,REP-000004
+ACC-000468,Aparecida Ribeiro S.A.,Logística,201-1000,MA,REP-000003
+ACC-000469,Alves,Varejo,11-50,AM,REP-000002
+ACC-000470,Rodrigues Mendes e Filhos,Serviços Financeiros,201-1000,PI,REP-000001
+ACC-000471,Cardoso Macedo Ltda.,Saúde,51-200,AL,REP-000010
+ACC-000472,Vasconcelos Andrade Ltda.,Tecnologia,201-1000,AL,REP-000014
+ACC-000473,Carvalho - ME,Educação,11-50,SP,REP-000006
+ACC-000474,Moura,Indústria,51-200,ES,REP-000013
+ACC-000475,Aparecida - ME,Logística,51-200,SC,REP-000002
+ACC-000476,Pinto S.A.,Agronegócio,11-50,AL,REP-000004
+ACC-000477,Azevedo,Tecnologia,51-200,AM,REP-000009
+ACC-000478,Silveira,Educação,11-50,RR,REP-000015
+ACC-000479,Azevedo,Tecnologia,51-200,RR,REP-000003
+ACC-000480,da Mota Ltda.,Saúde,201-1000,SC,REP-000008
+ACC-000481,Azevedo,Indústria,201-1000,PE,REP-000013
+ACC-000482,Santos - ME,Varejo,51-200,MG,REP-000005
+ACC-000483,Araújo Rios - EI,Logística,51-200,CE,REP-000010
+ACC-000484,Carvalho - EI,Saúde,1-10,MS,REP-000007
+ACC-000485,Farias,Agronegócio,51-200,MT,REP-000005
+ACC-000486,Campos,Varejo,201-1000,SP,REP-000007
+ACC-000487,Melo,Serviços Financeiros,201-1000,CE,REP-000009
+ACC-000488,Nogueira,Saúde,11-50,MS,REP-000001
+ACC-000489,Caldeira,Agronegócio,51-200,AL,REP-000014
+ACC-000490,Moura Cunha - ME,Serviços Financeiros,1-10,AP,REP-000012
+ACC-000491,Guerra Cassiano e Filhos,Serviços Financeiros,11-50,MG,REP-000007
+ACC-000492,Cunha,Serviços Financeiros,51-200,RO,REP-000003
+ACC-000493,Cunha,Indústria,1-10,AL,REP-000012
+ACC-000494,Andrade - EI,Indústria,51-200,GO,REP-000001
+ACC-000495,Costela da Rocha Ltda.,Tecnologia,1-10,AM,REP-000001
+ACC-000496,Silva,Varejo,201-1000,AP,REP-000012
+ACC-000497,Cardoso e Filhos,Serviços Financeiros,51-200,PI,REP-000008
+ACC-000498,Oliveira,Varejo,201-1000,SP,REP-000012
+ACC-000499,Novais Monteiro S.A.,Serviços Financeiros,51-200,PA,REP-000014
+ACC-000500,da Cruz,Varejo,201-1000,MG,REP-000001
+ACC-000501,Nunes,Agronegócio,51-200,BA,REP-000011
+ACC-000502,da Conceição,Saúde,1000+,SE,REP-000007
+ACC-000503,da Costa,Saúde,1-10,AL,REP-000009
+ACC-000504,Sousa,Saúde,51-200,PB,REP-000002
+ACC-000505,da Cunha,Serviços Financeiros,11-50,AM,REP-000007
+ACC-000506,Gomes - EI,Indústria,1000+,AP,REP-000002
+ACC-000507,das Neves S/A,Indústria,201-1000,SP,REP-000014
+ACC-000508,Marques,Agronegócio,51-200,TO,REP-000011
+ACC-000509,Moraes,Tecnologia,11-50,SE,REP-000013
+ACC-000510,Casa Grande,Agronegócio,201-1000,RR,REP-000012
+ACC-000511,Nunes,Saúde,201-1000,AC,REP-000006
+ACC-000512,Rocha,Educação,201-1000,RN,REP-000004
+ACC-000513,Sá,Agronegócio,51-200,TO,REP-000013
+ACC-000514,Silveira,Serviços Financeiros,1000+,PR,REP-000015
+ACC-000515,Montenegro,Indústria,1-10,PE,REP-000002
+ACC-000516,Pimenta,Logística,201-1000,PI,REP-000007
+ACC-000517,Guerra,Educação,11-50,PE,REP-000012
+ACC-000518,Fernandes,Agronegócio,11-50,SP,REP-000007
+ACC-000519,Albuquerque Ltda.,Saúde,201-1000,SP,REP-000001
+ACC-000520,Moreira Viana e Filhos,Varejo,201-1000,GO,REP-000009
+ACC-000521,Novais Ltda.,Tecnologia,51-200,ES,REP-000002
+ACC-000522,Duarte Porto e Filhos,Serviços Financeiros,201-1000,PB,REP-000007
+ACC-000523,da Luz,Serviços Financeiros,51-200,PE,REP-000015
+ACC-000524,da Paz,Tecnologia,11-50,RR,REP-000015
+ACC-000525,Guerra S.A.,Educação,51-200,DF,REP-000015
+ACC-000526,Costela,Indústria,201-1000,PB,REP-000009
+ACC-000527,Lopes S.A.,Varejo,51-200,MG,REP-000008
+ACC-000528,Cardoso Ltda.,Agronegócio,51-200,PA,REP-000015
+ACC-000529,da Conceição - EI,Educação,51-200,PI,REP-000005
+ACC-000530,Castro S/A,Indústria,201-1000,CE,REP-000006
+ACC-000531,Camargo e Filhos,Serviços Financeiros,201-1000,AP,REP-000006
+ACC-000532,Costa,Varejo,51-200,CE,REP-000010
+ACC-000533,das Neves,Serviços Financeiros,51-200,SC,REP-000014
+ACC-000534,Martins,Educação,51-200,PI,REP-000005
+ACC-000535,Pereira S/A,Tecnologia,11-50,SE,REP-000013
+ACC-000536,Fogaça - EI,Serviços Financeiros,51-200,AC,REP-000013
+ACC-000537,Guerra,Tecnologia,1-10,MG,REP-000008
+ACC-000538,Abreu,Tecnologia,11-50,PE,REP-000004
+ACC-000539,Abreu,Tecnologia,1000+,MT,REP-000001
+ACC-000540,Teixeira,Agronegócio,1-10,RN,REP-000004
+ACC-000541,Vasconcelos,Agronegócio,11-50,TO,REP-000008
+ACC-000542,Melo,Educação,1000+,MT,REP-000007
+ACC-000543,Dias,Varejo,11-50,SP,REP-000015
+ACC-000544,Jesus,Serviços Financeiros,1-10,SE,REP-000007
+ACC-000545,Barbosa Rezende e Filhos,Serviços Financeiros,1-10,SP,REP-000006
+ACC-000546,Guerra,Varejo,1000+,MS,REP-000002
+ACC-000547,Sousa e Filhos,Serviços Financeiros,11-50,AL,REP-000001
+ACC-000548,Rezende e Filhos,Varejo,11-50,TO,REP-000010
+ACC-000549,Câmara,Logística,51-200,TO,REP-000001
+ACC-000550,Farias Lopes S.A.,Saúde,11-50,PE,REP-000011
+ACC-000551,Araújo - ME,Saúde,11-50,ES,REP-000002
+ACC-000552,Cunha Sampaio Ltda.,Tecnologia,1-10,RN,REP-000002
+ACC-000553,Andrade,Tecnologia,11-50,AM,REP-000008
+ACC-000554,Siqueira,Logística,51-200,SE,REP-000015
+ACC-000555,Fernandes da Rocha e Filhos,Agronegócio,1-10,CE,REP-000001
+ACC-000556,Novaes,Varejo,11-50,RO,REP-000001
+ACC-000557,Casa Grande - ME,Saúde,201-1000,AL,REP-000004
+ACC-000558,Barros,Varejo,11-50,SC,REP-000005
+ACC-000559,Nascimento,Agronegócio,201-1000,RS,REP-000007
+ACC-000560,Barbosa,Tecnologia,11-50,MT,REP-000010
+ACC-000561,Carvalho,Agronegócio,11-50,RR,REP-000005
+ACC-000562,Casa Grande,Varejo,201-1000,RO,REP-000003
+ACC-000563,Azevedo Porto S.A.,Tecnologia,201-1000,AM,REP-000008
+ACC-000564,Melo,Educação,1000+,MS,REP-000015
+ACC-000565,Fonseca Lima e Filhos,Agronegócio,11-50,AL,REP-000009
+ACC-000566,Cardoso Cavalcanti Ltda.,Tecnologia,201-1000,BA,REP-000004
+ACC-000567,Barbosa Cirino - EI,Educação,201-1000,RN,REP-000010
+ACC-000568,Araújo Oliveira S.A.,Saúde,11-50,BA,REP-000002
+ACC-000569,Novaes Mendes - ME,Logística,201-1000,RJ,REP-000001
+ACC-000570,Macedo da Luz S/A,Tecnologia,51-200,MG,REP-000014
+ACC-000571,Castro,Indústria,51-200,GO,REP-000012
+ACC-000572,Pereira,Saúde,1000+,PR,REP-000004
+ACC-000573,Vasconcelos,Educação,11-50,SE,REP-000005
+ACC-000574,Monteiro,Saúde,1-10,BA,REP-000015
+ACC-000575,da Cunha Ltda.,Tecnologia,51-200,SP,REP-000006
+ACC-000576,Câmara e Filhos,Varejo,1-10,SP,REP-000013
+ACC-000577,Rezende,Serviços Financeiros,11-50,CE,REP-000011
+ACC-000578,Jesus S.A.,Saúde,11-50,CE,REP-000002
+ACC-000579,Macedo,Agronegócio,51-200,RN,REP-000002
+ACC-000580,Correia - ME,Serviços Financeiros,51-200,TO,REP-000010
+ACC-000581,Fogaça,Saúde,201-1000,RN,REP-000006
+ACC-000582,Barbosa - EI,Indústria,11-50,RO,REP-000002
+ACC-000583,Marques Borges S/A,Agronegócio,1-10,MT,REP-000015
+ACC-000584,Moraes Araújo S/A,Educação,51-200,SC,REP-000011
+ACC-000585,Caldeira Ltda.,Varejo,201-1000,SE,REP-000008
+ACC-000586,Almeida S.A.,Saúde,11-50,ES,REP-000008
+ACC-000587,Silveira Brito - EI,Educação,51-200,RN,REP-000002
+ACC-000588,Macedo,Serviços Financeiros,1-10,RO,REP-000005
+ACC-000589,Câmara da Mata S.A.,Logística,1-10,PA,REP-000015
+ACC-000590,Souza,Tecnologia,1000+,PB,REP-000009
+ACC-000591,da Paz - EI,Educação,201-1000,RO,REP-000011
+ACC-000592,Andrade,Tecnologia,51-200,MT,REP-000005
+ACC-000593,Silva,Serviços Financeiros,1000+,PR,REP-000005
+ACC-000594,Castro,Agronegócio,1000+,ES,REP-000005
+ACC-000595,Pimenta - EI,Tecnologia,11-50,SC,REP-000012
+ACC-000596,Jesus,Logística,11-50,GO,REP-000009
+ACC-000597,Vieira,Varejo,51-200,PI,REP-000015
+ACC-000598,Câmara,Agronegócio,201-1000,SE,REP-000004
+ACC-000599,Silveira e Filhos,Educação,1-10,BA,REP-000006
+ACC-000600,Garcia Caldeira Ltda.,Serviços Financeiros,11-50,RO,REP-000004
+ACC-000601,Câmara Aparecida - ME,Educação,201-1000,SC,REP-000008
+ACC-000602,Freitas,Agronegócio,51-200,AP,REP-000015
+ACC-000603,Pastor Almeida - ME,Varejo,51-200,RO,REP-000004
+ACC-000604,Barbosa,Tecnologia,201-1000,BA,REP-000010
+ACC-000605,Cardoso Monteiro Ltda.,Tecnologia,1000+,BA,REP-000012
+ACC-000606,Vargas,Saúde,51-200,BA,REP-000004
+ACC-000607,Garcia S/A,Varejo,201-1000,PR,REP-000009
+ACC-000608,Silva Machado S.A.,Indústria,51-200,MG,REP-000007
+ACC-000609,Oliveira Lima - ME,Saúde,51-200,DF,REP-000013
+ACC-000610,Ramos,Agronegócio,11-50,GO,REP-000015
+ACC-000611,Guerra S.A.,Serviços Financeiros,1000+,GO,REP-000009
+ACC-000612,da Rocha e Filhos,Agronegócio,51-200,SP,REP-000010
+ACC-000613,Albuquerque,Varejo,11-50,BA,REP-000012
+ACC-000614,Silva Carvalho S/A,Varejo,201-1000,PE,REP-000006
+ACC-000615,Lima Montenegro S.A.,Tecnologia,51-200,RS,REP-000011
+ACC-000616,Correia,Educação,1-10,PI,REP-000001
+ACC-000617,Viana Pacheco - EI,Tecnologia,11-50,GO,REP-000001
+ACC-000618,Caldeira S/A,Saúde,201-1000,RN,REP-000011
+ACC-000619,Almeida - EI,Logística,201-1000,MG,REP-000014
+ACC-000620,Aparecida - ME,Serviços Financeiros,51-200,SE,REP-000009
+ACC-000621,Pires,Indústria,1000+,GO,REP-000015
+ACC-000622,Rocha,Serviços Financeiros,51-200,AC,REP-000006
+ACC-000623,Oliveira S.A.,Logística,51-200,SE,REP-000013
+ACC-000624,Silveira Araújo - ME,Educação,51-200,AP,REP-000010
+ACC-000625,Rezende e Filhos,Saúde,201-1000,RJ,REP-000015
+ACC-000626,Ramos,Serviços Financeiros,201-1000,MG,REP-000010
+ACC-000627,Campos,Serviços Financeiros,1000+,GO,REP-000002
+ACC-000628,Rodrigues Lopes e Filhos,Logística,51-200,MT,REP-000005
+ACC-000629,Moreira,Serviços Financeiros,51-200,RN,REP-000001
+ACC-000630,Macedo,Tecnologia,201-1000,PB,REP-000004
+ACC-000631,Duarte,Agronegócio,1-10,CE,REP-000011
+ACC-000632,Borges,Saúde,51-200,RN,REP-000012
+ACC-000633,Pinto,Serviços Financeiros,201-1000,PR,REP-000013
+ACC-000634,Cunha,Logística,51-200,DF,REP-000005
+ACC-000635,Moreira S.A.,Agronegócio,11-50,RS,REP-000015
+ACC-000636,Casa Grande,Agronegócio,51-200,SP,REP-000011
+ACC-000637,Garcia Ltda.,Indústria,51-200,PB,REP-000004
+ACC-000638,Carvalho,Tecnologia,51-200,RN,REP-000002
+ACC-000639,da Conceição Leão S.A.,Varejo,201-1000,SE,REP-000008
+ACC-000640,Ribeiro,Logística,51-200,AM,REP-000003
+ACC-000641,Porto,Educação,1-10,AM,REP-000009
+ACC-000642,Pinto,Logística,51-200,BA,REP-000013
+ACC-000643,Fonseca,Serviços Financeiros,51-200,SC,REP-000009
+ACC-000644,da Mota Leão Ltda.,Indústria,201-1000,CE,REP-000008
+ACC-000645,Silveira - EI,Logística,51-200,AM,REP-000004
+ACC-000646,Correia,Tecnologia,201-1000,RR,REP-000012
+ACC-000647,Almeida,Educação,51-200,BA,REP-000003
+ACC-000648,Carvalho e Filhos,Logística,51-200,RJ,REP-000010
+ACC-000649,Mendonça,Logística,51-200,SC,REP-000015
+ACC-000650,Siqueira S/A,Serviços Financeiros,51-200,AP,REP-000007
+ACC-000651,Macedo,Tecnologia,1-10,SC,REP-000015
+ACC-000652,Rezende,Varejo,1-10,MA,REP-000005
+ACC-000653,Andrade Dias - ME,Varejo,201-1000,PB,REP-000006
+ACC-000654,Fonseca,Agronegócio,1-10,PB,REP-000002
+ACC-000655,Sousa,Logística,201-1000,AP,REP-000004
+ACC-000656,Rios,Educação,201-1000,CE,REP-000006
+ACC-000657,Moreira,Varejo,51-200,SE,REP-000009
+ACC-000658,Porto,Tecnologia,51-200,AP,REP-000011
+ACC-000659,Pacheco,Indústria,201-1000,PE,REP-000003
+ACC-000660,da Costa,Educação,201-1000,RS,REP-000013
+ACC-000661,Ferreira,Serviços Financeiros,11-50,MS,REP-000011
+ACC-000662,Leão,Tecnologia,1000+,MA,REP-000006
+ACC-000663,Cirino S/A,Logística,1-10,ES,REP-000003
+ACC-000664,Barbosa - ME,Varejo,201-1000,BA,REP-000015
+ACC-000665,Rodrigues,Tecnologia,11-50,ES,REP-000013
+ACC-000666,Teixeira,Saúde,1000+,RO,REP-000012
+ACC-000667,Silveira S/A,Varejo,11-50,AC,REP-000010
+ACC-000668,Rios,Saúde,51-200,PI,REP-000005
+ACC-000669,Freitas,Serviços Financeiros,51-200,MT,REP-000003
+ACC-000670,Macedo,Varejo,11-50,GO,REP-000007
+ACC-000671,Fernandes,Educação,51-200,AP,REP-000007
+ACC-000672,Machado Ltda.,Tecnologia,11-50,RJ,REP-000009
+ACC-000673,Lima,Educação,51-200,AM,REP-000015
+ACC-000674,Nunes Vieira S/A,Varejo,1-10,PE,REP-000015
+ACC-000675,Gomes Nogueira S.A.,Logística,11-50,RO,REP-000006
+ACC-000676,Leão Melo e Filhos,Indústria,201-1000,SP,REP-000010
+ACC-000677,da Cunha e Filhos,Indústria,11-50,TO,REP-000003
+ACC-000678,Machado Gonçalves e Filhos,Saúde,1-10,RN,REP-000011
+ACC-000679,Guerra Leão S.A.,Tecnologia,1-10,AC,REP-000009
+ACC-000680,Vargas Sá - ME,Saúde,201-1000,BA,REP-000008
+ACC-000681,Garcia Teixeira S/A,Logística,1-10,RS,REP-000006
+ACC-000682,Mendes da Conceição Ltda.,Tecnologia,1000+,PE,REP-000004
+ACC-000683,Ramos,Serviços Financeiros,11-50,RN,REP-000010
+ACC-000684,Barros S.A.,Educação,51-200,RJ,REP-000005
+ACC-000685,Sampaio da Cunha - EI,Agronegócio,51-200,PE,REP-000013
+ACC-000686,Mendes S.A.,Saúde,1-10,PA,REP-000015
+ACC-000687,Pastor,Varejo,51-200,RS,REP-000003
+ACC-000688,da Rocha,Varejo,201-1000,RR,REP-000012
+ACC-000689,Porto,Tecnologia,11-50,AC,REP-000010
+ACC-000690,Caldeira,Tecnologia,1-10,SE,REP-000004
+ACC-000691,Camargo,Tecnologia,11-50,PR,REP-000008
+ACC-000692,Vieira Farias - EI,Tecnologia,11-50,PE,REP-000008
+ACC-000693,da Mata Almeida S.A.,Logística,11-50,MG,REP-000006
+ACC-000694,Monteiro,Logística,1000+,MA,REP-000008
+ACC-000695,Araújo - ME,Tecnologia,11-50,PR,REP-000015
+ACC-000696,da Luz Lima - ME,Agronegócio,51-200,CE,REP-000005
+ACC-000697,Nogueira,Serviços Financeiros,51-200,SC,REP-000011
+ACC-000698,Sá,Agronegócio,51-200,AC,REP-000004
+ACC-000699,Nogueira,Serviços Financeiros,1-10,MS,REP-000006
+ACC-000700,Aparecida,Tecnologia,201-1000,DF,REP-000010
+ACC-000701,Campos Andrade - ME,Logística,51-200,DF,REP-000014
+ACC-000702,Cavalcante S/A,Educação,11-50,TO,REP-000002
+ACC-000703,Almeida,Tecnologia,51-200,AP,REP-000011
+ACC-000704,Vargas Pires S.A.,Agronegócio,11-50,SC,REP-000002
+ACC-000705,Sousa,Tecnologia,51-200,TO,REP-000005
+ACC-000706,da Mata Montenegro e Filhos,Educação,51-200,PR,REP-000009
+ACC-000707,Silva Ltda.,Logística,51-200,ES,REP-000003
+ACC-000708,Vasconcelos - ME,Saúde,1-10,PE,REP-000013
+ACC-000709,Siqueira S.A.,Logística,11-50,SC,REP-000007
+ACC-000710,Aparecida,Indústria,51-200,MA,REP-000008
+ACC-000711,da Cruz,Educação,51-200,PA,REP-000014
+ACC-000712,Araújo Rocha S.A.,Educação,1-10,PR,REP-000004
+ACC-000713,Aragão Costela - ME,Indústria,201-1000,MA,REP-000007
+ACC-000714,Novaes,Varejo,11-50,SC,REP-000002
+ACC-000715,da Cruz,Saúde,11-50,AM,REP-000004
+ACC-000716,Cirino - EI,Agronegócio,11-50,SE,REP-000008
+ACC-000717,Fogaça,Educação,201-1000,PI,REP-000003
+ACC-000718,Ferreira,Logística,1-10,AL,REP-000004
+ACC-000719,Sousa Porto e Filhos,Tecnologia,51-200,BA,REP-000003
+ACC-000720,Campos - EI,Saúde,11-50,SE,REP-000008
+ACC-000721,Gonçalves,Serviços Financeiros,11-50,SE,REP-000010
+ACC-000722,Aparecida,Logística,11-50,SP,REP-000004
+ACC-000723,Casa Grande,Serviços Financeiros,51-200,BA,REP-000005
+ACC-000724,da Costa - EI,Educação,1-10,AC,REP-000009
+ACC-000725,Teixeira Sá S.A.,Logística,201-1000,MG,REP-000002
+ACC-000726,Cirino e Filhos,Varejo,51-200,MT,REP-000006
+ACC-000727,Moraes Monteiro - EI,Serviços Financeiros,11-50,SC,REP-000008
+ACC-000728,Santos,Indústria,1-10,PR,REP-000015
+ACC-000729,Ferreira,Educação,11-50,DF,REP-000009
+ACC-000730,Lopes,Tecnologia,201-1000,PE,REP-000007
+ACC-000731,Souza,Saúde,51-200,MT,REP-000007
+ACC-000732,Teixeira Sales S.A.,Tecnologia,51-200,PR,REP-000004
+ACC-000733,Correia,Logística,201-1000,AP,REP-000009
+ACC-000734,Campos,Tecnologia,201-1000,RN,REP-000003
+ACC-000735,Sampaio Brito S.A.,Saúde,201-1000,AP,REP-000013
+ACC-000736,Fogaça,Agronegócio,11-50,RO,REP-000006
+ACC-000737,Pimenta Novaes S/A,Tecnologia,201-1000,SC,REP-000011
+ACC-000738,Moraes,Tecnologia,11-50,SC,REP-000002
+ACC-000739,Câmara,Agronegócio,11-50,CE,REP-000014
+ACC-000740,Guerra da Conceição - ME,Tecnologia,51-200,MS,REP-000014
+ACC-000741,Mendonça,Varejo,51-200,PA,REP-000014
+ACC-000742,Moraes,Saúde,11-50,AM,REP-000008
+ACC-000743,Fogaça - ME,Serviços Financeiros,11-50,PA,REP-000014
+ACC-000744,Montenegro,Logística,11-50,RO,REP-000009
+ACC-000745,Campos Nascimento S/A,Tecnologia,51-200,PR,REP-000011
+ACC-000746,Lopes,Agronegócio,11-50,AP,REP-000007
+ACC-000747,Aragão,Logística,11-50,MT,REP-000004
+ACC-000748,Araújo,Serviços Financeiros,1-10,DF,REP-000009
+ACC-000749,Abreu,Saúde,51-200,PR,REP-000013
+ACC-000750,Viana Almeida e Filhos,Tecnologia,201-1000,PA,REP-000013
+ACC-000751,Andrade,Indústria,51-200,AM,REP-000011
+ACC-000752,Lopes S/A,Educação,1000+,AM,REP-000002
+ACC-000753,Rocha,Tecnologia,51-200,MS,REP-000015
+ACC-000754,Santos Araújo S.A.,Indústria,11-50,BA,REP-000008
+ACC-000755,Guerra,Varejo,1-10,RN,REP-000002
+ACC-000756,Campos S.A.,Tecnologia,201-1000,AM,REP-000009
+ACC-000757,da Paz S.A.,Logística,1-10,MT,REP-000012
+ACC-000758,Guerra,Tecnologia,51-200,AP,REP-000010
+ACC-000759,da Rosa,Indústria,51-200,PE,REP-000009
+ACC-000760,da Rocha,Saúde,201-1000,AM,REP-000003
+ACC-000761,Duarte S.A.,Tecnologia,51-200,MG,REP-000001
+ACC-000762,Azevedo,Tecnologia,1000+,RJ,REP-000012
+ACC-000763,Teixeira,Tecnologia,1-10,MS,REP-000008
+ACC-000764,Pacheco Freitas Ltda.,Educação,51-200,DF,REP-000014
+ACC-000765,Sousa,Saúde,51-200,PR,REP-000012
+ACC-000766,da Cruz,Serviços Financeiros,51-200,DF,REP-000002
+ACC-000767,Aragão,Serviços Financeiros,51-200,MA,REP-000015
+ACC-000768,Cunha Teixeira S.A.,Educação,51-200,AM,REP-000002
+ACC-000769,Costela,Serviços Financeiros,1000+,RR,REP-000012
+ACC-000770,Sousa,Saúde,201-1000,PA,REP-000009
+ACC-000771,da Conceição,Agronegócio,11-50,DF,REP-000011
+ACC-000772,Aragão,Tecnologia,51-200,AL,REP-000014
+ACC-000773,da Luz,Saúde,51-200,DF,REP-000001
+ACC-000774,Casa Grande,Tecnologia,51-200,MT,REP-000006
+ACC-000775,Campos S.A.,Varejo,51-200,RJ,REP-000004
+ACC-000776,Abreu Almeida e Filhos,Serviços Financeiros,51-200,RR,REP-000009
+ACC-000777,da Costa,Logística,51-200,PB,REP-000012
+ACC-000778,Sales Dias - EI,Tecnologia,51-200,RN,REP-000007
+ACC-000779,Sampaio Barros - ME,Indústria,201-1000,SP,REP-000009
+ACC-000780,Cavalcanti Melo - ME,Agronegócio,51-200,SE,REP-000002
+ACC-000781,Mendes,Tecnologia,201-1000,DF,REP-000001
+ACC-000782,Andrade Pastor - ME,Saúde,11-50,TO,REP-000014
+ACC-000783,Pinto,Educação,1-10,MS,REP-000004
+ACC-000784,Freitas Cardoso S/A,Tecnologia,51-200,PA,REP-000002
+ACC-000785,Borges,Logística,11-50,RJ,REP-000002
+ACC-000786,da Mota da Mota - EI,Indústria,1-10,RS,REP-000008
+ACC-000787,Cavalcanti,Serviços Financeiros,51-200,MT,REP-000008
+ACC-000788,Gonçalves - EI,Tecnologia,201-1000,RR,REP-000012
+ACC-000789,Campos Lima Ltda.,Tecnologia,51-200,GO,REP-000009
+ACC-000790,Abreu Sales Ltda.,Educação,11-50,SE,REP-000014
+ACC-000791,Melo S/A,Varejo,11-50,PE,REP-000011
+ACC-000792,Sousa e Filhos,Logística,11-50,SP,REP-000009
+ACC-000793,Rodrigues Ltda.,Indústria,201-1000,SE,REP-000001
+ACC-000794,da Luz - EI,Tecnologia,201-1000,AM,REP-000007
+ACC-000795,Lima,Tecnologia,51-200,ES,REP-000013
+ACC-000796,da Cunha,Agronegócio,51-200,RO,REP-000009
+ACC-000797,Peixoto S.A.,Varejo,1000+,DF,REP-000004
+ACC-000798,Sá,Logística,51-200,SE,REP-000007
+ACC-000799,Leão Silva S/A,Varejo,11-50,PE,REP-000001
+ACC-000800,da Paz,Tecnologia,1-10,CE,REP-000002
+ACC-000801,Moura,Varejo,201-1000,DF,REP-000002
+ACC-000802,Costa,Agronegócio,201-1000,RR,REP-000013
+ACC-000803,Rios S.A.,Tecnologia,11-50,PA,REP-000013
+ACC-000804,Santos Lopes S.A.,Serviços Financeiros,51-200,MT,REP-000010
+ACC-000805,Cassiano,Logística,51-200,BA,REP-000012
+ACC-000806,Moura,Serviços Financeiros,11-50,RR,REP-000015
+ACC-000807,Martins Pimenta S/A,Tecnologia,11-50,PR,REP-000013
+ACC-000808,Garcia Fernandes - EI,Tecnologia,201-1000,RR,REP-000005
+ACC-000809,Sousa Cardoso e Filhos,Logística,201-1000,TO,REP-000003
+ACC-000810,da Paz Novais - EI,Indústria,51-200,MT,REP-000002
+ACC-000811,Rocha,Tecnologia,1000+,TO,REP-000007
+ACC-000812,Vieira,Serviços Financeiros,51-200,RS,REP-000003
+ACC-000813,Castro,Agronegócio,51-200,AL,REP-000011
+ACC-000814,Viana Viana Ltda.,Agronegócio,1-10,PB,REP-000015
+ACC-000815,da Cunha Cirino - ME,Serviços Financeiros,51-200,PR,REP-000007
+ACC-000816,Albuquerque,Educação,201-1000,PI,REP-000015
+ACC-000817,Vieira Rios e Filhos,Serviços Financeiros,201-1000,PB,REP-000010
+ACC-000818,Rios Pires - EI,Agronegócio,11-50,MG,REP-000014
+ACC-000819,da Mota Ltda.,Varejo,51-200,AM,REP-000009
+ACC-000820,Sampaio,Educação,201-1000,AC,REP-000004
+ACC-000821,Cirino,Varejo,201-1000,PE,REP-000008
+ACC-000822,Mendes,Tecnologia,51-200,AL,REP-000003
+ACC-000823,Alves Alves e Filhos,Serviços Financeiros,201-1000,AP,REP-000005
+ACC-000824,Farias S/A,Agronegócio,1-10,TO,REP-000009
+ACC-000825,Nascimento Borges e Filhos,Varejo,11-50,RR,REP-000006
+ACC-000826,da Rocha Marques - EI,Serviços Financeiros,1000+,TO,REP-000006
+ACC-000827,Leão Ltda.,Varejo,201-1000,MS,REP-000011
+ACC-000828,Cardoso e Filhos,Serviços Financeiros,201-1000,DF,REP-000002
+ACC-000829,Souza,Indústria,1-10,RR,REP-000008
+ACC-000830,Campos,Serviços Financeiros,1-10,PE,REP-000003
+ACC-000831,Fernandes - EI,Serviços Financeiros,201-1000,ES,REP-000011
+ACC-000832,da Costa,Varejo,201-1000,RR,REP-000007
+ACC-000833,Caldeira Pastor S/A,Saúde,201-1000,MS,REP-000009
+ACC-000834,Peixoto Mendonça S/A,Tecnologia,11-50,CE,REP-000009
+ACC-000835,Caldeira,Saúde,1000+,PE,REP-000011
+ACC-000836,Ribeiro,Serviços Financeiros,11-50,ES,REP-000015
+ACC-000837,Vargas Nunes - EI,Varejo,1000+,PR,REP-000001
+ACC-000838,Garcia e Filhos,Serviços Financeiros,1-10,BA,REP-000009
+ACC-000839,Vargas Macedo e Filhos,Serviços Financeiros,51-200,MS,REP-000005
+ACC-000840,Cassiano - ME,Saúde,11-50,BA,REP-000014
+ACC-000841,Ramos Ltda.,Agronegócio,1-10,AP,REP-000008
+ACC-000842,da Luz,Indústria,201-1000,CE,REP-000003
+ACC-000843,Pastor,Indústria,51-200,SP,REP-000002
+ACC-000844,Pacheco,Varejo,1000+,MT,REP-000001
+ACC-000845,Pereira Souza e Filhos,Logística,1000+,RO,REP-000006
+ACC-000846,Novais,Educação,11-50,PR,REP-000011
+ACC-000847,Cardoso S/A,Serviços Financeiros,11-50,RO,REP-000014
+ACC-000848,Dias,Indústria,1000+,PR,REP-000010
+ACC-000849,Santos Martins S.A.,Tecnologia,11-50,PI,REP-000015
+ACC-000850,Garcia,Indústria,201-1000,PR,REP-000005
+ACC-000851,Araújo,Tecnologia,11-50,PI,REP-000008
+ACC-000852,Novais Novais - EI,Tecnologia,201-1000,RS,REP-000002
+ACC-000853,Novais Santos - ME,Agronegócio,11-50,AM,REP-000006
+ACC-000854,Santos,Serviços Financeiros,51-200,PB,REP-000010
+ACC-000855,Cirino Ribeiro - ME,Varejo,51-200,PA,REP-000012
+ACC-000856,Nunes S.A.,Logística,11-50,PE,REP-000002
+ACC-000857,Cassiano - ME,Logística,1-10,SP,REP-000014
+ACC-000858,Souza,Serviços Financeiros,51-200,RN,REP-000013
+ACC-000859,Alves,Tecnologia,11-50,PE,REP-000014
+ACC-000860,Pastor Ltda.,Saúde,51-200,PA,REP-000011
+ACC-000861,Novais Guerra - EI,Agronegócio,51-200,PA,REP-000007
+ACC-000862,Sales,Indústria,11-50,SE,REP-000008
+ACC-000863,Borges,Indústria,51-200,MA,REP-000005
+ACC-000864,Silveira,Tecnologia,1-10,AP,REP-000007
+ACC-000865,Dias,Varejo,11-50,SC,REP-000015
+ACC-000866,Barbosa Pimenta e Filhos,Saúde,11-50,RR,REP-000011
+ACC-000867,Sousa Fonseca Ltda.,Educação,51-200,SE,REP-000001
+ACC-000868,da Mata,Varejo,1-10,ES,REP-000006
+ACC-000869,Ferreira Casa Grande Ltda.,Agronegócio,11-50,AL,REP-000004
+ACC-000870,Mendonça Ltda.,Agronegócio,51-200,DF,REP-000005
+ACC-000871,Martins,Indústria,201-1000,MT,REP-000004
+ACC-000872,Guerra,Logística,1000+,AL,REP-000010
+ACC-000873,Marques Ferreira e Filhos,Logística,1-10,MA,REP-000011
+ACC-000874,Fernandes,Indústria,201-1000,MS,REP-000008
+ACC-000875,Santos Sales S/A,Varejo,11-50,RN,REP-000008
+ACC-000876,Alves,Agronegócio,201-1000,CE,REP-000010
+ACC-000877,Araújo,Saúde,51-200,MG,REP-000001
+ACC-000878,Pimenta,Tecnologia,51-200,AL,REP-000006
+ACC-000879,Vasconcelos,Serviços Financeiros,11-50,RS,REP-000011
+ACC-000880,Melo,Varejo,11-50,PB,REP-000014
+ACC-000881,Pimenta S.A.,Tecnologia,201-1000,RJ,REP-000011
+ACC-000882,Rezende Jesus - ME,Saúde,51-200,PI,REP-000005
+ACC-000883,Sá,Agronegócio,11-50,DF,REP-000010
+ACC-000884,das Neves,Indústria,11-50,GO,REP-000015
+ACC-000885,Machado,Indústria,51-200,PI,REP-000014
+ACC-000886,Peixoto Ltda.,Indústria,11-50,MG,REP-000013
+ACC-000887,Fogaça,Educação,1000+,PB,REP-000006
+ACC-000888,Sá da Costa Ltda.,Tecnologia,1-10,PA,REP-000007
+ACC-000889,Cardoso Machado Ltda.,Tecnologia,51-200,AM,REP-000006
+ACC-000890,Fonseca Caldeira S.A.,Serviços Financeiros,11-50,CE,REP-000001
+ACC-000891,da Costa,Saúde,1-10,AM,REP-000002
+ACC-000892,Camargo - ME,Educação,51-200,PB,REP-000005
+ACC-000893,Cavalcante Ltda.,Educação,11-50,PR,REP-000010
+ACC-000894,Sá S/A,Serviços Financeiros,1000+,GO,REP-000006
+ACC-000895,Sá,Varejo,201-1000,SP,REP-000009
+ACC-000896,da Cunha,Varejo,51-200,CE,REP-000014
+ACC-000897,Fogaça - EI,Tecnologia,201-1000,MS,REP-000004
+ACC-000898,Cunha,Varejo,11-50,SE,REP-000015
+ACC-000899,Correia Marques - EI,Serviços Financeiros,51-200,RS,REP-000008
+ACC-000900,Cirino,Saúde,1000+,SC,REP-000011
+ACC-000901,da Cruz,Agronegócio,11-50,AC,REP-000002
+ACC-000902,Fernandes,Saúde,51-200,TO,REP-000010
+ACC-000903,Santos,Logística,201-1000,GO,REP-000009
+ACC-000904,Sales,Logística,11-50,CE,REP-000012
+ACC-000905,Pimenta,Agronegócio,201-1000,RR,REP-000002
+ACC-000906,Araújo - ME,Indústria,1-10,AC,REP-000006
+ACC-000907,Nascimento,Saúde,201-1000,MS,REP-000015
+ACC-000908,Montenegro,Educação,1-10,RO,REP-000001
+ACC-000909,Fogaça,Saúde,51-200,PB,REP-000010
+ACC-000910,Novaes,Varejo,201-1000,SE,REP-000015
+ACC-000911,Ribeiro,Serviços Financeiros,11-50,PR,REP-000014
+ACC-000912,Costa,Tecnologia,51-200,PE,REP-000004
+ACC-000913,Garcia,Varejo,11-50,RJ,REP-000006
+ACC-000914,Martins Sales Ltda.,Serviços Financeiros,51-200,TO,REP-000012
+ACC-000915,Farias,Indústria,51-200,SP,REP-000014
+ACC-000916,Nunes,Varejo,51-200,RN,REP-000010
+ACC-000917,Casa Grande Cunha - ME,Agronegócio,1-10,CE,REP-000012
+ACC-000918,Rezende,Tecnologia,201-1000,AC,REP-000001
+ACC-000919,Caldeira Vasconcelos Ltda.,Serviços Financeiros,201-1000,PE,REP-000009
+ACC-000920,Lima Marques e Filhos,Indústria,201-1000,AP,REP-000006
+ACC-000921,Sales,Tecnologia,1-10,PA,REP-000008
+ACC-000922,Rocha e Filhos,Tecnologia,201-1000,SP,REP-000012
+ACC-000923,Pimenta,Varejo,51-200,TO,REP-000003
+ACC-000924,Brito Fogaça - EI,Logística,51-200,MT,REP-000008
+ACC-000925,Gomes S.A.,Varejo,201-1000,RN,REP-000005
+ACC-000926,Aparecida Farias - EI,Serviços Financeiros,51-200,GO,REP-000011
+ACC-000927,Sampaio Cavalcanti S.A.,Varejo,1-10,CE,REP-000008
+ACC-000928,Macedo,Agronegócio,51-200,MA,REP-000010
+ACC-000929,Moraes Pimenta Ltda.,Tecnologia,11-50,RR,REP-000010
+ACC-000930,Sales,Tecnologia,1-10,RR,REP-000006
+ACC-000931,Peixoto Sousa Ltda.,Indústria,11-50,ES,REP-000013
+ACC-000932,Pimenta Abreu - EI,Educação,201-1000,AP,REP-000011
+ACC-000933,Abreu da Luz S.A.,Serviços Financeiros,11-50,MS,REP-000006
+ACC-000934,Costela S.A.,Agronegócio,11-50,MA,REP-000003
+ACC-000935,Correia S.A.,Varejo,11-50,PE,REP-000003
+ACC-000936,Moura Câmara S/A,Logística,51-200,MT,REP-000007
+ACC-000937,Silva S.A.,Tecnologia,1000+,GO,REP-000008
+ACC-000938,Sá e Filhos,Tecnologia,1-10,PE,REP-000006
+ACC-000939,Gonçalves Brito e Filhos,Saúde,11-50,PA,REP-000010
+ACC-000940,Cardoso,Tecnologia,11-50,SE,REP-000012
+ACC-000941,Pimenta Borges - EI,Educação,11-50,PI,REP-000008
+ACC-000942,Ferreira da Mata - EI,Tecnologia,1-10,RJ,REP-000009
+ACC-000943,da Rocha Brito S.A.,Logística,11-50,PA,REP-000010
+ACC-000944,Novaes,Educação,201-1000,PB,REP-000002
+ACC-000945,Siqueira Albuquerque Ltda.,Tecnologia,51-200,MT,REP-000014
+ACC-000946,Pastor,Logística,1000+,PR,REP-000009
+ACC-000947,Moreira,Saúde,11-50,GO,REP-000010
+ACC-000948,Dias,Saúde,11-50,PA,REP-000006
+ACC-000949,Sales - EI,Tecnologia,51-200,AC,REP-000010
+ACC-000950,Oliveira Teixeira S/A,Serviços Financeiros,11-50,RJ,REP-000008
+ACC-000951,das Neves,Varejo,201-1000,PR,REP-000011
+ACC-000952,Cavalcante,Saúde,201-1000,MG,REP-000004
+ACC-000953,Cardoso Ltda.,Tecnologia,201-1000,RS,REP-000011
+ACC-000954,Farias,Logística,51-200,MT,REP-000012
+ACC-000955,Câmara - EI,Tecnologia,11-50,RS,REP-000009
+ACC-000956,Moraes,Varejo,11-50,MT,REP-000010
+ACC-000957,Pimenta,Tecnologia,11-50,TO,REP-000003
+ACC-000958,Novais - ME,Agronegócio,1-10,RJ,REP-000007
+ACC-000959,Vargas,Serviços Financeiros,11-50,SC,REP-000002
+ACC-000960,Monteiro,Indústria,51-200,PI,REP-000007
+ACC-000961,da Cruz,Serviços Financeiros,51-200,ES,REP-000015
+ACC-000962,Pereira,Educação,51-200,SE,REP-000012
+ACC-000963,da Luz S/A,Varejo,11-50,AC,REP-000003
+ACC-000964,Nascimento,Tecnologia,1-10,SE,REP-000015
+ACC-000965,Rezende S.A.,Tecnologia,1000+,PB,REP-000013
+ACC-000966,Farias S/A,Serviços Financeiros,51-200,BA,REP-000004
+ACC-000967,Sales,Serviços Financeiros,11-50,RS,REP-000014
+ACC-000968,Rezende Novais Ltda.,Tecnologia,11-50,RR,REP-000010
+ACC-000969,Azevedo,Serviços Financeiros,1-10,PR,REP-000001
+ACC-000970,Gonçalves S/A,Serviços Financeiros,11-50,AC,REP-000012
+ACC-000971,Martins Ltda.,Serviços Financeiros,201-1000,ES,REP-000006
+ACC-000972,Oliveira,Saúde,11-50,SE,REP-000015
+ACC-000973,Sá Vargas - EI,Logística,201-1000,BA,REP-000005
+ACC-000974,Moreira,Logística,11-50,AM,REP-000007
+ACC-000975,Lima,Logística,1-10,ES,REP-000007
+ACC-000976,Lima,Agronegócio,201-1000,MT,REP-000011
+ACC-000977,Ferreira,Indústria,201-1000,RO,REP-000004
+ACC-000978,Rios,Agronegócio,11-50,DF,REP-000009
+ACC-000979,da Rosa - EI,Tecnologia,1-10,PE,REP-000003
+ACC-000980,Carvalho,Serviços Financeiros,11-50,TO,REP-000005
+ACC-000981,Brito,Agronegócio,1-10,PI,REP-000014
+ACC-000982,Camargo,Tecnologia,51-200,MS,REP-000014
+ACC-000983,Melo Araújo - EI,Logística,1000+,DF,REP-000008
+ACC-000984,da Mota,Indústria,51-200,DF,REP-000008
+ACC-000985,Mendes,Tecnologia,51-200,MG,REP-000006
+ACC-000986,Cassiano e Filhos,Educação,201-1000,TO,REP-000009
+ACC-000987,Pimenta,Indústria,11-50,PI,REP-000009
+ACC-000988,Guerra,Educação,1-10,TO,REP-000012
+ACC-000989,Moraes - ME,Saúde,1-10,RS,REP-000002
+ACC-000990,Cassiano Cavalcanti - EI,Varejo,51-200,GO,REP-000014
+ACC-000991,da Luz,Varejo,11-50,BA,REP-000009
+ACC-000992,Mendonça,Educação,51-200,PE,REP-000003
+ACC-000993,da Rosa,Serviços Financeiros,51-200,MS,REP-000001
+ACC-000994,Pinto,Saúde,51-200,CE,REP-000004
+ACC-000995,Vieira Ltda.,Serviços Financeiros,1-10,AL,REP-000007
+ACC-000996,Sales - ME,Logística,51-200,RR,REP-000011
+ACC-000997,Borges,Tecnologia,201-1000,PR,REP-000014
+ACC-000998,Teixeira Novaes e Filhos,Tecnologia,11-50,PE,REP-000013
+ACC-000999,Novaes Vieira e Filhos,Serviços Financeiros,201-1000,AC,REP-000011
+ACC-001000,Jesus,Saúde,11-50,RS,REP-000003
+ACC-001001,Montenegro Guerra - EI,Indústria,11-50,RS,REP-000013
+ACC-001002,Moura Moraes S/A,Varejo,51-200,GO,REP-000010
+ACC-001003,Moraes Vieira - EI,Tecnologia,201-1000,PB,REP-000007
+ACC-001004,Pires,Logística,201-1000,MA,REP-000012
+ACC-001005,Azevedo Fonseca e Filhos,Agronegócio,11-50,RO,REP-000014
+ACC-001006,Novaes Silva S.A.,Saúde,11-50,RJ,REP-000010
+ACC-001007,Nunes,Logística,1000+,MS,REP-000011
+ACC-001008,Silveira,Tecnologia,51-200,DF,REP-000014
+ACC-001009,Rodrigues Garcia Ltda.,Indústria,11-50,SE,REP-000013
+ACC-001010,Leão,Tecnologia,11-50,GO,REP-000006
+ACC-001011,Nunes - EI,Serviços Financeiros,51-200,MA,REP-000012
+ACC-001012,da Cunha,Varejo,1-10,MS,REP-000005
+ACC-001013,Pereira - EI,Tecnologia,1-10,RO,REP-000014
+ACC-001014,Viana,Varejo,11-50,RJ,REP-000008
+ACC-001015,Cassiano Leão - ME,Serviços Financeiros,11-50,GO,REP-000006
+ACC-001016,Vieira,Varejo,51-200,RO,REP-000012
+ACC-001017,Borges Ltda.,Educação,1-10,AC,REP-000006
+ACC-001018,Moraes,Serviços Financeiros,11-50,GO,REP-000004
+ACC-001019,Albuquerque,Tecnologia,51-200,CE,REP-000005
+ACC-001020,Montenegro,Varejo,1-10,TO,REP-000011
+ACC-001021,da Paz Vasconcelos - ME,Varejo,1-10,AP,REP-000012
+ACC-001022,Silva Moura S.A.,Tecnologia,1000+,SE,REP-000003
+ACC-001023,Freitas Nogueira S/A,Agronegócio,51-200,SP,REP-000004
+ACC-001024,Rezende Casa Grande Ltda.,Saúde,201-1000,PR,REP-000015
+ACC-001025,Cardoso Montenegro Ltda.,Varejo,1-10,PB,REP-000009
+ACC-001026,Fogaça da Conceição Ltda.,Tecnologia,51-200,PA,REP-000014
+ACC-001027,Campos Ltda.,Agronegócio,201-1000,PI,REP-000002
+ACC-001028,Montenegro,Varejo,201-1000,SE,REP-000014
+ACC-001029,Costela e Filhos,Tecnologia,201-1000,PR,REP-000013
+ACC-001030,Garcia Pinto S.A.,Saúde,51-200,BA,REP-000006
+ACC-001031,Freitas - ME,Varejo,51-200,PB,REP-000011
+ACC-001032,da Conceição,Tecnologia,11-50,AM,REP-000003
+ACC-001033,Pacheco Moura - ME,Tecnologia,51-200,AM,REP-000010
+ACC-001034,Garcia,Serviços Financeiros,51-200,RO,REP-000008
+ACC-001035,da Cunha,Agronegócio,201-1000,AP,REP-000015
+ACC-001036,Fonseca,Logística,51-200,RN,REP-000013
+ACC-001037,Borges Caldeira S/A,Agronegócio,51-200,RR,REP-000009
+ACC-001038,Vieira Gomes S/A,Indústria,51-200,AC,REP-000013
+ACC-001039,Costela,Varejo,1-10,AC,REP-000006
+ACC-001040,Leão Oliveira - ME,Varejo,51-200,SE,REP-000015
+ACC-001041,Silveira,Varejo,51-200,PR,REP-000005
+ACC-001042,Rezende Garcia - EI,Varejo,11-50,DF,REP-000001
+ACC-001043,Melo,Indústria,51-200,DF,REP-000003
+ACC-001044,Castro,Serviços Financeiros,11-50,AL,REP-000014
+ACC-001045,Araújo Pereira - EI,Varejo,201-1000,RS,REP-000013
+ACC-001046,da Rosa,Saúde,51-200,BA,REP-000003
+ACC-001047,Castro e Filhos,Saúde,11-50,PI,REP-000007
+ACC-001048,Duarte,Logística,11-50,GO,REP-000006
+ACC-001049,Camargo Duarte S/A,Tecnologia,11-50,PA,REP-000008
+ACC-001050,Araújo e Filhos,Serviços Financeiros,51-200,GO,REP-000003
+ACC-001051,Brito Aragão Ltda.,Varejo,11-50,RJ,REP-000002
+ACC-001052,Viana,Serviços Financeiros,201-1000,MS,REP-000003
+ACC-001053,Fernandes,Logística,11-50,AC,REP-000008
+ACC-001054,Caldeira Marques e Filhos,Indústria,1000+,ES,REP-000007
+ACC-001055,Porto e Filhos,Logística,51-200,RO,REP-000002
+ACC-001056,Cirino,Varejo,51-200,AM,REP-000002
+ACC-001057,Machado Vargas S.A.,Educação,11-50,PI,REP-000009
+ACC-001058,Vasconcelos,Saúde,11-50,MA,REP-000009
+ACC-001059,Guerra - ME,Indústria,1000+,PE,REP-000012
+ACC-001060,Siqueira,Varejo,51-200,AL,REP-000011
+ACC-001061,Costa - EI,Logística,51-200,MT,REP-000014
+ACC-001062,Câmara Pastor e Filhos,Tecnologia,11-50,PB,REP-000002
+ACC-001063,Costa,Saúde,51-200,SC,REP-000013
+ACC-001064,Silva Ltda.,Serviços Financeiros,51-200,SC,REP-000008
+ACC-001065,Sá,Tecnologia,51-200,MG,REP-000003
+ACC-001066,da Paz,Saúde,1-10,PE,REP-000008
+ACC-001067,da Paz Casa Grande e Filhos,Tecnologia,1000+,GO,REP-000011
+ACC-001068,Cavalcante S/A,Saúde,51-200,TO,REP-000009
+ACC-001069,Cunha,Educação,1000+,SE,REP-000013
+ACC-001070,Marques Mendes - ME,Tecnologia,51-200,SE,REP-000004
+ACC-001071,da Paz,Tecnologia,201-1000,PR,REP-000010
+ACC-001072,Nascimento,Varejo,51-200,SE,REP-000005
+ACC-001073,Câmara Siqueira e Filhos,Educação,11-50,TO,REP-000005
+ACC-001074,Pereira,Saúde,11-50,RJ,REP-000003
+ACC-001075,da Mata,Serviços Financeiros,11-50,RR,REP-000011
+ACC-001076,Vieira S/A,Tecnologia,51-200,SE,REP-000013
+ACC-001077,Brito,Educação,11-50,PB,REP-000010
+ACC-001078,da Cruz e Filhos,Indústria,1000+,PE,REP-000006
+ACC-001079,Ramos,Educação,51-200,CE,REP-000012
+ACC-001080,Andrade Castro S/A,Serviços Financeiros,11-50,DF,REP-000012
+ACC-001081,Cassiano Peixoto Ltda.,Varejo,11-50,PR,REP-000012
+ACC-001082,Moraes,Indústria,201-1000,RN,REP-000001
+ACC-001083,Moreira,Logística,11-50,PA,REP-000013
+ACC-001084,Farias da Mata Ltda.,Logística,51-200,MA,REP-000008
+ACC-001085,Nogueira,Tecnologia,11-50,MS,REP-000001
+ACC-001086,Souza,Indústria,11-50,AM,REP-000004
+ACC-001087,Leão Ltda.,Educação,51-200,MA,REP-000012
+ACC-001088,da Costa S.A.,Indústria,11-50,BA,REP-000013
+ACC-001089,Silveira,Varejo,51-200,TO,REP-000002
+ACC-001090,Monteiro Ferreira - ME,Logística,1-10,DF,REP-000012
+ACC-001091,Camargo,Tecnologia,11-50,MT,REP-000015
+ACC-001092,Ferreira e Filhos,Agronegócio,201-1000,SC,REP-000005
+ACC-001093,Machado S/A,Serviços Financeiros,201-1000,TO,REP-000015
+ACC-001094,Rodrigues,Agronegócio,51-200,PI,REP-000008
+ACC-001095,da Paz,Agronegócio,1-10,PR,REP-000001
+ACC-001096,Pereira,Agronegócio,51-200,MA,REP-000008
+ACC-001097,Novaes,Tecnologia,51-200,RN,REP-000010
+ACC-001098,Rios,Logística,51-200,CE,REP-000015
+ACC-001099,Ramos,Serviços Financeiros,11-50,RS,REP-000004
+ACC-001100,Gonçalves Ltda.,Tecnologia,11-50,PE,REP-000009
+ACC-001101,Garcia Cardoso - EI,Serviços Financeiros,51-200,MS,REP-000013
+ACC-001102,Ferreira S.A.,Tecnologia,11-50,AM,REP-000012
+ACC-001103,Pacheco e Filhos,Agronegócio,1-10,DF,REP-000011
+ACC-001104,Alves,Saúde,1-10,ES,REP-000012
+ACC-001105,Pacheco Ltda.,Indústria,201-1000,AC,REP-000008
+ACC-001106,Cavalcanti e Filhos,Indústria,11-50,DF,REP-000007
+ACC-001107,Silveira Pastor Ltda.,Indústria,11-50,AC,REP-000009
+ACC-001108,da Costa Mendonça - EI,Tecnologia,201-1000,PA,REP-000011
+ACC-001109,Pacheco S/A,Serviços Financeiros,1-10,PR,REP-000015
+ACC-001110,Casa Grande,Tecnologia,11-50,PI,REP-000009
+ACC-001111,Vasconcelos Marques - EI,Tecnologia,51-200,MT,REP-000010
+ACC-001112,Moura Aparecida - EI,Varejo,1-10,MG,REP-000010
+ACC-001113,Ferreira e Filhos,Logística,1-10,PR,REP-000005
+ACC-001114,Silva Ltda.,Logística,11-50,BA,REP-000002
+ACC-001115,da Mata - EI,Indústria,201-1000,TO,REP-000005
+ACC-001116,Cirino,Varejo,11-50,ES,REP-000003
+ACC-001117,Silveira,Serviços Financeiros,201-1000,SC,REP-000002
+ACC-001118,Aparecida Ltda.,Saúde,201-1000,SE,REP-000014
+ACC-001119,Guerra,Varejo,11-50,RJ,REP-000007
+ACC-001120,Vasconcelos S/A,Saúde,201-1000,CE,REP-000015
+ACC-001121,Pastor,Educação,11-50,MG,REP-000007
+ACC-001122,Fernandes Santos Ltda.,Saúde,11-50,PR,REP-000015
+ACC-001123,Nunes Câmara - ME,Tecnologia,11-50,SE,REP-000010
+ACC-001124,Freitas e Filhos,Indústria,11-50,PR,REP-000004
+ACC-001125,da Costa da Mata S/A,Tecnologia,1000+,AC,REP-000002
+ACC-001126,Sá,Serviços Financeiros,51-200,MA,REP-000011
+ACC-001127,Cavalcante S.A.,Educação,51-200,RJ,REP-000010
+ACC-001128,Sales e Filhos,Varejo,51-200,RN,REP-000009
+ACC-001129,Sampaio,Tecnologia,1-10,MS,REP-000009
+ACC-001130,Pereira,Agronegócio,1-10,MT,REP-000007
+ACC-001131,Mendes,Serviços Financeiros,11-50,CE,REP-000011
+ACC-001132,das Neves,Tecnologia,51-200,MT,REP-000015
+ACC-001133,Borges Rezende - ME,Tecnologia,11-50,MT,REP-000001
+ACC-001134,Viana da Costa - ME,Indústria,11-50,SP,REP-000013
+ACC-001135,Costa,Varejo,51-200,MG,REP-000002
+ACC-001136,Cardoso Ltda.,Varejo,1000+,GO,REP-000007
+ACC-001137,Lima Ramos - ME,Saúde,201-1000,AM,REP-000009
+ACC-001138,Pereira Sá e Filhos,Logística,201-1000,AM,REP-000007
+ACC-001139,Vasconcelos e Filhos,Educação,11-50,AL,REP-000003
+ACC-001140,Brito,Serviços Financeiros,11-50,SP,REP-000009
+ACC-001141,Rios,Educação,51-200,SC,REP-000009
+ACC-001142,Nogueira S/A,Educação,201-1000,BA,REP-000011
+ACC-001143,Pastor e Filhos,Indústria,1-10,RR,REP-000010
+ACC-001144,Costa,Varejo,51-200,SE,REP-000015
+ACC-001145,Camargo Albuquerque S/A,Varejo,201-1000,MA,REP-000012
+ACC-001146,Novais,Varejo,1-10,PB,REP-000001
+ACC-001147,Farias Machado - EI,Tecnologia,1-10,RR,REP-000013
+ACC-001148,Viana - ME,Varejo,201-1000,SC,REP-000013
+ACC-001149,Silva,Saúde,11-50,PA,REP-000001
+ACC-001150,Albuquerque,Serviços Financeiros,11-50,GO,REP-000002
+ACC-001151,Porto,Saúde,11-50,PA,REP-000005
+ACC-001152,Barbosa,Serviços Financeiros,201-1000,ES,REP-000001
+ACC-001153,Borges S/A,Saúde,11-50,RJ,REP-000006
+ACC-001154,Gonçalves,Logística,201-1000,AL,REP-000014
+ACC-001155,Cavalcanti - EI,Logística,1-10,PB,REP-000011
+ACC-001156,das Neves,Agronegócio,11-50,PR,REP-000008
+ACC-001157,Pacheco,Logística,11-50,RN,REP-000012
+ACC-001158,Cirino,Agronegócio,51-200,RR,REP-000012
+ACC-001159,Silveira Pires e Filhos,Varejo,1-10,MT,REP-000008
+ACC-001160,Silveira S/A,Logística,51-200,CE,REP-000011
+ACC-001161,Camargo - ME,Indústria,51-200,PI,REP-000004
+ACC-001162,Moraes Ltda.,Saúde,11-50,MS,REP-000014
+ACC-001163,Costela - ME,Varejo,51-200,RJ,REP-000007
+ACC-001164,Farias,Tecnologia,11-50,CE,REP-000012
+ACC-001165,Guerra Borges - ME,Varejo,201-1000,MA,REP-000010
+ACC-001166,Moreira,Agronegócio,51-200,AC,REP-000011
+ACC-001167,Moura,Tecnologia,1000+,MT,REP-000014
+ACC-001168,Vargas Ferreira - EI,Logística,11-50,SC,REP-000006
+ACC-001169,Rios da Rocha S.A.,Logística,11-50,AC,REP-000013
+ACC-001170,Siqueira,Logística,51-200,TO,REP-000005
+ACC-001171,Brito,Agronegócio,51-200,MG,REP-000003
+ACC-001172,Sales Fogaça e Filhos,Tecnologia,11-50,RR,REP-000015
+ACC-001173,Farias Pereira - EI,Educação,201-1000,RN,REP-000007
+ACC-001174,Brito,Varejo,51-200,SP,REP-000007
+ACC-001175,Costela,Indústria,1000+,PR,REP-000005
+ACC-001176,das Neves Cavalcante S.A.,Logística,11-50,SC,REP-000002
+ACC-001177,Rocha,Saúde,51-200,RS,REP-000011
+ACC-001178,Cardoso e Filhos,Tecnologia,1-10,MS,REP-000012
+ACC-001179,Araújo,Logística,51-200,SP,REP-000005
+ACC-001180,Albuquerque Fernandes S.A.,Saúde,201-1000,PE,REP-000008
+ACC-001181,Duarte,Varejo,51-200,DF,REP-000010
+ACC-001182,Câmara - EI,Educação,11-50,RN,REP-000007
+ACC-001183,Leão Ramos S/A,Serviços Financeiros,11-50,PE,REP-000008
+ACC-001184,Mendes Duarte S.A.,Saúde,51-200,SP,REP-000006
+ACC-001185,Araújo,Varejo,201-1000,RN,REP-000012
+ACC-001186,Pereira Silva S.A.,Serviços Financeiros,51-200,SC,REP-000004
+ACC-001187,Moura - ME,Varejo,11-50,MT,REP-000004
+ACC-001188,Ramos Cunha S.A.,Educação,1-10,GO,REP-000007
+ACC-001189,Nogueira,Serviços Financeiros,11-50,MS,REP-000011
+ACC-001190,Sales,Serviços Financeiros,51-200,RJ,REP-000012
+ACC-001191,Nogueira - EI,Tecnologia,11-50,PA,REP-000013
+ACC-001192,Mendes,Indústria,201-1000,SE,REP-000011
+ACC-001193,Vargas,Tecnologia,51-200,PR,REP-000005
+ACC-001194,das Neves Sá S/A,Tecnologia,201-1000,SC,REP-000001
+ACC-001195,das Neves Novaes S/A,Educação,11-50,PR,REP-000006
+ACC-001196,Andrade Moura Ltda.,Indústria,11-50,AP,REP-000006
+ACC-001197,Sousa Ltda.,Saúde,51-200,AP,REP-000014
+ACC-001198,Siqueira Marques S.A.,Saúde,51-200,MT,REP-000012
+ACC-001199,Cavalcante Marques e Filhos,Indústria,11-50,SC,REP-000004
+ACC-001200,Caldeira e Filhos,Logística,1-10,MA,REP-000002
+ACC-001201,Rios,Indústria,1-10,RJ,REP-000004
+ACC-001202,Rocha,Indústria,11-50,RJ,REP-000005
+ACC-001203,Silveira,Serviços Financeiros,11-50,RN,REP-000011
+ACC-001204,Fonseca,Logística,11-50,TO,REP-000005
+ACC-001205,da Rocha Garcia S.A.,Indústria,11-50,PB,REP-000014
+ACC-001206,Fernandes,Indústria,11-50,RN,REP-000001
+ACC-001207,Sales Aragão - ME,Saúde,1-10,TO,REP-000009
+ACC-001208,Pacheco S/A,Educação,11-50,MS,REP-000014
+ACC-001209,Jesus,Serviços Financeiros,1-10,CE,REP-000005
+ACC-001210,Aparecida,Indústria,11-50,PR,REP-000007
+ACC-001211,Araújo Nascimento - ME,Saúde,11-50,CE,REP-000004
+ACC-001212,Novais - EI,Agronegócio,11-50,AC,REP-000010
+ACC-001213,Cassiano e Filhos,Serviços Financeiros,51-200,RJ,REP-000004
+ACC-001214,Viana S/A,Logística,11-50,PI,REP-000002
+ACC-001215,Sampaio,Varejo,11-50,PB,REP-000005
+ACC-001216,Cassiano - ME,Agronegócio,51-200,RN,REP-000010
+ACC-001217,Marques - ME,Saúde,201-1000,MT,REP-000011
+ACC-001218,Ribeiro - EI,Serviços Financeiros,51-200,PR,REP-000006
+ACC-001219,Araújo,Logística,1000+,MT,REP-000001
+ACC-001220,Araújo Mendes e Filhos,Saúde,11-50,SE,REP-000012
+ACC-001221,da Rosa e Filhos,Serviços Financeiros,11-50,RN,REP-000011
+ACC-001222,Melo Azevedo S/A,Tecnologia,1000+,MA,REP-000009
+ACC-001223,da Rosa Abreu e Filhos,Educação,51-200,ES,REP-000014
+ACC-001224,Ramos Ltda.,Indústria,11-50,TO,REP-000004
+ACC-001225,Moreira,Saúde,201-1000,TO,REP-000007
+ACC-001226,Cunha Almeida Ltda.,Tecnologia,51-200,RO,REP-000005
+ACC-001227,Macedo,Serviços Financeiros,201-1000,RJ,REP-000002
+ACC-001228,Vieira Sales e Filhos,Agronegócio,51-200,BA,REP-000006
+ACC-001229,Moura Fernandes S/A,Serviços Financeiros,11-50,AC,REP-000001
+ACC-001230,Fogaça Brito S.A.,Serviços Financeiros,1000+,MS,REP-000008
+ACC-001231,Casa Grande - EI,Serviços Financeiros,11-50,RS,REP-000014
+ACC-001232,Fonseca,Serviços Financeiros,11-50,PI,REP-000014
+ACC-001233,Ramos,Varejo,51-200,SC,REP-000014
+ACC-001234,Castro Rodrigues e Filhos,Serviços Financeiros,11-50,BA,REP-000012
+ACC-001235,Brito,Logística,11-50,ES,REP-000014
+ACC-001236,Teixeira,Serviços Financeiros,51-200,AP,REP-000009
+ACC-001237,Moraes Ltda.,Varejo,11-50,CE,REP-000003
+ACC-001238,da Rocha Jesus S/A,Serviços Financeiros,11-50,PB,REP-000012
+ACC-001239,Vargas,Varejo,1-10,MA,REP-000007
+ACC-001240,Alves - EI,Educação,11-50,TO,REP-000013
+ACC-001241,Montenegro - EI,Varejo,51-200,SC,REP-000013
+ACC-001242,Silveira - ME,Indústria,201-1000,AC,REP-000010
+ACC-001243,Machado,Educação,11-50,SC,REP-000005
+ACC-001244,Alves S.A.,Logística,11-50,AP,REP-000009
+ACC-001245,da Paz e Filhos,Tecnologia,11-50,PI,REP-000009
+ACC-001246,Sousa Ltda.,Saúde,11-50,PB,REP-000003
+ACC-001247,Jesus,Logística,51-200,PB,REP-000011
+ACC-001248,Leão da Luz - ME,Logística,51-200,PA,REP-000008
+ACC-001249,Rocha Carvalho - ME,Tecnologia,51-200,RO,REP-000010
+ACC-001250,Pimenta Andrade S/A,Logística,51-200,ES,REP-000009
+ACC-001251,Sousa,Serviços Financeiros,1-10,MT,REP-000013
+ACC-001252,Silva,Educação,201-1000,SE,REP-000006
+ACC-001253,Campos,Indústria,11-50,RO,REP-000004
+ACC-001254,Leão,Tecnologia,201-1000,AC,REP-000008
+ACC-001255,Alves Machado - ME,Agronegócio,51-200,PE,REP-000015
+ACC-001256,Cunha,Indústria,51-200,AP,REP-000008
+ACC-001257,Albuquerque,Educação,201-1000,AM,REP-000002
+ACC-001258,da Conceição,Serviços Financeiros,51-200,AC,REP-000008
+ACC-001259,da Mata - ME,Serviços Financeiros,51-200,MA,REP-000014
+ACC-001260,Lopes,Varejo,51-200,AC,REP-000011
+ACC-001261,Moraes Rios e Filhos,Agronegócio,11-50,DF,REP-000002
+ACC-001262,Mendonça,Varejo,1000+,RN,REP-000007
+ACC-001263,Fogaça das Neves Ltda.,Indústria,201-1000,SC,REP-000011
+ACC-001264,Novais,Agronegócio,11-50,PB,REP-000003
+ACC-001265,Brito,Serviços Financeiros,51-200,RR,REP-000009
+ACC-001266,Rios S.A.,Varejo,51-200,AM,REP-000002
+ACC-001267,Fonseca,Indústria,11-50,MG,REP-000015
+ACC-001268,Gonçalves - EI,Tecnologia,51-200,RN,REP-000004
+ACC-001269,Garcia Farias - ME,Varejo,201-1000,AP,REP-000014
+ACC-001270,Oliveira Camargo - ME,Tecnologia,51-200,PR,REP-000006
+ACC-001271,Farias Castro S/A,Tecnologia,201-1000,RJ,REP-000001
+ACC-001272,Fogaça,Educação,51-200,PB,REP-000001
+ACC-001273,da Conceição,Indústria,201-1000,RJ,REP-000012
+ACC-001274,da Conceição,Logística,11-50,AL,REP-000011
+ACC-001275,Nogueira,Varejo,11-50,RR,REP-000013
+ACC-001276,Campos - EI,Agronegócio,51-200,RS,REP-000004
+ACC-001277,Sá Macedo Ltda.,Serviços Financeiros,11-50,PI,REP-000015
+ACC-001278,da Mata - ME,Serviços Financeiros,11-50,RN,REP-000007
+ACC-001279,da Costa,Educação,201-1000,MT,REP-000006
+ACC-001280,Correia,Tecnologia,201-1000,MS,REP-000006
+ACC-001281,Montenegro Gomes - ME,Logística,11-50,RJ,REP-000006
+ACC-001282,Siqueira S/A,Agronegócio,11-50,SE,REP-000009
+ACC-001283,Pereira,Saúde,201-1000,AM,REP-000014
+ACC-001284,Câmara Gomes - EI,Agronegócio,11-50,GO,REP-000009
+ACC-001285,Nunes,Serviços Financeiros,201-1000,AC,REP-000002
+ACC-001286,Moreira,Agronegócio,51-200,PA,REP-000003
+ACC-001287,Almeida,Serviços Financeiros,51-200,GO,REP-000006
+ACC-001288,da Rocha,Agronegócio,1000+,PR,REP-000006
+ACC-001289,Cardoso S.A.,Serviços Financeiros,1-10,ES,REP-000005
+ACC-001290,Silva,Tecnologia,201-1000,PR,REP-000003
+ACC-001291,Andrade Nunes S.A.,Logística,11-50,PE,REP-000011
+ACC-001292,Casa Grande,Serviços Financeiros,51-200,AM,REP-000013
+ACC-001293,Araújo Cirino S/A,Saúde,51-200,DF,REP-000001
+ACC-001294,da Cunha,Serviços Financeiros,1000+,BA,REP-000008
+ACC-001295,Moraes,Saúde,51-200,DF,REP-000015
+ACC-001296,Caldeira,Logística,1-10,AL,REP-000007
+ACC-001297,Macedo,Agronegócio,11-50,AC,REP-000009
+ACC-001298,Oliveira - EI,Tecnologia,1000+,MS,REP-000010
+ACC-001299,Aragão S.A.,Logística,1-10,AL,REP-000005
+ACC-001300,Freitas Martins Ltda.,Agronegócio,11-50,PR,REP-000012
+ACC-001301,Peixoto,Saúde,11-50,RN,REP-000015
+ACC-001302,Cassiano,Educação,11-50,RS,REP-000011
+ACC-001303,Abreu Novais - ME,Varejo,11-50,RR,REP-000008
+ACC-001304,Cavalcanti,Saúde,51-200,CE,REP-000007
+ACC-001305,Rios Ltda.,Saúde,201-1000,SE,REP-000012
+ACC-001306,Abreu,Indústria,11-50,MT,REP-000008
+ACC-001307,Costa Sá S/A,Varejo,1-10,RN,REP-000013
+ACC-001308,Peixoto e Filhos,Tecnologia,11-50,PA,REP-000004
+ACC-001309,Silveira,Serviços Financeiros,51-200,DF,REP-000009
+ACC-001310,Oliveira,Tecnologia,11-50,MS,REP-000014
+ACC-001311,Teixeira S/A,Indústria,51-200,BA,REP-000001
+ACC-001312,Barbosa Ribeiro S/A,Saúde,1-10,RR,REP-000003
+ACC-001313,Gonçalves,Indústria,201-1000,PR,REP-000007
+ACC-001314,Rezende Abreu e Filhos,Serviços Financeiros,1000+,MT,REP-000011
+ACC-001315,Cardoso S.A.,Tecnologia,1-10,DF,REP-000010
+ACC-001316,Brito,Indústria,11-50,RR,REP-000012
+ACC-001317,Castro,Tecnologia,1-10,ES,REP-000004
+ACC-001318,Rezende,Serviços Financeiros,51-200,AL,REP-000012
+ACC-001319,Cavalcante,Varejo,11-50,SC,REP-000004
+ACC-001320,Siqueira,Serviços Financeiros,51-200,RO,REP-000015
+ACC-001321,Andrade,Educação,1-10,SC,REP-000015
+ACC-001322,Oliveira S/A,Saúde,1-10,PB,REP-000008
+ACC-001323,Gomes - ME,Logística,51-200,MA,REP-000002
+ACC-001324,Caldeira,Agronegócio,201-1000,RR,REP-000006
+ACC-001325,Pereira Peixoto S.A.,Saúde,51-200,AL,REP-000014
+ACC-001326,da Cruz e Filhos,Tecnologia,11-50,MA,REP-000008
+ACC-001327,Moreira - ME,Varejo,51-200,AL,REP-000008
+ACC-001328,da Costa Sampaio Ltda.,Logística,1-10,PE,REP-000012
+ACC-001329,da Costa Monteiro S.A.,Tecnologia,1-10,GO,REP-000002
+ACC-001330,da Rocha,Serviços Financeiros,51-200,PE,REP-000005
+ACC-001331,Câmara,Agronegócio,11-50,AP,REP-000015
+ACC-001332,Cavalcanti da Costa S.A.,Logística,1000+,SE,REP-000008
+ACC-001333,Albuquerque,Serviços Financeiros,11-50,PR,REP-000014
+ACC-001334,da Rosa,Agronegócio,51-200,SC,REP-000002
+ACC-001335,Freitas Pastor S/A,Saúde,201-1000,SP,REP-000007
+ACC-001336,Pastor,Agronegócio,51-200,PB,REP-000008
+ACC-001337,Marques,Logística,51-200,PI,REP-000005
+ACC-001338,Martins,Agronegócio,51-200,MT,REP-000015
+ACC-001339,Aparecida Leão e Filhos,Saúde,201-1000,MT,REP-000007
+ACC-001340,Pinto Pacheco e Filhos,Saúde,201-1000,MS,REP-000004
+ACC-001341,Nascimento,Serviços Financeiros,1-10,CE,REP-000010
+ACC-001342,Costela,Serviços Financeiros,11-50,SP,REP-000003
+ACC-001343,Peixoto,Educação,11-50,SE,REP-000002
+ACC-001344,Pastor e Filhos,Agronegócio,11-50,RS,REP-000014
+ACC-001345,Dias Rodrigues S/A,Agronegócio,201-1000,PE,REP-000014
+ACC-001346,Cardoso - ME,Saúde,11-50,PE,REP-000004
+ACC-001347,Dias - ME,Agronegócio,201-1000,PB,REP-000010
+ACC-001348,Silveira Fogaça e Filhos,Tecnologia,11-50,DF,REP-000013
+ACC-001349,Vieira,Serviços Financeiros,201-1000,SC,REP-000009
+ACC-001350,Cavalcante Sampaio S.A.,Educação,201-1000,PE,REP-000001
+ACC-001351,Duarte,Logística,51-200,PI,REP-000002
+ACC-001352,Siqueira Gonçalves S.A.,Serviços Financeiros,201-1000,RR,REP-000009
+ACC-001353,Albuquerque,Serviços Financeiros,11-50,SP,REP-000004
+ACC-001354,Ferreira S.A.,Educação,11-50,PI,REP-000006
+ACC-001355,Cirino,Varejo,1-10,GO,REP-000007
+ACC-001356,Novais S/A,Saúde,51-200,ES,REP-000007
+ACC-001357,Aparecida e Filhos,Varejo,51-200,AM,REP-000010
+ACC-001358,Siqueira,Logística,1-10,SE,REP-000013
+ACC-001359,da Conceição S.A.,Serviços Financeiros,51-200,TO,REP-000009
+ACC-001360,Santos,Saúde,51-200,AL,REP-000011
+ACC-001361,da Cunha,Saúde,11-50,RJ,REP-000005
+ACC-001362,Lima Siqueira S/A,Indústria,201-1000,BA,REP-000004
+ACC-001363,Fonseca Ltda.,Indústria,11-50,SE,REP-000005
+ACC-001364,Leão,Indústria,51-200,AC,REP-000013
+ACC-001365,Caldeira,Saúde,201-1000,RR,REP-000012
+ACC-001366,Azevedo,Indústria,51-200,AM,REP-000007
+ACC-001367,Camargo,Saúde,11-50,MA,REP-000014
+ACC-001368,da Rocha,Varejo,201-1000,AL,REP-000006
+ACC-001369,Mendes - EI,Educação,51-200,ES,REP-000005
+ACC-001370,Brito - EI,Agronegócio,201-1000,RR,REP-000003
+ACC-001371,Vieira - EI,Tecnologia,51-200,DF,REP-000012
+ACC-001372,Andrade,Varejo,11-50,ES,REP-000005
+ACC-001373,Sampaio,Varejo,201-1000,RN,REP-000007
+ACC-001374,Gomes,Indústria,201-1000,TO,REP-000006
+ACC-001375,Rodrigues,Saúde,11-50,MS,REP-000006
+ACC-001376,das Neves,Varejo,11-50,PI,REP-000011
+ACC-001377,Lima S/A,Educação,51-200,PA,REP-000015
+ACC-001378,Camargo,Saúde,51-200,AC,REP-000010
+ACC-001379,Macedo,Indústria,11-50,RS,REP-000010
+ACC-001380,Rezende - EI,Agronegócio,11-50,RJ,REP-000002
+ACC-001381,da Costa Pereira - ME,Educação,11-50,RO,REP-000010
+ACC-001382,da Rocha Abreu Ltda.,Varejo,51-200,MT,REP-000011
+ACC-001383,Gomes - ME,Varejo,1-10,PB,REP-000013
+ACC-001384,Peixoto Silveira e Filhos,Agronegócio,1-10,SC,REP-000006
+ACC-001385,Costela Nunes S/A,Educação,201-1000,MT,REP-000012
+ACC-001386,Campos e Filhos,Educação,11-50,SE,REP-000006
+ACC-001387,Moura,Logística,201-1000,BA,REP-000009
+ACC-001388,Araújo Leão Ltda.,Agronegócio,51-200,AC,REP-000011
+ACC-001389,Machado Marques - ME,Logística,1-10,GO,REP-000015
+ACC-001390,Campos Fonseca e Filhos,Serviços Financeiros,1-10,PB,REP-000013
+ACC-001391,Machado Porto Ltda.,Varejo,11-50,BA,REP-000011
+ACC-001392,Martins,Varejo,51-200,RN,REP-000008
+ACC-001393,Sales Mendonça - EI,Indústria,11-50,RN,REP-000006
+ACC-001394,Ferreira Pacheco S/A,Educação,51-200,RO,REP-000006
+ACC-001395,Moura,Logística,201-1000,SP,REP-000008
+ACC-001396,Pastor,Tecnologia,51-200,AP,REP-000006
+ACC-001397,Peixoto Ltda.,Indústria,11-50,AM,REP-000009
+ACC-001398,Aparecida S.A.,Agronegócio,201-1000,SP,REP-000007
+ACC-001399,da Cruz,Varejo,1000+,AL,REP-000014
+ACC-001400,Oliveira Cassiano S/A,Serviços Financeiros,1-10,AC,REP-000013
+ACC-001401,Vieira,Agronegócio,51-200,ES,REP-000009
+ACC-001402,da Mota Silva S/A,Serviços Financeiros,51-200,DF,REP-000007
+ACC-001403,Dias,Saúde,51-200,SP,REP-000003
+ACC-001404,Gomes,Indústria,1-10,SP,REP-000004
+ACC-001405,da Luz,Educação,11-50,RR,REP-000007
+ACC-001406,Lima,Logística,51-200,ES,REP-000007
+ACC-001407,Freitas Silveira Ltda.,Tecnologia,201-1000,MS,REP-000011
+ACC-001408,Vasconcelos - ME,Tecnologia,201-1000,GO,REP-000006
+ACC-001409,da Luz,Tecnologia,1-10,PR,REP-000010
+ACC-001410,Silveira e Filhos,Agronegócio,11-50,RJ,REP-000010
+ACC-001411,Nogueira e Filhos,Saúde,11-50,AM,REP-000014
+ACC-001412,Borges,Tecnologia,51-200,PR,REP-000003
+ACC-001413,Freitas,Tecnologia,11-50,SC,REP-000011
+ACC-001414,Garcia Vargas - EI,Logística,11-50,AP,REP-000014
+ACC-001415,da Mota,Saúde,51-200,PR,REP-000010
+ACC-001416,Souza,Saúde,51-200,GO,REP-000003
+ACC-001417,Machado,Tecnologia,201-1000,SC,REP-000015
+ACC-001418,Albuquerque S.A.,Tecnologia,11-50,AP,REP-000008
+ACC-001419,Andrade Andrade - ME,Varejo,1000+,MS,REP-000001
+ACC-001420,Cavalcante - EI,Serviços Financeiros,51-200,RO,REP-000013
+ACC-001421,Câmara - ME,Varejo,201-1000,TO,REP-000004
+ACC-001422,Novaes Abreu S.A.,Educação,1000+,RR,REP-000006
+ACC-001423,Ribeiro Ramos S.A.,Saúde,201-1000,PR,REP-000008
+ACC-001424,Sampaio,Logística,51-200,PE,REP-000003
+ACC-001425,das Neves,Agronegócio,51-200,RR,REP-000014
+ACC-001426,Alves,Varejo,201-1000,PB,REP-000001
+ACC-001427,Camargo Caldeira - ME,Educação,51-200,RO,REP-000007
+ACC-001428,da Costa Ltda.,Serviços Financeiros,201-1000,PB,REP-000005
+ACC-001429,Leão e Filhos,Indústria,11-50,PE,REP-000008
+ACC-001430,Almeida Rezende - ME,Indústria,1-10,AL,REP-000008
+ACC-001431,Ferreira,Serviços Financeiros,51-200,RO,REP-000006
+ACC-001432,Vargas Cavalcante e Filhos,Saúde,51-200,CE,REP-000013
+ACC-001433,Albuquerque - EI,Indústria,51-200,DF,REP-000014
+ACC-001434,Monteiro,Educação,201-1000,PA,REP-000010
+ACC-001435,Camargo - EI,Serviços Financeiros,11-50,CE,REP-000002
+ACC-001436,Câmara,Indústria,11-50,RS,REP-000010
+ACC-001437,Costela,Tecnologia,51-200,AM,REP-000001
+ACC-001438,Barbosa S/A,Serviços Financeiros,201-1000,ES,REP-000007
+ACC-001439,Pimenta,Logística,51-200,RS,REP-000015
+ACC-001440,Costela Camargo - EI,Indústria,1000+,SP,REP-000004
+ACC-001441,Vieira,Logística,51-200,RO,REP-000010
+ACC-001442,Mendonça,Agronegócio,201-1000,PI,REP-000011
+ACC-001443,da Cruz,Educação,11-50,CE,REP-000013
+ACC-001444,Machado - ME,Tecnologia,201-1000,CE,REP-000007
+ACC-001445,Pires Nogueira - ME,Educação,11-50,RJ,REP-000001
+ACC-001446,Sá Gonçalves - ME,Saúde,11-50,RO,REP-000003
+ACC-001447,Pereira,Agronegócio,201-1000,AP,REP-000004
+ACC-001448,Cirino,Indústria,51-200,DF,REP-000009
+ACC-001449,Almeida,Educação,201-1000,MT,REP-000002
+ACC-001450,Guerra e Filhos,Saúde,201-1000,RJ,REP-000011
+ACC-001451,Moraes,Tecnologia,201-1000,PB,REP-000015
+ACC-001452,da Luz,Indústria,11-50,DF,REP-000015
+ACC-001453,Caldeira - EI,Tecnologia,201-1000,RO,REP-000010
+ACC-001454,Freitas Ltda.,Serviços Financeiros,51-200,MG,REP-000001
+ACC-001455,Peixoto,Indústria,51-200,RO,REP-000009
+ACC-001456,Moura,Indústria,11-50,PE,REP-000015
+ACC-001457,Novaes da Paz S.A.,Saúde,1-10,ES,REP-000002
+ACC-001458,Pastor e Filhos,Tecnologia,11-50,MA,REP-000009
+ACC-001459,Moura S/A,Tecnologia,1-10,RO,REP-000009
+ACC-001460,Barros Pacheco S.A.,Logística,201-1000,BA,REP-000010
+ACC-001461,Caldeira Freitas - EI,Saúde,1000+,PB,REP-000004
+ACC-001462,Moura,Indústria,51-200,RN,REP-000004
+ACC-001463,Azevedo S/A,Serviços Financeiros,51-200,SE,REP-000006
+ACC-001464,Cavalcante,Serviços Financeiros,11-50,AC,REP-000012
+ACC-001465,Campos,Varejo,11-50,PI,REP-000006
+ACC-001466,Novais,Tecnologia,51-200,GO,REP-000015
+ACC-001467,Borges S/A,Tecnologia,11-50,PB,REP-000008
+ACC-001468,Lima,Agronegócio,51-200,MG,REP-000001
+ACC-001469,Nascimento,Tecnologia,11-50,GO,REP-000014
+ACC-001470,Sampaio e Filhos,Indústria,1-10,SP,REP-000004
+ACC-001471,da Mata,Varejo,1000+,BA,REP-000004
+ACC-001472,da Rocha,Saúde,11-50,PA,REP-000013
+ACC-001473,Ferreira,Tecnologia,11-50,TO,REP-000007
+ACC-001474,Rocha e Filhos,Tecnologia,51-200,MG,REP-000006
+ACC-001475,Nunes,Educação,51-200,ES,REP-000008
+ACC-001476,Gomes Barbosa S.A.,Serviços Financeiros,51-200,TO,REP-000005
+ACC-001477,Garcia,Agronegócio,51-200,PR,REP-000008
+ACC-001478,Ramos,Educação,51-200,PI,REP-000003
+ACC-001479,Rezende - ME,Logística,51-200,RS,REP-000005
+ACC-001480,da Mata,Tecnologia,1-10,RR,REP-000007
+ACC-001481,Siqueira Borges S/A,Tecnologia,51-200,PE,REP-000008
+ACC-001482,Melo - ME,Agronegócio,51-200,RS,REP-000007
+ACC-001483,da Paz,Agronegócio,51-200,SC,REP-000014
+ACC-001484,Casa Grande,Saúde,201-1000,SE,REP-000003
+ACC-001485,Vieira,Serviços Financeiros,11-50,RS,REP-000006
+ACC-001486,Macedo - ME,Serviços Financeiros,11-50,RN,REP-000004
+ACC-001487,Cirino - ME,Serviços Financeiros,51-200,CE,REP-000007
+ACC-001488,Ferreira S/A,Logística,201-1000,SE,REP-000007
+ACC-001489,Gonçalves Rezende e Filhos,Tecnologia,11-50,ES,REP-000015
+ACC-001490,Lima,Serviços Financeiros,1-10,MA,REP-000007
+ACC-001491,Sampaio Nogueira - EI,Saúde,11-50,TO,REP-000014
+ACC-001492,Ribeiro Camargo S/A,Varejo,1-10,AL,REP-000002
+ACC-001493,Cunha Almeida S/A,Saúde,51-200,RJ,REP-000006
+ACC-001494,Andrade,Serviços Financeiros,1-10,AM,REP-000009
+ACC-001495,Silveira Rocha S/A,Serviços Financeiros,51-200,PR,REP-000014
+ACC-001496,Freitas,Educação,51-200,GO,REP-000011
+ACC-001497,Pires Cardoso S/A,Agronegócio,11-50,RO,REP-000006
+ACC-001498,das Neves Ltda.,Saúde,1000+,MA,REP-000013
+ACC-001499,Oliveira,Tecnologia,201-1000,AM,REP-000007
+ACC-001500,Duarte,Varejo,51-200,AL,REP-000002
+ACC-001501,Vasconcelos Brito e Filhos,Logística,11-50,TO,REP-000004
+ACC-001502,Sales da Mata Ltda.,Saúde,51-200,BA,REP-000002
+ACC-001503,Freitas das Neves Ltda.,Saúde,51-200,PE,REP-000001
+ACC-001504,Cardoso,Serviços Financeiros,11-50,AP,REP-000010
+ACC-001505,Casa Grande,Educação,1-10,RS,REP-000003
+ACC-001506,Sampaio Ltda.,Varejo,11-50,GO,REP-000004
+ACC-001507,Sales Borges S.A.,Educação,201-1000,RJ,REP-000003
+ACC-001508,Rodrigues Vasconcelos S.A.,Serviços Financeiros,51-200,AM,REP-000002
+ACC-001509,Camargo Barbosa e Filhos,Tecnologia,51-200,TO,REP-000007
+ACC-001510,Araújo - EI,Saúde,51-200,AC,REP-000005
+ACC-001511,Sousa Machado - EI,Serviços Financeiros,11-50,CE,REP-000002
+ACC-001512,Rodrigues,Varejo,51-200,MS,REP-000007
+ACC-001513,Gomes Siqueira Ltda.,Saúde,11-50,SC,REP-000012
+ACC-001514,Macedo,Serviços Financeiros,51-200,SC,REP-000006
+ACC-001515,Macedo,Educação,51-200,BA,REP-000007
+ACC-001516,Fonseca Caldeira Ltda.,Logística,51-200,AP,REP-000001
+ACC-001517,Silveira - EI,Varejo,51-200,SP,REP-000012
+ACC-001518,Almeida,Agronegócio,11-50,CE,REP-000013
+ACC-001519,Ramos Dias - ME,Serviços Financeiros,51-200,AP,REP-000006
+ACC-001520,Abreu Nunes Ltda.,Tecnologia,201-1000,AL,REP-000014
+ACC-001521,Guerra,Varejo,201-1000,RR,REP-000006
+ACC-001522,da Cruz,Tecnologia,201-1000,RR,REP-000003
+ACC-001523,Araújo Araújo S/A,Serviços Financeiros,11-50,GO,REP-000003
+ACC-001524,Ferreira,Serviços Financeiros,11-50,CE,REP-000014
+ACC-001525,Almeida Cunha S/A,Tecnologia,201-1000,MA,REP-000009
+ACC-001526,Cardoso,Tecnologia,51-200,MT,REP-000004
+ACC-001527,Sampaio,Educação,51-200,RJ,REP-000013
+ACC-001528,Câmara e Filhos,Logística,11-50,PA,REP-000015
+ACC-001529,Gomes,Serviços Financeiros,1-10,PI,REP-000008
+ACC-001530,Silveira Sousa Ltda.,Saúde,51-200,TO,REP-000012
+ACC-001531,Machado Ltda.,Varejo,11-50,BA,REP-000003
+ACC-001532,Souza,Varejo,11-50,MA,REP-000009
+ACC-001533,Rezende,Educação,11-50,BA,REP-000004
+ACC-001534,Teixeira,Tecnologia,51-200,TO,REP-000005
+ACC-001535,Ferreira Moura - EI,Varejo,51-200,SP,REP-000010
+ACC-001536,Fogaça,Tecnologia,11-50,PA,REP-000014
+ACC-001537,Silva,Serviços Financeiros,1-10,AM,REP-000008
+ACC-001538,Nogueira,Indústria,11-50,PB,REP-000014
+ACC-001539,Andrade Nogueira Ltda.,Tecnologia,51-200,MS,REP-000007
+ACC-001540,Peixoto,Educação,1-10,ES,REP-000006
+ACC-001541,Marques,Educação,1-10,MS,REP-000006
+ACC-001542,Leão Gonçalves Ltda.,Serviços Financeiros,11-50,RJ,REP-000007
+ACC-001543,Melo Nascimento Ltda.,Varejo,1-10,TO,REP-000002
+ACC-001544,Sá Barros S/A,Serviços Financeiros,1-10,PA,REP-000009
+ACC-001545,Brito Novais - ME,Varejo,51-200,CE,REP-000009
+ACC-001546,Moura e Filhos,Educação,1000+,AM,REP-000004
+ACC-001547,Albuquerque,Logística,1000+,RO,REP-000001
+ACC-001548,Gomes Ltda.,Serviços Financeiros,11-50,PA,REP-000010
+ACC-001549,Gonçalves,Logística,11-50,PE,REP-000013
+ACC-001550,da Conceição Abreu - EI,Tecnologia,11-50,RR,REP-000007
+ACC-001551,Monteiro Aparecida - ME,Serviços Financeiros,51-200,PI,REP-000012
+ACC-001552,da Rosa e Filhos,Serviços Financeiros,51-200,DF,REP-000007
+ACC-001553,Fogaça da Cruz Ltda.,Serviços Financeiros,51-200,MT,REP-000002
+ACC-001554,Gomes,Indústria,1-10,RS,REP-000004
+ACC-001555,Albuquerque Barbosa Ltda.,Indústria,51-200,TO,REP-000011
+ACC-001556,Albuquerque,Serviços Financeiros,1-10,PE,REP-000010
+ACC-001557,Mendonça,Tecnologia,11-50,SP,REP-000015
+ACC-001558,Peixoto Lima - EI,Tecnologia,51-200,RJ,REP-000002
+ACC-001559,Santos,Varejo,51-200,RO,REP-000008
+ACC-001560,Peixoto,Serviços Financeiros,51-200,SE,REP-000007
+ACC-001561,Silva,Serviços Financeiros,11-50,PB,REP-000009
+ACC-001562,Viana Fogaça - ME,Agronegócio,1-10,GO,REP-000006
+ACC-001563,Costela,Agronegócio,11-50,TO,REP-000002
+ACC-001564,Martins,Agronegócio,51-200,AL,REP-000006
+ACC-001565,Rios,Varejo,201-1000,AP,REP-000009
+ACC-001566,Almeida S/A,Saúde,11-50,RS,REP-000005
+ACC-001567,Leão Lima Ltda.,Indústria,11-50,RN,REP-000009
+ACC-001568,Nascimento,Serviços Financeiros,201-1000,BA,REP-000002
+ACC-001569,Vasconcelos S/A,Agronegócio,51-200,RJ,REP-000011
+ACC-001570,Correia Gonçalves e Filhos,Logística,1-10,AM,REP-000007
+ACC-001571,Novais,Educação,201-1000,ES,REP-000015
+ACC-001572,Almeida,Indústria,11-50,RR,REP-000005
+ACC-001573,Costela Costa S.A.,Saúde,201-1000,BA,REP-000004
+ACC-001574,Garcia e Filhos,Agronegócio,201-1000,SP,REP-000008
+ACC-001575,Ramos,Indústria,51-200,SE,REP-000006
+ACC-001576,Porto - ME,Varejo,11-50,RO,REP-000015
+ACC-001577,Gonçalves,Agronegócio,51-200,CE,REP-000013
+ACC-001578,Pinto,Indústria,11-50,RO,REP-000003
+ACC-001579,Vieira,Saúde,11-50,MS,REP-000009
+ACC-001580,Moreira - EI,Logística,1000+,CE,REP-000010
+ACC-001581,Novaes,Serviços Financeiros,11-50,RN,REP-000005
+ACC-001582,Garcia,Tecnologia,11-50,RO,REP-000003
+ACC-001583,da Cunha Melo S.A.,Saúde,51-200,PE,REP-000007
+ACC-001584,Camargo Ltda.,Saúde,1-10,MT,REP-000001
+ACC-001585,Cassiano Ltda.,Tecnologia,1000+,GO,REP-000012
+ACC-001586,Vieira - EI,Saúde,11-50,RR,REP-000003
+ACC-001587,Silveira,Agronegócio,51-200,AP,REP-000014
+ACC-001588,Lopes Costa - EI,Agronegócio,201-1000,TO,REP-000012
+ACC-001589,Jesus Ltda.,Agronegócio,1-10,MA,REP-000003
+ACC-001590,Andrade Teixeira e Filhos,Tecnologia,51-200,PE,REP-000001
+ACC-001591,Duarte S.A.,Varejo,11-50,RR,REP-000004
+ACC-001592,Viana,Varejo,11-50,AC,REP-000015
+ACC-001593,Moraes Araújo e Filhos,Logística,201-1000,SE,REP-000009
+ACC-001594,Cavalcante,Logística,11-50,RS,REP-000003
+ACC-001595,Guerra,Educação,11-50,SP,REP-000014
+ACC-001596,Cardoso,Varejo,51-200,SP,REP-000013
+ACC-001597,Sousa Borges S.A.,Tecnologia,1-10,SC,REP-000001
+ACC-001598,Silva,Varejo,201-1000,SE,REP-000013
+ACC-001599,Vieira,Tecnologia,201-1000,ES,REP-000012
+ACC-001600,Cavalcante,Indústria,201-1000,SC,REP-000011
+ACC-001601,Montenegro S/A,Educação,201-1000,AM,REP-000014
+ACC-001602,Santos,Varejo,11-50,GO,REP-000014
+ACC-001603,Pastor Silveira S/A,Varejo,11-50,AC,REP-000013
+ACC-001604,Borges,Educação,11-50,MT,REP-000011
+ACC-001605,Camargo,Saúde,51-200,RN,REP-000006
+ACC-001606,Brito,Educação,201-1000,RN,REP-000010
+ACC-001607,Gomes S/A,Serviços Financeiros,1-10,SP,REP-000006
+ACC-001608,Souza Ltda.,Serviços Financeiros,201-1000,AP,REP-000004
+ACC-001609,Marques - ME,Serviços Financeiros,51-200,RJ,REP-000012
+ACC-001610,Pastor Borges - ME,Indústria,11-50,PA,REP-000013
+ACC-001611,Gonçalves,Varejo,201-1000,AM,REP-000015
+ACC-001612,Rios - EI,Saúde,1-10,AC,REP-000013
+ACC-001613,Leão S/A,Saúde,51-200,SP,REP-000007
+ACC-001614,Castro,Tecnologia,11-50,CE,REP-000008
+ACC-001615,Câmara,Serviços Financeiros,11-50,PI,REP-000002
+ACC-001616,Azevedo,Tecnologia,51-200,DF,REP-000003
+ACC-001617,Freitas - EI,Varejo,201-1000,RS,REP-000008
+ACC-001618,Costela Pastor e Filhos,Logística,201-1000,PA,REP-000009
+ACC-001619,Novaes,Indústria,51-200,RJ,REP-000014
+ACC-001620,da Paz,Saúde,1-10,ES,REP-000015
+ACC-001621,Cassiano,Varejo,51-200,PR,REP-000001
+ACC-001622,Fonseca Viana - EI,Varejo,201-1000,MA,REP-000011
+ACC-001623,da Rocha,Agronegócio,11-50,PE,REP-000007
+ACC-001624,Montenegro,Indústria,1-10,BA,REP-000008
+ACC-001625,Ferreira,Tecnologia,201-1000,AM,REP-000014
+ACC-001626,Viana e Filhos,Tecnologia,11-50,SE,REP-000002
+ACC-001627,Dias,Varejo,11-50,MS,REP-000012
+ACC-001628,Aparecida,Serviços Financeiros,51-200,BA,REP-000013
+ACC-001629,Araújo,Varejo,51-200,ES,REP-000013
+ACC-001630,Caldeira,Saúde,51-200,MA,REP-000014
+ACC-001631,Sales Castro Ltda.,Varejo,51-200,PR,REP-000005
+ACC-001632,da Mota S.A.,Indústria,11-50,MG,REP-000010
+ACC-001633,Peixoto - ME,Saúde,51-200,DF,REP-000006
+ACC-001634,Cunha Monteiro - ME,Logística,11-50,PR,REP-000005
+ACC-001635,Câmara,Tecnologia,51-200,AP,REP-000005
+ACC-001636,Ramos,Agronegócio,1000+,PI,REP-000011
+ACC-001637,Mendes - ME,Educação,51-200,MT,REP-000002
+ACC-001638,Albuquerque Almeida S.A.,Tecnologia,11-50,PR,REP-000002
+ACC-001639,Cavalcante,Logística,1-10,PA,REP-000004
+ACC-001640,Cardoso - EI,Varejo,201-1000,AL,REP-000009
+ACC-001641,Monteiro S.A.,Agronegócio,1000+,RS,REP-000013
+ACC-001642,Pires,Educação,201-1000,PB,REP-000012
+ACC-001643,Lopes,Educação,11-50,MS,REP-000011
+ACC-001644,da Rocha S.A.,Logística,51-200,PE,REP-000011
+ACC-001645,Alves e Filhos,Serviços Financeiros,51-200,MS,REP-000007
+ACC-001646,Fogaça S/A,Serviços Financeiros,11-50,BA,REP-000006
+ACC-001647,Nogueira,Varejo,11-50,MA,REP-000009
+ACC-001648,Pastor,Agronegócio,51-200,SC,REP-000011
+ACC-001649,Casa Grande,Agronegócio,1-10,RN,REP-000010
+ACC-001650,Ferreira Ltda.,Agronegócio,11-50,AP,REP-000012
+ACC-001651,Sales S/A,Serviços Financeiros,51-200,PR,REP-000001
+ACC-001652,Leão S/A,Serviços Financeiros,201-1000,RS,REP-000014
+ACC-001653,Nunes Monteiro - ME,Indústria,51-200,MG,REP-000014

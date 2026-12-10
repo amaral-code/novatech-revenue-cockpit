@@ -1,0 +1,698 @@
+lead_id,created_date,company,industry,company_size,seniority,state,channel,owner_rep_id,status
+LEA-007147,2026-09-01,Rios,Indústria,201-1000,diretor,RN,organico,REP-000012,em_qualificacao
+LEA-007148,2026-09-01,Novaes,Logística,11-50,analista,RJ,linkedin_ads,REP-000010,em_qualificacao
+LEA-007149,2026-09-01,da Conceição Nunes S.A.,Serviços Financeiros,1-10,gerente,BA,organico,REP-000011,em_qualificacao
+LEA-007150,2026-09-01,Novaes,Saúde,51-200,diretor,MS,organico,REP-000008,em_qualificacao
+LEA-007152,2026-09-01,Fogaça,Varejo,11-50,analista,SC,email,REP-000014,em_qualificacao
+LEA-007154,2026-09-02,Moura,Educação,1-10,diretor,PI,webinar,REP-000011,em_qualificacao
+LEA-007155,2026-09-02,Vargas - EI,Varejo,11-50,gerente,TO,linkedin_ads,REP-000007,em_qualificacao
+LEA-007156,2026-09-02,Cirino,Agronegócio,11-50,gerente,PE,webinar,REP-000002,em_qualificacao
+LEA-007157,2026-09-02,Vasconcelos,Varejo,11-50,c-level,MT,google_ads,REP-000005,em_qualificacao
+LEA-007158,2026-09-02,Pires Cassiano S/A,Logística,11-50,coordenador,AP,google_ads,REP-000010,em_qualificacao
+LEA-007159,2026-09-02,Machado,Serviços Financeiros,11-50,analista,SP,google_ads,REP-000011,em_qualificacao
+LEA-007161,2026-09-02,Siqueira,Logística,51-200,analista,GO,email,REP-000012,em_qualificacao
+LEA-007162,2026-09-02,da Conceição,Saúde,51-200,diretor,PA,email,REP-000007,em_qualificacao
+LEA-007163,2026-09-02,Silva S.A.,Varejo,11-50,diretor,TO,indicacao,REP-000004,em_qualificacao
+LEA-007165,2026-09-02,Marques - ME,Educação,11-50,diretor,SP,google_ads,REP-000004,em_qualificacao
+LEA-007166,2026-09-02,Leão Pires Ltda.,Logística,201-1000,analista,PE,indicacao,REP-000005,em_qualificacao
+LEA-007167,2026-09-03,Caldeira Oliveira - EI,Logística,11-50,analista,MA,webinar,REP-000015,em_qualificacao
+LEA-007168,2026-09-03,Sales - EI,Varejo,51-200,gerente,BA,email,REP-000013,em_qualificacao
+LEA-007170,2026-09-03,Monteiro,Serviços Financeiros,201-1000,coordenador,PA,evento,REP-000012,em_qualificacao
+LEA-007171,2026-09-03,da Luz Fernandes S/A,Varejo,1-10,gerente,ES,google_ads,REP-000010,em_qualificacao
+LEA-007172,2026-09-03,da Luz,Logística,1000+,gerente,AL,email,REP-000012,em_qualificacao
+LEA-007173,2026-09-03,Montenegro,Tecnologia,11-50,coordenador,PR,email,REP-000007,em_qualificacao
+LEA-007175,2026-09-03,Camargo,Agronegócio,51-200,diretor,BA,email,REP-000011,em_qualificacao
+LEA-007176,2026-09-03,Borges,Educação,51-200,analista,RO,google_ads,REP-000006,em_qualificacao
+LEA-007177,2026-09-03,Martins,Serviços Financeiros,11-50,analista,RS,google_ads,REP-000014,em_qualificacao
+LEA-007180,2026-09-03,Albuquerque,Tecnologia,11-50,diretor,RS,google_ads,REP-000010,em_qualificacao
+LEA-007181,2026-09-03,Siqueira Ltda.,Serviços Financeiros,1-10,analista,PI,evento,REP-000005,em_qualificacao
+LEA-007182,2026-09-03,Martins - ME,Logística,11-50,c-level,PI,email,REP-000009,em_qualificacao
+LEA-007183,2026-09-03,Ferreira,Educação,51-200,analista,AP,linkedin_ads,REP-000005,em_qualificacao
+LEA-007185,2026-09-03,Monteiro,Saúde,11-50,analista,RR,organico,REP-000005,em_qualificacao
+LEA-007186,2026-09-04,da Paz,Agronegócio,1-10,coordenador,RR,evento,REP-000008,em_qualificacao
+LEA-007187,2026-09-04,Nascimento,Tecnologia,1-10,coordenador,AM,evento,REP-000008,em_qualificacao
+LEA-007188,2026-09-04,Rocha Ramos S.A.,Indústria,1000+,analista,SP,google_ads,REP-000005,em_qualificacao
+LEA-007189,2026-09-04,Martins,Agronegócio,51-200,analista,RS,linkedin_ads,REP-000010,em_qualificacao
+LEA-007191,2026-09-04,Caldeira Abreu S.A.,Agronegócio,51-200,analista,AL,google_ads,REP-000009,em_qualificacao
+LEA-007192,2026-09-04,Costela,Agronegócio,51-200,gerente,TO,indicacao,REP-000009,em_qualificacao
+LEA-007193,2026-09-04,Sá,Indústria,51-200,analista,ES,google_ads,REP-000003,em_qualificacao
+LEA-007194,2026-09-04,Araújo e Filhos,Varejo,11-50,diretor,RJ,google_ads,REP-000005,em_qualificacao
+LEA-007195,2026-09-04,Dias,Tecnologia,51-200,diretor,RN,email,REP-000015,em_qualificacao
+LEA-007197,2026-09-04,Peixoto,Educação,51-200,analista,RJ,google_ads,REP-000006,em_qualificacao
+LEA-007198,2026-09-04,Sales,Saúde,1-10,gerente,PE,indicacao,REP-000004,em_qualificacao
+LEA-007200,2026-09-05,Silva,Logística,1-10,gerente,BA,google_ads,REP-000005,em_qualificacao
+LEA-007201,2026-09-06,Rodrigues Ramos S/A,Logística,1-10,c-level,RJ,email,REP-000009,em_qualificacao
+LEA-007204,2026-09-06,Moraes Garcia Ltda.,Varejo,201-1000,analista,SC,google_ads,REP-000012,em_qualificacao
+LEA-007205,2026-09-06,Sampaio,Educação,51-200,analista,TO,webinar,REP-000005,em_qualificacao
+LEA-007207,2026-09-07,Santos Pacheco - ME,Indústria,1-10,analista,PE,email,REP-000014,em_qualificacao
+LEA-007208,2026-09-07,Melo Silveira e Filhos,Indústria,51-200,analista,RJ,evento,REP-000011,em_qualificacao
+LEA-007209,2026-09-07,Vieira,Logística,1-10,coordenador,CE,google_ads,REP-000013,em_qualificacao
+LEA-007210,2026-09-07,Cunha,Saúde,51-200,coordenador,DF,email,REP-000003,em_qualificacao
+LEA-007213,2026-09-07,Viana Duarte S/A,Agronegócio,11-50,coordenador,RN,email,REP-000013,em_qualificacao
+LEA-007214,2026-09-07,da Costa Duarte e Filhos,Serviços Financeiros,11-50,analista,PI,webinar,REP-000010,em_qualificacao
+LEA-007215,2026-09-07,Camargo,Serviços Financeiros,1000+,analista,RS,google_ads,REP-000013,em_qualificacao
+LEA-007218,2026-09-07,Fogaça Pinto - EI,Varejo,11-50,analista,AL,linkedin_ads,REP-000014,em_qualificacao
+LEA-007219,2026-09-07,Dias Siqueira S/A,Varejo,1-10,gerente,DF,evento,REP-000011,em_qualificacao
+LEA-007220,2026-09-08,Cavalcante Ltda.,Indústria,11-50,gerente,RO,indicacao,REP-000015,em_qualificacao
+LEA-007221,2026-09-08,Abreu,Indústria,11-50,coordenador,RJ,indicacao,REP-000003,em_qualificacao
+LEA-007222,2026-09-08,Abreu Ltda.,Tecnologia,11-50,analista,MS,linkedin_ads,REP-000011,em_qualificacao
+LEA-007223,2026-09-08,Teixeira,Serviços Financeiros,11-50,gerente,RN,email,REP-000003,em_qualificacao
+LEA-007227,2026-09-08,Ferreira Caldeira - ME,Educação,1-10,gerente,MG,email,REP-000013,em_qualificacao
+LEA-007228,2026-09-08,Farias,Varejo,11-50,analista,SP,organico,REP-000012,em_qualificacao
+LEA-007231,2026-09-09,Sousa,Serviços Financeiros,11-50,gerente,RN,google_ads,REP-000014,em_qualificacao
+LEA-007233,2026-09-09,Cavalcante - ME,Saúde,1000+,coordenador,MS,webinar,REP-000008,em_qualificacao
+LEA-007234,2026-09-09,Fogaça - ME,Logística,11-50,analista,MS,google_ads,REP-000008,em_qualificacao
+LEA-007235,2026-09-09,Novaes,Varejo,51-200,analista,PE,google_ads,REP-000002,em_qualificacao
+LEA-007236,2026-09-09,Almeida,Logística,11-50,analista,TO,organico,REP-000013,em_qualificacao
+LEA-007237,2026-09-09,Novais,Logística,11-50,diretor,PE,indicacao,REP-000006,em_qualificacao
+LEA-007238,2026-09-09,Guerra,Varejo,51-200,gerente,RS,linkedin_ads,REP-000011,em_qualificacao
+LEA-007239,2026-09-09,Dias Ltda.,Saúde,11-50,analista,BA,google_ads,REP-000004,em_qualificacao
+LEA-007240,2026-09-09,Marques,Educação,11-50,analista,RJ,linkedin_ads,REP-000010,em_qualificacao
+LEA-007241,2026-09-09,Lima,Educação,1-10,analista,SC,webinar,REP-000009,em_qualificacao
+LEA-007244,2026-09-10,Melo Azevedo e Filhos,Agronegócio,11-50,gerente,BA,webinar,REP-000012,em_qualificacao
+LEA-007245,2026-09-10,Oliveira,Educação,11-50,gerente,RR,organico,REP-000009,em_qualificacao
+LEA-007246,2026-09-10,Novais,Tecnologia,11-50,analista,RS,indicacao,REP-000010,em_qualificacao
+LEA-007247,2026-09-10,Monteiro,Agronegócio,11-50,analista,MT,email,REP-000013,em_qualificacao
+LEA-007248,2026-09-10,Carvalho,Serviços Financeiros,1-10,gerente,PA,webinar,REP-000001,em_qualificacao
+LEA-007249,2026-09-10,Farias,Agronegócio,11-50,analista,PR,organico,REP-000007,em_qualificacao
+LEA-007250,2026-09-10,Barros,Educação,11-50,analista,CE,webinar,REP-000011,em_qualificacao
+LEA-007251,2026-09-10,Fonseca,Indústria,201-1000,gerente,DF,email,REP-000010,em_qualificacao
+LEA-007253,2026-09-10,Nogueira,Varejo,1-10,analista,SC,webinar,REP-000009,em_qualificacao
+LEA-007254,2026-09-10,Mendonça,Varejo,201-1000,analista,SC,google_ads,REP-000004,em_qualificacao
+LEA-007255,2026-09-10,Ferreira,Logística,51-200,analista,DF,google_ads,REP-000004,em_qualificacao
+LEA-007256,2026-09-10,Nascimento Ramos S.A.,Varejo,201-1000,analista,MA,webinar,REP-000004,em_qualificacao
+LEA-007257,2026-09-10,Costela - ME,Serviços Financeiros,11-50,diretor,PB,email,REP-000002,em_qualificacao
+LEA-007258,2026-09-10,Sousa,Varejo,201-1000,coordenador,PB,email,REP-000005,em_qualificacao
+LEA-007259,2026-09-10,Dias - ME,Logística,11-50,analista,MA,google_ads,REP-000012,em_qualificacao
+LEA-007261,2026-09-10,da Conceição Barros - EI,Agronegócio,1-10,coordenador,RR,google_ads,REP-000004,em_qualificacao
+LEA-007262,2026-09-10,Abreu,Logística,51-200,gerente,ES,webinar,REP-000009,em_qualificacao
+LEA-007263,2026-09-10,Moraes Duarte - ME,Indústria,51-200,gerente,MA,email,REP-000014,em_qualificacao
+LEA-007265,2026-09-10,Marques,Educação,1-10,analista,PR,google_ads,REP-000005,em_qualificacao
+LEA-007266,2026-09-10,Gomes e Filhos,Serviços Financeiros,201-1000,analista,PI,evento,REP-000014,em_qualificacao
+LEA-007267,2026-09-10,Pinto,Logística,11-50,analista,SC,email,REP-000006,em_qualificacao
+LEA-007268,2026-09-10,da Rocha da Conceição - ME,Logística,11-50,gerente,TO,webinar,REP-000008,em_qualificacao
+LEA-007271,2026-09-11,Pimenta - EI,Logística,201-1000,analista,MT,evento,REP-000012,em_qualificacao
+LEA-007275,2026-09-11,Rocha,Indústria,11-50,analista,PR,linkedin_ads,REP-000012,em_qualificacao
+LEA-007276,2026-09-11,da Cunha e Filhos,Saúde,51-200,gerente,SC,organico,REP-000005,em_qualificacao
+LEA-007279,2026-09-11,Fernandes - ME,Agronegócio,201-1000,coordenador,MA,indicacao,REP-000012,em_qualificacao
+LEA-007282,2026-09-11,Fogaça,Saúde,201-1000,analista,SC,email,REP-000014,em_qualificacao
+LEA-007283,2026-09-12,Santos S.A.,Varejo,11-50,coordenador,RS,email,REP-000009,em_qualificacao
+LEA-007284,2026-09-12,Lopes,Agronegócio,51-200,gerente,PI,indicacao,REP-000010,em_qualificacao
+LEA-007285,2026-09-13,Peixoto,Educação,1-10,analista,SE,organico,REP-000012,em_qualificacao
+LEA-007287,2026-09-13,Ferreira,Serviços Financeiros,51-200,coordenador,RS,organico,REP-000014,em_qualificacao
+LEA-007288,2026-09-14,Ferreira,Serviços Financeiros,11-50,analista,AC,google_ads,REP-000012,em_qualificacao
+LEA-007289,2026-09-14,Cassiano - EI,Logística,1-10,analista,MG,email,REP-000015,em_qualificacao
+LEA-007290,2026-09-14,Pinto,Saúde,11-50,coordenador,DF,linkedin_ads,REP-000013,em_qualificacao
+LEA-007291,2026-09-14,Ramos,Educação,1-10,analista,SP,webinar,REP-000014,em_qualificacao
+LEA-007292,2026-09-14,Macedo - EI,Serviços Financeiros,11-50,gerente,SP,organico,REP-000007,em_qualificacao
+LEA-007294,2026-09-14,Cavalcanti da Cruz - ME,Tecnologia,1-10,gerente,AM,email,REP-000007,em_qualificacao
+LEA-007295,2026-09-14,Albuquerque - ME,Indústria,1000+,gerente,RJ,google_ads,REP-000008,em_qualificacao
+LEA-007296,2026-09-14,Lima,Saúde,201-1000,analista,AP,linkedin_ads,REP-000013,em_qualificacao
+LEA-007297,2026-09-14,Monteiro Ltda.,Indústria,201-1000,c-level,MG,linkedin_ads,REP-000015,em_qualificacao
+LEA-007298,2026-09-14,Nascimento e Filhos,Logística,51-200,analista,AP,google_ads,REP-000011,em_qualificacao
+LEA-007299,2026-09-14,Vasconcelos,Agronegócio,201-1000,coordenador,RR,organico,REP-000003,em_qualificacao
+LEA-007300,2026-09-14,Vieira Ltda.,Varejo,1000+,c-level,AM,webinar,REP-000012,em_qualificacao
+LEA-007302,2026-09-15,Macedo e Filhos,Agronegócio,51-200,analista,DF,google_ads,REP-000002,em_qualificacao
+LEA-007304,2026-09-15,Campos,Saúde,51-200,analista,MG,indicacao,REP-000015,em_qualificacao
+LEA-007305,2026-09-15,Correia,Educação,201-1000,analista,SE,google_ads,REP-000012,em_qualificacao
+LEA-007306,2026-09-15,Moraes,Agronegócio,11-50,coordenador,AP,google_ads,REP-000005,em_qualificacao
+LEA-007307,2026-09-15,Farias Ltda.,Serviços Financeiros,201-1000,c-level,PE,google_ads,REP-000014,em_qualificacao
+LEA-007309,2026-09-15,Siqueira,Logística,1-10,gerente,PE,organico,REP-000005,em_qualificacao
+LEA-007310,2026-09-15,Jesus e Filhos,Logística,1-10,c-level,RS,organico,REP-000003,em_qualificacao
+LEA-007311,2026-09-15,Costela e Filhos,Serviços Financeiros,201-1000,diretor,RJ,evento,REP-000008,em_qualificacao
+LEA-007312,2026-09-15,Sales Duarte - EI,Tecnologia,11-50,analista,PB,indicacao,REP-000012,em_qualificacao
+LEA-007313,2026-09-15,Melo,Educação,51-200,coordenador,DF,evento,REP-000001,em_qualificacao
+LEA-007314,2026-09-15,da Cunha Santos Ltda.,Saúde,51-200,analista,MA,evento,REP-000013,em_qualificacao
+LEA-007315,2026-09-16,Freitas Moraes Ltda.,Educação,1-10,analista,SE,indicacao,REP-000011,em_qualificacao
+LEA-007316,2026-09-16,Moreira S.A.,Agronegócio,201-1000,coordenador,RJ,email,REP-000004,em_qualificacao
+LEA-007318,2026-09-16,Borges,Educação,11-50,diretor,PB,email,REP-000009,em_qualificacao
+LEA-007320,2026-09-16,Cardoso Ltda.,Saúde,51-200,coordenador,MT,indicacao,REP-000004,em_qualificacao
+LEA-007321,2026-09-16,Farias,Logística,1-10,gerente,MT,google_ads,REP-000007,em_qualificacao
+LEA-007322,2026-09-16,Nunes Cirino e Filhos,Logística,1-10,diretor,MA,linkedin_ads,REP-000006,em_qualificacao
+LEA-007323,2026-09-16,Costela,Tecnologia,11-50,diretor,AM,email,REP-000006,em_qualificacao
+LEA-007324,2026-09-16,Ferreira,Saúde,1-10,gerente,RN,linkedin_ads,REP-000005,em_qualificacao
+LEA-007325,2026-09-16,Oliveira S/A,Varejo,1-10,analista,RO,email,REP-000009,em_qualificacao
+LEA-007326,2026-09-16,da Mota,Serviços Financeiros,11-50,analista,RS,webinar,REP-000011,em_qualificacao
+LEA-007328,2026-09-17,Mendonça,Logística,201-1000,gerente,CE,email,REP-000011,em_qualificacao
+LEA-007329,2026-09-17,Pereira da Mota - ME,Logística,51-200,c-level,PI,linkedin_ads,REP-000007,em_qualificacao
+LEA-007330,2026-09-17,Ribeiro S/A,Varejo,1-10,coordenador,BA,organico,REP-000007,em_qualificacao
+LEA-007331,2026-09-17,Vieira Souza Ltda.,Agronegócio,1-10,analista,MS,email,REP-000005,em_qualificacao
+LEA-007333,2026-09-17,Pacheco,Serviços Financeiros,1-10,gerente,RS,google_ads,REP-000007,em_qualificacao
+LEA-007334,2026-09-17,Rios Sales - ME,Educação,1-10,gerente,MA,google_ads,REP-000006,em_qualificacao
+LEA-007335,2026-09-17,da Mata Rezende Ltda.,Agronegócio,201-1000,coordenador,SE,organico,REP-000002,em_qualificacao
+LEA-007336,2026-09-17,Melo,Varejo,51-200,analista,ES,linkedin_ads,REP-000008,em_qualificacao
+LEA-007337,2026-09-17,Costela,Agronegócio,11-50,analista,PR,email,REP-000001,em_qualificacao
+LEA-007338,2026-09-17,Sales Mendonça e Filhos,Educação,51-200,gerente,PE,organico,REP-000004,em_qualificacao
+LEA-007339,2026-09-17,Nunes - ME,Educação,1-10,analista,RO,linkedin_ads,REP-000009,em_qualificacao
+LEA-007340,2026-09-17,Fonseca - EI,Varejo,11-50,analista,BA,linkedin_ads,REP-000010,em_qualificacao
+LEA-007341,2026-09-17,Costela Sampaio e Filhos,Saúde,11-50,c-level,BA,google_ads,REP-000009,em_qualificacao
+LEA-007343,2026-09-17,Vieira,Tecnologia,51-200,analista,AC,webinar,REP-000010,em_qualificacao
+LEA-007344,2026-09-17,Fonseca,Serviços Financeiros,201-1000,analista,SP,evento,REP-000009,em_qualificacao
+LEA-007345,2026-09-17,Sales,Logística,201-1000,analista,MS,google_ads,REP-000014,em_qualificacao
+LEA-007347,2026-09-18,Azevedo,Logística,11-50,coordenador,PR,google_ads,REP-000012,em_qualificacao
+LEA-007348,2026-09-18,Cavalcanti Melo Ltda.,Varejo,51-200,analista,SC,webinar,REP-000008,em_qualificacao
+LEA-007349,2026-09-18,Ferreira S.A.,Indústria,11-50,gerente,RJ,evento,REP-000006,em_qualificacao
+LEA-007350,2026-09-18,Alves S.A.,Educação,51-200,coordenador,RS,indicacao,REP-000004,em_qualificacao
+LEA-007351,2026-09-18,Mendes,Logística,1000+,gerente,MA,organico,REP-000001,em_qualificacao
+LEA-007352,2026-09-18,Duarte - EI,Agronegócio,11-50,diretor,SE,email,REP-000004,em_qualificacao
+LEA-007353,2026-09-18,Araújo,Logística,201-1000,coordenador,AP,webinar,REP-000007,em_qualificacao
+LEA-007354,2026-09-18,da Cunha,Indústria,11-50,coordenador,RN,email,REP-000007,em_qualificacao
+LEA-007355,2026-09-18,Cavalcante,Saúde,51-200,diretor,PI,linkedin_ads,REP-000009,em_qualificacao
+LEA-007356,2026-09-18,Pereira,Indústria,11-50,gerente,RJ,evento,REP-000014,em_qualificacao
+LEA-007357,2026-09-19,da Mata,Varejo,11-50,diretor,AP,google_ads,REP-000001,em_qualificacao
+LEA-007359,2026-09-20,Casa Grande,Varejo,11-50,coordenador,CE,linkedin_ads,REP-000001,em_qualificacao
+LEA-007360,2026-09-20,Caldeira,Tecnologia,11-50,analista,RR,organico,REP-000015,em_qualificacao
+LEA-007361,2026-09-20,Rodrigues,Serviços Financeiros,51-200,analista,TO,evento,REP-000014,em_qualificacao
+LEA-007363,2026-09-21,Almeida - EI,Logística,11-50,gerente,RN,google_ads,REP-000004,em_qualificacao
+LEA-007364,2026-09-21,Moreira,Logística,1-10,analista,PE,email,REP-000008,em_qualificacao
+LEA-007365,2026-09-21,Vasconcelos,Logística,11-50,diretor,PI,google_ads,REP-000008,em_qualificacao
+LEA-007366,2026-09-21,da Costa,Serviços Financeiros,1000+,coordenador,AP,google_ads,REP-000011,em_qualificacao
+LEA-007367,2026-09-21,Aragão,Varejo,51-200,gerente,MA,email,REP-000006,em_qualificacao
+LEA-007368,2026-09-21,Andrade,Indústria,1-10,coordenador,ES,linkedin_ads,REP-000009,em_qualificacao
+LEA-007369,2026-09-21,Rocha,Educação,51-200,analista,SP,google_ads,REP-000013,em_qualificacao
+LEA-007371,2026-09-21,Monteiro Carvalho S/A,Tecnologia,1-10,analista,RS,google_ads,REP-000013,em_qualificacao
+LEA-007372,2026-09-21,Nascimento Vieira - ME,Serviços Financeiros,11-50,coordenador,RN,google_ads,REP-000014,em_qualificacao
+LEA-007373,2026-09-21,Cassiano Sá S.A.,Saúde,201-1000,coordenador,MS,evento,REP-000003,em_qualificacao
+LEA-007374,2026-09-21,Ferreira - EI,Serviços Financeiros,201-1000,analista,RN,evento,REP-000003,em_qualificacao
+LEA-007376,2026-09-22,Silva Moraes Ltda.,Tecnologia,1-10,gerente,GO,google_ads,REP-000001,em_qualificacao
+LEA-007378,2026-09-22,Dias,Indústria,51-200,diretor,SE,google_ads,REP-000015,em_qualificacao
+LEA-007380,2026-09-22,Nogueira Fogaça S/A,Varejo,1-10,diretor,AC,email,REP-000001,em_qualificacao
+LEA-007382,2026-09-22,Mendes Cavalcante Ltda.,Educação,51-200,gerente,PB,webinar,REP-000003,em_qualificacao
+LEA-007384,2026-09-22,da Cunha,Indústria,11-50,analista,RO,linkedin_ads,REP-000004,em_qualificacao
+LEA-007385,2026-09-22,Gonçalves Pires S.A.,Saúde,201-1000,coordenador,DF,google_ads,REP-000011,em_qualificacao
+LEA-007386,2026-09-22,Moura e Filhos,Indústria,11-50,coordenador,MT,google_ads,REP-000008,em_qualificacao
+LEA-007387,2026-09-22,Câmara Albuquerque e Filhos,Saúde,1-10,analista,RO,google_ads,REP-000014,em_qualificacao
+LEA-007388,2026-09-23,Sales Nogueira e Filhos,Tecnologia,1000+,analista,MA,google_ads,REP-000006,em_qualificacao
+LEA-007389,2026-09-23,Lopes da Cunha S/A,Educação,51-200,coordenador,AP,evento,REP-000011,em_qualificacao
+LEA-007390,2026-09-23,Costa Silva - EI,Varejo,11-50,gerente,ES,organico,REP-000012,em_qualificacao
+LEA-007392,2026-09-23,Jesus,Serviços Financeiros,11-50,gerente,RS,google_ads,REP-000004,em_qualificacao
+LEA-007394,2026-09-23,Jesus S/A,Educação,51-200,diretor,PI,evento,REP-000005,em_qualificacao
+LEA-007396,2026-09-23,Novais e Filhos,Indústria,51-200,gerente,AC,organico,REP-000013,em_qualificacao
+LEA-007397,2026-09-23,Cavalcanti - EI,Logística,11-50,analista,RR,email,REP-000001,em_qualificacao
+LEA-007398,2026-09-23,Araújo,Educação,11-50,analista,PA,webinar,REP-000007,em_qualificacao
+LEA-007400,2026-09-23,Peixoto Martins - EI,Logística,11-50,diretor,PI,email,REP-000007,em_qualificacao
+LEA-007406,2026-09-24,Ramos,Tecnologia,11-50,gerente,MG,webinar,REP-000015,em_qualificacao
+LEA-007407,2026-09-24,Gonçalves,Agronegócio,11-50,analista,RR,evento,REP-000010,em_qualificacao
+LEA-007408,2026-09-24,Pastor,Saúde,51-200,diretor,MG,google_ads,REP-000012,em_qualificacao
+LEA-007409,2026-09-24,Aparecida Vieira S.A.,Agronegócio,51-200,analista,ES,google_ads,REP-000006,em_qualificacao
+LEA-007411,2026-09-24,Mendes das Neves Ltda.,Agronegócio,201-1000,analista,TO,indicacao,REP-000006,em_qualificacao
+LEA-007412,2026-09-24,Gomes,Educação,11-50,c-level,MT,email,REP-000014,em_qualificacao
+LEA-007413,2026-09-24,Sousa,Tecnologia,11-50,coordenador,CE,google_ads,REP-000007,em_qualificacao
+LEA-007414,2026-09-24,Oliveira S/A,Saúde,1-10,gerente,AC,google_ads,REP-000006,em_qualificacao
+LEA-007415,2026-09-24,Teixeira S/A,Indústria,11-50,coordenador,AC,organico,REP-000001,em_qualificacao
+LEA-007416,2026-09-24,Mendes,Tecnologia,1-10,analista,PE,indicacao,REP-000007,em_qualificacao
+LEA-007417,2026-09-24,Nunes,Logística,51-200,analista,RJ,linkedin_ads,REP-000007,em_qualificacao
+LEA-007418,2026-09-24,Camargo Pastor - EI,Saúde,51-200,analista,PI,organico,REP-000011,em_qualificacao
+LEA-007419,2026-09-25,Garcia S/A,Tecnologia,1-10,coordenador,DF,google_ads,REP-000004,em_qualificacao
+LEA-007421,2026-09-25,Viana,Educação,11-50,analista,RR,email,REP-000008,em_qualificacao
+LEA-007423,2026-09-25,Nunes,Varejo,51-200,analista,SC,email,REP-000011,em_qualificacao
+LEA-007424,2026-09-25,Caldeira,Varejo,1-10,diretor,AL,google_ads,REP-000009,em_qualificacao
+LEA-007425,2026-09-25,Gonçalves da Cruz - ME,Logística,11-50,analista,AL,email,REP-000004,em_qualificacao
+LEA-007427,2026-09-25,Almeida Ferreira - EI,Varejo,1-10,gerente,CE,linkedin_ads,REP-000010,em_qualificacao
+LEA-007428,2026-09-25,Albuquerque - EI,Saúde,11-50,analista,RS,linkedin_ads,REP-000012,em_qualificacao
+LEA-007429,2026-09-25,da Rocha Moreira S.A.,Logística,11-50,analista,SC,google_ads,REP-000001,em_qualificacao
+LEA-007431,2026-09-25,Nunes,Agronegócio,1-10,analista,DF,linkedin_ads,REP-000006,em_qualificacao
+LEA-007432,2026-09-25,Monteiro Ribeiro - EI,Agronegócio,51-200,analista,SC,evento,REP-000013,em_qualificacao
+LEA-007433,2026-09-25,Vargas e Filhos,Logística,201-1000,analista,TO,google_ads,REP-000015,em_qualificacao
+LEA-007434,2026-09-26,Carvalho,Varejo,51-200,c-level,RN,linkedin_ads,REP-000012,em_qualificacao
+LEA-007439,2026-09-28,da Rosa Garcia - ME,Tecnologia,11-50,coordenador,PI,evento,REP-000004,em_qualificacao
+LEA-007440,2026-09-28,Mendes da Luz e Filhos,Agronegócio,51-200,gerente,MT,google_ads,REP-000009,em_qualificacao
+LEA-007442,2026-09-28,Cassiano,Serviços Financeiros,1000+,analista,AP,email,REP-000014,em_qualificacao
+LEA-007443,2026-09-28,Aragão - EI,Educação,11-50,coordenador,ES,linkedin_ads,REP-000008,em_qualificacao
+LEA-007444,2026-09-28,Farias,Logística,1-10,analista,SC,email,REP-000009,em_qualificacao
+LEA-007445,2026-09-28,Silva,Saúde,1000+,coordenador,GO,google_ads,REP-000004,em_qualificacao
+LEA-007446,2026-09-28,Lopes - EI,Tecnologia,51-200,gerente,PB,google_ads,REP-000013,em_qualificacao
+LEA-007447,2026-09-28,Dias S/A,Indústria,51-200,diretor,AP,google_ads,REP-000004,em_qualificacao
+LEA-007448,2026-09-29,Silva - EI,Serviços Financeiros,51-200,gerente,AL,organico,REP-000008,em_qualificacao
+LEA-007449,2026-09-29,Moura S/A,Varejo,1-10,analista,SP,email,REP-000005,em_qualificacao
+LEA-007450,2026-09-29,Vasconcelos Costa e Filhos,Logística,1000+,analista,RN,linkedin_ads,REP-000015,em_qualificacao
+LEA-007451,2026-09-29,Pinto,Saúde,201-1000,coordenador,RJ,evento,REP-000013,em_qualificacao
+LEA-007452,2026-09-29,Camargo,Logística,201-1000,gerente,MS,email,REP-000011,em_qualificacao
+LEA-007454,2026-09-29,Santos da Costa - EI,Saúde,1000+,coordenador,PI,email,REP-000005,em_qualificacao
+LEA-007455,2026-09-29,Novaes,Logística,11-50,gerente,AC,evento,REP-000003,em_qualificacao
+LEA-007456,2026-09-29,Araújo,Saúde,1-10,gerente,CE,linkedin_ads,REP-000001,em_qualificacao
+LEA-007459,2026-09-30,Cunha - ME,Serviços Financeiros,11-50,analista,MT,webinar,REP-000005,em_qualificacao
+LEA-007461,2026-09-30,Câmara,Indústria,201-1000,analista,SP,email,REP-000004,em_qualificacao
+LEA-007463,2026-09-30,Costa,Agronegócio,1-10,analista,SC,email,REP-000008,em_qualificacao
+LEA-007464,2026-09-30,Pires,Saúde,11-50,coordenador,PE,email,REP-000008,em_qualificacao
+LEA-007465,2026-09-30,Carvalho Moura - ME,Saúde,11-50,coordenador,SP,organico,REP-000006,em_qualificacao
+LEA-007466,2026-10-01,Ferreira,Tecnologia,1-10,coordenador,GO,email,REP-000001,em_qualificacao
+LEA-007468,2026-10-01,da Costa,Serviços Financeiros,11-50,diretor,PE,google_ads,REP-000012,em_qualificacao
+LEA-007470,2026-10-01,Sá,Varejo,51-200,coordenador,MG,webinar,REP-000009,em_qualificacao
+LEA-007471,2026-10-01,Teixeira S/A,Agronegócio,1-10,analista,CE,google_ads,REP-000002,em_qualificacao
+LEA-007472,2026-10-01,Pimenta,Agronegócio,1-10,analista,SP,webinar,REP-000009,em_qualificacao
+LEA-007473,2026-10-01,Marques e Filhos,Indústria,11-50,analista,CE,indicacao,REP-000013,em_qualificacao
+LEA-007474,2026-10-01,Mendes,Serviços Financeiros,51-200,analista,SC,google_ads,REP-000002,em_qualificacao
+LEA-007475,2026-10-01,Câmara Pimenta S.A.,Varejo,1-10,gerente,AL,webinar,REP-000001,em_qualificacao
+LEA-007476,2026-10-01,Nunes,Varejo,1-10,diretor,MT,organico,REP-000013,em_qualificacao
+LEA-007479,2026-10-01,Mendonça Teixeira S/A,Saúde,1-10,analista,PB,email,REP-000004,em_qualificacao
+LEA-007480,2026-10-01,Leão,Logística,11-50,gerente,RO,organico,REP-000009,em_qualificacao
+LEA-007481,2026-10-01,Borges Pires - EI,Educação,1-10,analista,RN,indicacao,REP-000004,em_qualificacao
+LEA-007482,2026-10-02,Duarte,Educação,1-10,coordenador,PA,indicacao,REP-000012,em_qualificacao
+LEA-007483,2026-10-02,Alves Fogaça S.A.,Indústria,1-10,analista,RR,linkedin_ads,REP-000003,em_qualificacao
+LEA-007484,2026-10-02,das Neves,Serviços Financeiros,51-200,analista,AL,email,REP-000002,em_qualificacao
+LEA-007485,2026-10-02,Campos Lopes Ltda.,Agronegócio,11-50,coordenador,PI,linkedin_ads,REP-000001,em_qualificacao
+LEA-007488,2026-10-02,Correia,Educação,1-10,analista,MT,google_ads,REP-000003,em_qualificacao
+LEA-007490,2026-10-02,Costela S/A,Indústria,1-10,analista,TO,organico,REP-000007,em_qualificacao
+LEA-007491,2026-10-03,Abreu,Indústria,1-10,analista,RS,google_ads,REP-000003,em_qualificacao
+LEA-007492,2026-10-03,Leão S/A,Indústria,51-200,coordenador,SP,indicacao,REP-000015,em_qualificacao
+LEA-007493,2026-10-03,Teixeira,Educação,11-50,analista,AL,webinar,REP-000014,em_qualificacao
+LEA-007494,2026-10-03,Duarte - ME,Varejo,1000+,gerente,AM,google_ads,REP-000004,em_qualificacao
+LEA-007495,2026-10-03,da Paz Duarte - ME,Serviços Financeiros,11-50,analista,RS,organico,REP-000006,em_qualificacao
+LEA-007497,2026-10-04,Silveira Machado - EI,Varejo,1-10,analista,MS,evento,REP-000014,em_qualificacao
+LEA-007498,2026-10-05,Lima,Indústria,11-50,gerente,MG,organico,REP-000003,em_qualificacao
+LEA-007500,2026-10-05,da Costa,Educação,11-50,c-level,AL,linkedin_ads,REP-000008,em_qualificacao
+LEA-007501,2026-10-05,Ramos,Saúde,51-200,gerente,GO,google_ads,REP-000015,em_qualificacao
+LEA-007502,2026-10-05,Viana Vieira - ME,Logística,51-200,analista,MG,google_ads,REP-000004,em_qualificacao
+LEA-007503,2026-10-05,Fonseca,Logística,1-10,analista,AP,organico,REP-000015,em_qualificacao
+LEA-007504,2026-10-05,Garcia Costela e Filhos,Agronegócio,11-50,analista,PE,google_ads,REP-000004,em_qualificacao
+LEA-007505,2026-10-05,Gomes,Agronegócio,1000+,coordenador,PB,email,REP-000003,em_qualificacao
+LEA-007507,2026-10-05,da Conceição,Varejo,11-50,gerente,RS,organico,REP-000003,em_qualificacao
+LEA-007510,2026-10-06,Lopes - EI,Saúde,11-50,diretor,MG,webinar,REP-000004,em_qualificacao
+LEA-007511,2026-10-06,Casa Grande,Agronegócio,201-1000,analista,RN,google_ads,REP-000015,em_qualificacao
+LEA-007512,2026-10-06,Sousa S/A,Serviços Financeiros,201-1000,analista,SE,webinar,REP-000015,em_qualificacao
+LEA-007514,2026-10-06,da Rocha Moraes S.A.,Tecnologia,11-50,gerente,SE,google_ads,REP-000015,em_qualificacao
+LEA-007516,2026-10-06,Araújo e Filhos,Varejo,201-1000,gerente,MT,google_ads,REP-000002,em_qualificacao
+LEA-007517,2026-10-06,Pires,Serviços Financeiros,1-10,analista,AL,organico,REP-000009,em_qualificacao
+LEA-007518,2026-10-06,Mendonça,Tecnologia,11-50,analista,DF,google_ads,REP-000003,em_qualificacao
+LEA-007519,2026-10-06,Rocha - EI,Indústria,201-1000,analista,CE,indicacao,REP-000010,em_qualificacao
+LEA-007520,2026-10-06,Freitas,Tecnologia,201-1000,analista,CE,evento,REP-000006,em_qualificacao
+LEA-007521,2026-10-06,Vargas,Tecnologia,1-10,analista,PA,google_ads,REP-000007,em_qualificacao
+LEA-007522,2026-10-06,Novaes Macedo - EI,Logística,51-200,analista,AC,webinar,REP-000012,em_qualificacao
+LEA-007523,2026-10-07,Caldeira,Agronegócio,51-200,gerente,AM,email,REP-000005,em_qualificacao
+LEA-007524,2026-10-07,Rodrigues,Educação,11-50,gerente,SE,indicacao,REP-000006,em_qualificacao
+LEA-007525,2026-10-07,Moura - EI,Varejo,11-50,analista,PA,google_ads,REP-000004,em_qualificacao
+LEA-007526,2026-10-07,Nunes Jesus - EI,Tecnologia,11-50,analista,RS,email,REP-000013,em_qualificacao
+LEA-007528,2026-10-07,Viana,Educação,11-50,gerente,RN,evento,REP-000005,em_qualificacao
+LEA-007529,2026-10-07,Rios Rios Ltda.,Logística,51-200,analista,GO,webinar,REP-000015,em_qualificacao
+LEA-007530,2026-10-07,da Rosa S/A,Varejo,1-10,coordenador,SC,google_ads,REP-000009,em_qualificacao
+LEA-007531,2026-10-07,Albuquerque,Tecnologia,11-50,analista,BA,organico,REP-000003,em_qualificacao
+LEA-007532,2026-10-07,Sá,Agronegócio,51-200,analista,PR,organico,REP-000005,em_qualificacao
+LEA-007533,2026-10-07,da Mata Abreu Ltda.,Saúde,51-200,gerente,PR,indicacao,REP-000009,em_qualificacao
+LEA-007534,2026-10-07,Duarte Pinto S/A,Logística,11-50,coordenador,MT,evento,REP-000009,em_qualificacao
+LEA-007536,2026-10-08,Castro Albuquerque S.A.,Indústria,11-50,analista,RS,linkedin_ads,REP-000013,em_qualificacao
+LEA-007537,2026-10-08,Duarte Pereira S/A,Agronegócio,11-50,analista,AP,google_ads,REP-000005,em_qualificacao
+LEA-007538,2026-10-08,da Luz S.A.,Indústria,11-50,analista,PA,google_ads,REP-000013,em_qualificacao
+LEA-007539,2026-10-08,da Paz,Educação,11-50,analista,MG,email,REP-000002,em_qualificacao
+LEA-007541,2026-10-08,Camargo Marques - ME,Indústria,11-50,analista,CE,google_ads,REP-000001,em_qualificacao
+LEA-007542,2026-10-08,Duarte e Filhos,Agronegócio,51-200,diretor,RO,indicacao,REP-000005,em_qualificacao
+LEA-007543,2026-10-08,Novaes Castro Ltda.,Logística,201-1000,c-level,PB,email,REP-000001,em_qualificacao
+LEA-007544,2026-10-08,Sampaio,Agronegócio,1-10,analista,CE,google_ads,REP-000009,em_qualificacao
+LEA-007545,2026-10-08,Caldeira Ltda.,Saúde,1-10,analista,PE,webinar,REP-000012,em_qualificacao
+LEA-007546,2026-10-09,Melo Ltda.,Tecnologia,1-10,analista,AM,linkedin_ads,REP-000003,em_qualificacao
+LEA-007547,2026-10-09,Andrade da Rosa S.A.,Logística,51-200,c-level,TO,linkedin_ads,REP-000006,em_qualificacao
+LEA-007548,2026-10-09,Jesus,Saúde,1-10,analista,AM,google_ads,REP-000007,em_qualificacao
+LEA-007549,2026-10-09,Melo,Educação,11-50,analista,CE,webinar,REP-000013,em_qualificacao
+LEA-007550,2026-10-09,Ferreira,Tecnologia,11-50,analista,PB,email,REP-000007,em_qualificacao
+LEA-007551,2026-10-09,Guerra,Serviços Financeiros,1000+,analista,RR,email,REP-000012,em_qualificacao
+LEA-007552,2026-10-09,Borges e Filhos,Varejo,1000+,coordenador,PE,organico,REP-000015,em_qualificacao
+LEA-007554,2026-10-09,da Conceição,Agronegócio,51-200,gerente,MG,linkedin_ads,REP-000014,em_qualificacao
+LEA-007555,2026-10-09,Montenegro,Serviços Financeiros,1-10,coordenador,PR,organico,REP-000008,em_qualificacao
+LEA-007556,2026-10-10,da Luz,Indústria,1-10,coordenador,PI,google_ads,REP-000014,em_qualificacao
+LEA-007557,2026-10-10,Macedo Ltda.,Educação,51-200,coordenador,RS,email,REP-000003,em_qualificacao
+LEA-007558,2026-10-11,Rodrigues,Agronegócio,51-200,analista,MS,email,REP-000007,em_qualificacao
+LEA-007559,2026-10-11,Sousa - ME,Tecnologia,1-10,analista,RO,webinar,REP-000010,em_qualificacao
+LEA-007560,2026-10-11,Siqueira,Logística,11-50,analista,AP,webinar,REP-000010,em_qualificacao
+LEA-007561,2026-10-12,Aragão Moura S/A,Tecnologia,11-50,gerente,BA,google_ads,REP-000002,em_qualificacao
+LEA-007562,2026-10-12,Vasconcelos,Serviços Financeiros,51-200,analista,SE,linkedin_ads,REP-000006,em_qualificacao
+LEA-007563,2026-10-12,Sousa Abreu - EI,Agronegócio,51-200,gerente,RN,google_ads,REP-000006,em_qualificacao
+LEA-007565,2026-10-12,Carvalho Teixeira S.A.,Varejo,1-10,analista,SC,google_ads,REP-000006,em_qualificacao
+LEA-007566,2026-10-12,Almeida,Indústria,11-50,coordenador,PI,linkedin_ads,REP-000010,em_qualificacao
+LEA-007567,2026-10-12,Albuquerque,Agronegócio,51-200,analista,DF,email,REP-000004,em_qualificacao
+LEA-007568,2026-10-13,Costa Garcia Ltda.,Serviços Financeiros,51-200,coordenador,AM,google_ads,REP-000001,em_qualificacao
+LEA-007569,2026-10-13,Sá,Varejo,1-10,coordenador,ES,email,REP-000008,em_qualificacao
+LEA-007570,2026-10-13,Monteiro,Educação,1-10,coordenador,MT,indicacao,REP-000012,em_qualificacao
+LEA-007571,2026-10-13,Cirino,Tecnologia,1-10,diretor,DF,google_ads,REP-000014,em_qualificacao
+LEA-007572,2026-10-13,Monteiro,Educação,11-50,analista,RJ,google_ads,REP-000009,em_qualificacao
+LEA-007573,2026-10-13,Ferreira,Varejo,1-10,analista,MA,organico,REP-000001,em_qualificacao
+LEA-007574,2026-10-14,Dias,Saúde,11-50,analista,BA,indicacao,REP-000006,em_qualificacao
+LEA-007575,2026-10-14,Freitas - ME,Saúde,1000+,coordenador,TO,google_ads,REP-000010,em_qualificacao
+LEA-007576,2026-10-14,Monteiro Rezende - ME,Indústria,201-1000,analista,DF,evento,REP-000014,em_qualificacao
+LEA-007578,2026-10-14,Aparecida,Serviços Financeiros,201-1000,diretor,PE,email,REP-000004,em_qualificacao
+LEA-007579,2026-10-14,Peixoto,Serviços Financeiros,201-1000,analista,PE,email,REP-000008,em_qualificacao
+LEA-007580,2026-10-14,da Rosa Nascimento S.A.,Varejo,201-1000,coordenador,AM,email,REP-000015,em_qualificacao
+LEA-007581,2026-10-14,Camargo,Tecnologia,51-200,analista,PB,google_ads,REP-000008,em_qualificacao
+LEA-007582,2026-10-14,Fernandes,Saúde,51-200,gerente,AM,indicacao,REP-000006,em_qualificacao
+LEA-007583,2026-10-14,Barros - EI,Saúde,1-10,coordenador,MS,linkedin_ads,REP-000013,em_qualificacao
+LEA-007584,2026-10-14,Cavalcante Sampaio S/A,Logística,11-50,analista,ES,google_ads,REP-000013,em_qualificacao
+LEA-007585,2026-10-15,Rezende S.A.,Logística,11-50,analista,PA,webinar,REP-000008,em_qualificacao
+LEA-007587,2026-10-15,Moura Ltda.,Logística,201-1000,gerente,AL,evento,REP-000006,em_qualificacao
+LEA-007589,2026-10-15,Moraes,Indústria,1000+,c-level,RN,evento,REP-000002,em_qualificacao
+LEA-007590,2026-10-15,Vargas,Indústria,201-1000,analista,RJ,evento,REP-000003,em_qualificacao
+LEA-007591,2026-10-15,Sá Rocha S/A,Agronegócio,51-200,analista,CE,google_ads,REP-000009,em_qualificacao
+LEA-007592,2026-10-15,Fernandes,Logística,201-1000,gerente,RN,organico,REP-000004,em_qualificacao
+LEA-007593,2026-10-15,Barbosa Silva S.A.,Tecnologia,11-50,gerente,AM,google_ads,REP-000012,em_qualificacao
+LEA-007595,2026-10-16,Pimenta Marques S.A.,Saúde,1-10,c-level,SC,linkedin_ads,REP-000015,em_qualificacao
+LEA-007596,2026-10-16,Duarte da Rocha S.A.,Logística,11-50,gerente,PA,google_ads,REP-000015,em_qualificacao
+LEA-007597,2026-10-16,Cirino,Varejo,1000+,analista,AL,linkedin_ads,REP-000013,em_qualificacao
+LEA-007599,2026-10-16,Guerra S/A,Saúde,51-200,gerente,AL,organico,REP-000014,em_qualificacao
+LEA-007600,2026-10-16,Freitas,Saúde,11-50,coordenador,DF,linkedin_ads,REP-000006,em_qualificacao
+LEA-007601,2026-10-16,Mendes Nogueira e Filhos,Indústria,201-1000,analista,RR,evento,REP-000009,em_qualificacao
+LEA-007602,2026-10-16,Gonçalves Sales - ME,Educação,11-50,analista,DF,organico,REP-000004,em_qualificacao
+LEA-007603,2026-10-16,Lima - ME,Varejo,1-10,coordenador,RO,indicacao,REP-000013,em_qualificacao
+LEA-007605,2026-10-16,Pereira,Educação,11-50,c-level,ES,indicacao,REP-000012,em_qualificacao
+LEA-007606,2026-10-17,Fonseca,Indústria,201-1000,diretor,RS,evento,REP-000008,em_qualificacao
+LEA-007607,2026-10-18,Fogaça - ME,Logística,51-200,coordenador,MS,google_ads,REP-000013,em_qualificacao
+LEA-007608,2026-10-18,Sampaio Ltda.,Indústria,1-10,analista,PE,linkedin_ads,REP-000013,em_qualificacao
+LEA-007609,2026-10-18,Mendonça,Educação,1-10,coordenador,AP,google_ads,REP-000015,em_qualificacao
+LEA-007610,2026-10-18,Nunes,Indústria,11-50,analista,PA,organico,REP-000014,em_qualificacao
+LEA-007611,2026-10-18,Vieira,Varejo,1-10,gerente,DF,email,REP-000004,em_qualificacao
+LEA-007612,2026-10-18,das Neves S/A,Logística,201-1000,gerente,TO,organico,REP-000003,em_qualificacao
+LEA-007613,2026-10-19,Fogaça S.A.,Saúde,201-1000,gerente,PB,organico,REP-000014,em_qualificacao
+LEA-007614,2026-10-19,das Neves,Educação,11-50,gerente,PR,email,REP-000009,em_qualificacao
+LEA-007615,2026-10-19,Rios - EI,Educação,51-200,gerente,MS,webinar,REP-000004,em_qualificacao
+LEA-007616,2026-10-19,Moraes S/A,Saúde,51-200,analista,RO,google_ads,REP-000009,em_qualificacao
+LEA-007617,2026-10-19,Duarte Barros e Filhos,Indústria,11-50,analista,AC,google_ads,REP-000004,em_qualificacao
+LEA-007618,2026-10-19,da Cunha Alves - ME,Tecnologia,1-10,analista,TO,webinar,REP-000011,em_qualificacao
+LEA-007621,2026-10-19,Azevedo,Tecnologia,1-10,analista,TO,google_ads,REP-000010,em_qualificacao
+LEA-007622,2026-10-19,Cunha Brito S/A,Educação,11-50,analista,SC,organico,REP-000009,em_qualificacao
+LEA-007623,2026-10-19,Almeida S/A,Varejo,51-200,gerente,RJ,email,REP-000014,em_qualificacao
+LEA-007625,2026-10-19,Lima Castro S.A.,Indústria,51-200,coordenador,PE,linkedin_ads,REP-000002,em_qualificacao
+LEA-007626,2026-10-19,Novaes Freitas - EI,Educação,11-50,analista,MS,organico,REP-000003,em_qualificacao
+LEA-007628,2026-10-20,Ribeiro,Tecnologia,1-10,gerente,PI,google_ads,REP-000006,em_qualificacao
+LEA-007629,2026-10-20,Silva S.A.,Saúde,11-50,gerente,RR,email,REP-000013,em_qualificacao
+LEA-007632,2026-10-20,Fogaça,Tecnologia,1-10,analista,RS,google_ads,REP-000002,em_qualificacao
+LEA-007633,2026-10-20,Novaes Viana e Filhos,Serviços Financeiros,51-200,gerente,MS,google_ads,REP-000004,em_qualificacao
+LEA-007636,2026-10-21,Cavalcante,Serviços Financeiros,201-1000,gerente,SC,linkedin_ads,REP-000008,em_qualificacao
+LEA-007638,2026-10-21,Correia e Filhos,Agronegócio,11-50,analista,PE,google_ads,REP-000012,em_qualificacao
+LEA-007639,2026-10-21,Correia - ME,Logística,1-10,coordenador,SP,webinar,REP-000004,em_qualificacao
+LEA-007640,2026-10-21,da Rosa,Varejo,51-200,analista,SE,google_ads,REP-000007,em_qualificacao
+LEA-007641,2026-10-21,Casa Grande Fonseca Ltda.,Logística,1000+,diretor,CE,google_ads,REP-000009,em_qualificacao
+LEA-007642,2026-10-21,Ramos Ltda.,Agronegócio,201-1000,coordenador,PB,email,REP-000007,em_qualificacao
+LEA-007643,2026-10-21,da Cruz S.A.,Tecnologia,1-10,gerente,PB,linkedin_ads,REP-000003,em_qualificacao
+LEA-007644,2026-10-21,Ramos,Saúde,1-10,gerente,PE,google_ads,REP-000013,em_qualificacao
+LEA-007646,2026-10-22,Cassiano S/A,Serviços Financeiros,1-10,gerente,SP,organico,REP-000013,em_qualificacao
+LEA-007647,2026-10-22,Dias,Serviços Financeiros,11-50,analista,RN,organico,REP-000014,em_qualificacao
+LEA-007648,2026-10-22,Casa Grande Barbosa - ME,Agronegócio,11-50,analista,PI,google_ads,REP-000008,em_qualificacao
+LEA-007649,2026-10-22,Nunes,Serviços Financeiros,11-50,analista,TO,email,REP-000015,em_qualificacao
+LEA-007651,2026-10-22,Câmara,Tecnologia,51-200,coordenador,AP,google_ads,REP-000011,em_qualificacao
+LEA-007652,2026-10-22,da Cruz - EI,Logística,1-10,gerente,CE,webinar,REP-000009,em_qualificacao
+LEA-007653,2026-10-22,Lopes,Indústria,11-50,gerente,AP,organico,REP-000008,em_qualificacao
+LEA-007654,2026-10-22,Brito,Logística,201-1000,analista,RJ,organico,REP-000004,em_qualificacao
+LEA-007655,2026-10-22,Pastor - ME,Varejo,51-200,diretor,MT,email,REP-000002,em_qualificacao
+LEA-007658,2026-10-23,Fernandes,Educação,201-1000,diretor,TO,email,REP-000003,em_qualificacao
+LEA-007660,2026-10-23,Pires,Agronegócio,11-50,coordenador,MT,webinar,REP-000004,em_qualificacao
+LEA-007661,2026-10-23,da Mota,Indústria,11-50,analista,AL,google_ads,REP-000004,em_qualificacao
+LEA-007662,2026-10-23,Ramos S.A.,Logística,11-50,analista,AC,google_ads,REP-000004,em_qualificacao
+LEA-007664,2026-10-23,Pereira,Serviços Financeiros,11-50,diretor,MS,evento,REP-000008,em_qualificacao
+LEA-007665,2026-10-23,Sousa,Varejo,11-50,analista,GO,organico,REP-000007,em_qualificacao
+LEA-007666,2026-10-23,Pimenta Ltda.,Varejo,51-200,analista,MS,linkedin_ads,REP-000008,em_qualificacao
+LEA-007667,2026-10-23,Monteiro,Saúde,1-10,gerente,PR,webinar,REP-000012,em_qualificacao
+LEA-007668,2026-10-23,Duarte,Saúde,1-10,gerente,PA,organico,REP-000007,em_qualificacao
+LEA-007670,2026-10-23,Lima,Indústria,11-50,analista,SE,google_ads,REP-000013,em_qualificacao
+LEA-007671,2026-10-23,Vargas,Saúde,11-50,analista,AL,google_ads,REP-000013,em_qualificacao
+LEA-007672,2026-10-23,Barbosa da Rosa - EI,Educação,201-1000,analista,TO,google_ads,REP-000011,em_qualificacao
+LEA-007673,2026-10-24,Fernandes S.A.,Serviços Financeiros,1000+,coordenador,DF,google_ads,REP-000011,em_qualificacao
+LEA-007674,2026-10-25,Siqueira Caldeira - EI,Varejo,1-10,analista,ES,webinar,REP-000015,em_qualificacao
+LEA-007675,2026-10-25,Rios Dias S/A,Serviços Financeiros,201-1000,analista,MS,webinar,REP-000004,em_qualificacao
+LEA-007676,2026-10-26,Moreira,Varejo,1-10,analista,MT,email,REP-000013,em_qualificacao
+LEA-007677,2026-10-26,Souza,Educação,11-50,c-level,RN,webinar,REP-000004,em_qualificacao
+LEA-007679,2026-10-26,Ramos,Serviços Financeiros,51-200,gerente,MS,google_ads,REP-000006,em_qualificacao
+LEA-007681,2026-10-26,Ribeiro,Varejo,11-50,analista,PA,linkedin_ads,REP-000001,em_qualificacao
+LEA-007682,2026-10-26,Barros,Educação,11-50,gerente,SE,webinar,REP-000010,em_qualificacao
+LEA-007684,2026-10-26,Azevedo S.A.,Serviços Financeiros,11-50,analista,AL,linkedin_ads,REP-000009,em_qualificacao
+LEA-007685,2026-10-26,Guerra Farias S.A.,Tecnologia,1-10,analista,SC,linkedin_ads,REP-000012,em_qualificacao
+LEA-007686,2026-10-26,Alves e Filhos,Educação,11-50,coordenador,AC,webinar,REP-000003,em_qualificacao
+LEA-007687,2026-10-26,Guerra,Agronegócio,11-50,gerente,RN,indicacao,REP-000007,em_qualificacao
+LEA-007688,2026-10-27,Machado e Filhos,Indústria,201-1000,gerente,RN,linkedin_ads,REP-000006,em_qualificacao
+LEA-007689,2026-10-27,Gomes,Logística,11-50,analista,AL,google_ads,REP-000004,em_qualificacao
+LEA-007690,2026-10-27,Cavalcanti,Varejo,1-10,analista,MG,google_ads,REP-000012,em_qualificacao
+LEA-007691,2026-10-27,Rodrigues e Filhos,Varejo,201-1000,analista,PB,email,REP-000006,em_qualificacao
+LEA-007694,2026-10-27,Caldeira S/A,Varejo,11-50,coordenador,PA,google_ads,REP-000009,em_qualificacao
+LEA-007695,2026-10-27,Nascimento,Indústria,1-10,analista,CE,linkedin_ads,REP-000004,em_qualificacao
+LEA-007697,2026-10-27,Borges Fonseca S/A,Tecnologia,1-10,coordenador,RJ,email,REP-000013,em_qualificacao
+LEA-007698,2026-10-28,Mendonça Novaes - EI,Serviços Financeiros,11-50,coordenador,PR,indicacao,REP-000007,em_qualificacao
+LEA-007700,2026-10-28,Costela,Agronegócio,51-200,coordenador,SP,evento,REP-000008,em_qualificacao
+LEA-007704,2026-10-28,Nascimento,Agronegócio,51-200,coordenador,TO,google_ads,REP-000015,em_qualificacao
+LEA-007706,2026-10-29,Rocha,Varejo,11-50,analista,CE,email,REP-000008,em_qualificacao
+LEA-007707,2026-10-29,Montenegro,Saúde,1-10,analista,PI,webinar,REP-000001,em_qualificacao
+LEA-007709,2026-10-29,Cirino - ME,Educação,1-10,analista,AP,email,REP-000010,em_qualificacao
+LEA-007710,2026-10-29,Ribeiro e Filhos,Educação,11-50,analista,AM,linkedin_ads,REP-000001,em_qualificacao
+LEA-007711,2026-10-29,Monteiro,Educação,51-200,coordenador,PE,google_ads,REP-000007,em_qualificacao
+LEA-007712,2026-10-29,Costa Novais S/A,Indústria,201-1000,analista,RJ,email,REP-000001,em_qualificacao
+LEA-007713,2026-10-29,Sales,Agronegócio,51-200,coordenador,PE,organico,REP-000002,em_qualificacao
+LEA-007714,2026-10-30,Montenegro,Serviços Financeiros,11-50,coordenador,PE,webinar,REP-000007,em_qualificacao
+LEA-007716,2026-10-30,Montenegro,Educação,51-200,gerente,TO,google_ads,REP-000009,em_qualificacao
+LEA-007717,2026-10-30,Garcia - ME,Serviços Financeiros,11-50,coordenador,PA,google_ads,REP-000009,em_qualificacao
+LEA-007718,2026-10-30,Cassiano - ME,Logística,11-50,gerente,RJ,linkedin_ads,REP-000011,em_qualificacao
+LEA-007719,2026-10-30,Barros e Filhos,Agronegócio,1-10,coordenador,MT,google_ads,REP-000006,em_qualificacao
+LEA-007720,2026-10-30,Silveira Silveira S/A,Agronegócio,51-200,gerente,MT,linkedin_ads,REP-000014,em_qualificacao
+LEA-007721,2026-11-01,Fonseca e Filhos,Agronegócio,11-50,coordenador,PE,google_ads,REP-000006,em_qualificacao
+LEA-007722,2026-11-01,Guerra,Indústria,11-50,diretor,PI,email,REP-000004,em_qualificacao
+LEA-007723,2026-11-01,Nascimento - ME,Logística,1-10,analista,SC,email,REP-000007,em_qualificacao
+LEA-007724,2026-11-01,Costa da Mota S.A.,Varejo,1-10,gerente,AM,organico,REP-000012,em_qualificacao
+LEA-007725,2026-11-02,Cassiano e Filhos,Indústria,51-200,c-level,PE,linkedin_ads,REP-000010,em_qualificacao
+LEA-007726,2026-11-02,Garcia,Saúde,1-10,diretor,RJ,google_ads,REP-000004,em_qualificacao
+LEA-007727,2026-11-02,Porto Dias S/A,Indústria,1000+,analista,PA,linkedin_ads,REP-000006,em_qualificacao
+LEA-007728,2026-11-02,Rodrigues,Saúde,201-1000,diretor,PI,evento,REP-000014,em_qualificacao
+LEA-007729,2026-11-02,da Costa e Filhos,Educação,1-10,diretor,SC,linkedin_ads,REP-000008,em_qualificacao
+LEA-007730,2026-11-02,Gonçalves,Saúde,11-50,analista,RO,linkedin_ads,REP-000010,em_qualificacao
+LEA-007731,2026-11-02,Cavalcante,Varejo,11-50,analista,DF,evento,REP-000001,em_qualificacao
+LEA-007732,2026-11-02,Duarte,Tecnologia,51-200,analista,CE,google_ads,REP-000005,em_qualificacao
+LEA-007733,2026-11-02,Sampaio,Tecnologia,11-50,coordenador,PE,linkedin_ads,REP-000010,em_qualificacao
+LEA-007734,2026-11-02,Porto,Agronegócio,201-1000,diretor,SP,indicacao,REP-000007,em_qualificacao
+LEA-007735,2026-11-02,Araújo,Logística,11-50,gerente,BA,google_ads,REP-000012,em_qualificacao
+LEA-007737,2026-11-03,Andrade,Agronegócio,1000+,analista,AP,evento,REP-000007,em_qualificacao
+LEA-007738,2026-11-03,da Paz Vargas - ME,Saúde,11-50,analista,MT,google_ads,REP-000011,em_qualificacao
+LEA-007739,2026-11-03,Vasconcelos Siqueira e Filhos,Serviços Financeiros,201-1000,diretor,BA,linkedin_ads,REP-000002,em_qualificacao
+LEA-007740,2026-11-03,da Costa Mendonça - EI,Varejo,201-1000,analista,GO,email,REP-000003,em_qualificacao
+LEA-007741,2026-11-03,Oliveira,Saúde,201-1000,c-level,AC,organico,REP-000013,em_qualificacao
+LEA-007742,2026-11-03,Rocha - EI,Tecnologia,11-50,analista,PA,organico,REP-000005,em_qualificacao
+LEA-007744,2026-11-03,da Paz S.A.,Educação,51-200,analista,SC,linkedin_ads,REP-000010,em_qualificacao
+LEA-007745,2026-11-03,Dias,Serviços Financeiros,1000+,gerente,ES,indicacao,REP-000015,em_qualificacao
+LEA-007746,2026-11-03,Costa,Saúde,51-200,analista,BA,webinar,REP-000003,em_qualificacao
+LEA-007747,2026-11-03,Azevedo,Varejo,1-10,coordenador,ES,email,REP-000007,em_qualificacao
+LEA-007748,2026-11-04,Porto Ltda.,Varejo,11-50,c-level,MG,webinar,REP-000008,em_qualificacao
+LEA-007749,2026-11-04,Castro Ferreira - EI,Tecnologia,11-50,coordenador,PA,webinar,REP-000012,em_qualificacao
+LEA-007750,2026-11-04,da Paz,Agronegócio,11-50,diretor,AL,google_ads,REP-000013,em_qualificacao
+LEA-007751,2026-11-04,Marques,Educação,11-50,coordenador,SC,webinar,REP-000015,em_qualificacao
+LEA-007752,2026-11-04,Azevedo,Logística,1-10,c-level,RN,email,REP-000004,em_qualificacao
+LEA-007753,2026-11-04,Rodrigues,Agronegócio,11-50,analista,RR,google_ads,REP-000005,em_qualificacao
+LEA-007754,2026-11-04,Marques Campos S/A,Varejo,11-50,analista,RS,google_ads,REP-000003,em_qualificacao
+LEA-007755,2026-11-04,Martins S.A.,Saúde,11-50,analista,MT,evento,REP-000012,em_qualificacao
+LEA-007756,2026-11-04,Borges Dias S.A.,Saúde,1-10,coordenador,RS,email,REP-000015,em_qualificacao
+LEA-007757,2026-11-04,Costa S.A.,Saúde,51-200,analista,CE,linkedin_ads,REP-000011,em_qualificacao
+LEA-007758,2026-11-04,Cardoso Rezende e Filhos,Serviços Financeiros,1-10,analista,PB,google_ads,REP-000006,em_qualificacao
+LEA-007760,2026-11-05,Vasconcelos da Costa - EI,Logística,1-10,diretor,AC,google_ads,REP-000015,em_qualificacao
+LEA-007763,2026-11-05,Casa Grande Rios S/A,Tecnologia,1-10,analista,AM,webinar,REP-000015,em_qualificacao
+LEA-007764,2026-11-05,Almeida Ltda.,Educação,1-10,analista,AM,evento,REP-000002,em_qualificacao
+LEA-007765,2026-11-05,Farias S/A,Varejo,1000+,coordenador,TO,email,REP-000012,em_qualificacao
+LEA-007768,2026-11-06,da Costa S.A.,Logística,11-50,coordenador,PR,organico,REP-000007,em_qualificacao
+LEA-007769,2026-11-06,Sales - EI,Tecnologia,201-1000,analista,MA,webinar,REP-000008,em_qualificacao
+LEA-007771,2026-11-06,Caldeira,Agronegócio,11-50,gerente,PE,webinar,REP-000009,em_qualificacao
+LEA-007773,2026-11-06,Borges e Filhos,Tecnologia,51-200,c-level,AP,google_ads,REP-000007,em_qualificacao
+LEA-007774,2026-11-06,Ribeiro,Agronegócio,1-10,coordenador,MA,email,REP-000013,em_qualificacao
+LEA-007776,2026-11-06,Albuquerque,Logística,51-200,c-level,PR,email,REP-000014,em_qualificacao
+LEA-007777,2026-11-06,Andrade S.A.,Educação,11-50,gerente,ES,organico,REP-000014,em_qualificacao
+LEA-007778,2026-11-07,Almeida,Indústria,51-200,analista,SC,linkedin_ads,REP-000011,em_qualificacao
+LEA-007779,2026-11-07,da Luz Martins S/A,Serviços Financeiros,201-1000,coordenador,BA,organico,REP-000007,em_qualificacao
+LEA-007780,2026-11-07,Nunes - EI,Logística,1-10,gerente,TO,email,REP-000009,em_qualificacao
+LEA-007781,2026-11-08,Silva,Serviços Financeiros,51-200,gerente,PA,organico,REP-000001,em_qualificacao
+LEA-007782,2026-11-08,Almeida S/A,Educação,1-10,gerente,DF,evento,REP-000009,em_qualificacao
+LEA-007783,2026-11-08,Almeida Rodrigues S/A,Saúde,1-10,c-level,TO,email,REP-000002,em_qualificacao
+LEA-007785,2026-11-08,Fonseca,Indústria,11-50,diretor,PE,google_ads,REP-000007,em_qualificacao
+LEA-007786,2026-11-08,Duarte,Educação,51-200,gerente,MS,indicacao,REP-000015,em_qualificacao
+LEA-007787,2026-11-09,Azevedo,Agronegócio,11-50,coordenador,SC,google_ads,REP-000008,em_qualificacao
+LEA-007788,2026-11-09,Brito,Agronegócio,11-50,c-level,PB,indicacao,REP-000002,em_qualificacao
+LEA-007789,2026-11-09,Santos,Indústria,11-50,analista,RJ,evento,REP-000011,em_qualificacao
+LEA-007790,2026-11-09,Moreira,Tecnologia,11-50,coordenador,AM,google_ads,REP-000011,em_qualificacao
+LEA-007792,2026-11-09,Vargas Porto Ltda.,Tecnologia,11-50,analista,SE,google_ads,REP-000010,em_qualificacao
+LEA-007793,2026-11-09,Vasconcelos,Logística,51-200,coordenador,MG,linkedin_ads,REP-000015,em_qualificacao
+LEA-007794,2026-11-09,da Mata,Indústria,11-50,gerente,MA,indicacao,REP-000014,em_qualificacao
+LEA-007795,2026-11-09,Freitas,Tecnologia,51-200,diretor,MA,email,REP-000006,em_qualificacao
+LEA-007796,2026-11-09,Sousa Duarte e Filhos,Varejo,11-50,gerente,PB,indicacao,REP-000002,em_qualificacao
+LEA-007798,2026-11-09,Ramos,Saúde,1-10,gerente,SC,webinar,REP-000006,em_qualificacao
+LEA-007799,2026-11-09,Viana Câmara e Filhos,Tecnologia,201-1000,coordenador,MT,google_ads,REP-000002,em_qualificacao
+LEA-007800,2026-11-09,Montenegro,Saúde,51-200,gerente,CE,google_ads,REP-000015,em_qualificacao
+LEA-007801,2026-11-10,Carvalho,Serviços Financeiros,11-50,diretor,CE,google_ads,REP-000002,em_qualificacao
+LEA-007803,2026-11-10,Moreira Sales Ltda.,Tecnologia,11-50,c-level,MT,indicacao,REP-000013,em_qualificacao
+LEA-007805,2026-11-10,da Paz Vargas e Filhos,Serviços Financeiros,201-1000,analista,RO,organico,REP-000013,em_qualificacao
+LEA-007806,2026-11-10,Sá da Cunha e Filhos,Serviços Financeiros,1-10,coordenador,AP,google_ads,REP-000013,em_qualificacao
+LEA-007807,2026-11-10,Martins,Serviços Financeiros,11-50,analista,AL,organico,REP-000008,em_qualificacao
+LEA-007808,2026-11-10,Vargas,Saúde,201-1000,coordenador,RJ,indicacao,REP-000015,em_qualificacao
+LEA-007809,2026-11-10,Melo,Varejo,51-200,analista,GO,google_ads,REP-000010,em_qualificacao
+LEA-007810,2026-11-10,Oliveira e Filhos,Indústria,11-50,analista,BA,webinar,REP-000013,em_qualificacao
+LEA-007812,2026-11-10,Brito - ME,Indústria,11-50,analista,RR,linkedin_ads,REP-000003,em_qualificacao
+LEA-007813,2026-11-10,Aragão,Educação,11-50,analista,PB,indicacao,REP-000001,em_qualificacao
+LEA-007814,2026-11-10,Ramos - ME,Logística,51-200,coordenador,MA,webinar,REP-000015,em_qualificacao
+LEA-007815,2026-11-10,Ramos,Educação,201-1000,gerente,RO,linkedin_ads,REP-000012,em_qualificacao
+LEA-007816,2026-11-10,Pimenta,Educação,201-1000,gerente,MT,linkedin_ads,REP-000006,em_qualificacao
+LEA-007817,2026-11-11,Melo Cunha Ltda.,Varejo,1-10,diretor,BA,google_ads,REP-000008,em_qualificacao
+LEA-007818,2026-11-11,Leão,Varejo,51-200,analista,MS,google_ads,REP-000003,em_qualificacao
+LEA-007819,2026-11-11,Silveira - EI,Varejo,11-50,coordenador,SE,email,REP-000001,em_qualificacao
+LEA-007820,2026-11-11,Gomes,Logística,11-50,analista,CE,organico,REP-000008,em_qualificacao
+LEA-007821,2026-11-11,Costela,Agronegócio,201-1000,analista,MS,google_ads,REP-000015,em_qualificacao
+LEA-007822,2026-11-11,Monteiro,Serviços Financeiros,11-50,coordenador,CE,indicacao,REP-000008,em_qualificacao
+LEA-007823,2026-11-11,Siqueira Brito - EI,Educação,11-50,coordenador,SP,email,REP-000012,em_qualificacao
+LEA-007824,2026-11-11,da Paz,Serviços Financeiros,1-10,analista,MS,linkedin_ads,REP-000002,em_qualificacao
+LEA-007825,2026-11-11,da Cunha Freitas e Filhos,Serviços Financeiros,1-10,coordenador,AM,linkedin_ads,REP-000002,em_qualificacao
+LEA-007826,2026-11-11,Pinto - EI,Saúde,1-10,gerente,AC,email,REP-000005,em_qualificacao
+LEA-007827,2026-11-11,Novais Oliveira - EI,Agronegócio,1-10,diretor,PR,google_ads,REP-000001,em_qualificacao
+LEA-007828,2026-11-12,Mendes S/A,Saúde,51-200,analista,RR,organico,REP-000006,em_qualificacao
+LEA-007829,2026-11-12,Azevedo,Saúde,51-200,c-level,ES,google_ads,REP-000013,em_qualificacao
+LEA-007830,2026-11-12,Moraes,Indústria,11-50,coordenador,PB,linkedin_ads,REP-000011,em_qualificacao
+LEA-007831,2026-11-12,Albuquerque,Serviços Financeiros,1000+,gerente,MG,linkedin_ads,REP-000006,em_qualificacao
+LEA-007833,2026-11-12,Câmara,Educação,11-50,analista,SE,webinar,REP-000005,em_qualificacao
+LEA-007834,2026-11-12,Pinto Siqueira - ME,Indústria,11-50,diretor,AP,webinar,REP-000010,em_qualificacao
+LEA-007835,2026-11-12,Viana Fernandes - EI,Indústria,1-10,analista,AL,email,REP-000012,em_qualificacao
+LEA-007836,2026-11-12,Marques,Agronegócio,11-50,coordenador,MA,email,REP-000009,em_qualificacao
+LEA-007837,2026-11-12,Montenegro,Educação,201-1000,analista,CE,google_ads,REP-000014,em_qualificacao
+LEA-007838,2026-11-12,Siqueira,Saúde,51-200,coordenador,SE,linkedin_ads,REP-000006,em_qualificacao
+LEA-007839,2026-11-12,Gomes Duarte S.A.,Indústria,11-50,diretor,SE,linkedin_ads,REP-000004,em_qualificacao
+LEA-007840,2026-11-12,da Paz Rodrigues Ltda.,Tecnologia,11-50,analista,PR,organico,REP-000010,em_qualificacao
+LEA-007841,2026-11-12,Peixoto,Saúde,51-200,analista,BA,linkedin_ads,REP-000011,em_qualificacao
+LEA-007842,2026-11-12,Porto,Educação,11-50,coordenador,PB,webinar,REP-000008,em_qualificacao
+LEA-007843,2026-11-13,Macedo - ME,Tecnologia,1000+,coordenador,PI,google_ads,REP-000015,em_qualificacao
+LEA-007844,2026-11-13,Nascimento Abreu - EI,Varejo,11-50,coordenador,MA,indicacao,REP-000004,em_qualificacao
+LEA-007845,2026-11-13,Casa Grande,Educação,51-200,diretor,BA,linkedin_ads,REP-000005,em_qualificacao
+LEA-007846,2026-11-13,Pimenta,Indústria,201-1000,coordenador,PR,organico,REP-000011,em_qualificacao
+LEA-007847,2026-11-13,Castro - EI,Logística,51-200,diretor,MS,email,REP-000002,em_qualificacao
+LEA-007848,2026-11-13,Fonseca Viana e Filhos,Saúde,11-50,c-level,AM,organico,REP-000010,em_qualificacao
+LEA-007849,2026-11-13,Borges S/A,Varejo,1-10,analista,RR,indicacao,REP-000013,em_qualificacao
+LEA-007850,2026-11-13,Moreira Novaes Ltda.,Tecnologia,11-50,analista,PB,google_ads,REP-000003,em_qualificacao
+LEA-007851,2026-11-13,Borges Campos Ltda.,Saúde,51-200,gerente,MS,organico,REP-000004,em_qualificacao
+LEA-007852,2026-11-13,Gonçalves,Agronegócio,51-200,analista,ES,linkedin_ads,REP-000001,em_qualificacao
+LEA-007853,2026-11-13,Casa Grande,Varejo,11-50,coordenador,RO,google_ads,REP-000015,em_qualificacao
+LEA-007854,2026-11-13,Pacheco,Indústria,1000+,gerente,MT,linkedin_ads,REP-000001,em_qualificacao
+LEA-007855,2026-11-13,Lopes Oliveira - EI,Logística,51-200,c-level,CE,evento,REP-000011,em_qualificacao
+LEA-007856,2026-11-13,Nunes Albuquerque Ltda.,Agronegócio,11-50,analista,PA,webinar,REP-000015,em_qualificacao
+LEA-007857,2026-11-13,Lopes Dias - ME,Saúde,1000+,c-level,PR,google_ads,REP-000004,em_qualificacao
+LEA-007858,2026-11-13,Fogaça Siqueira - ME,Serviços Financeiros,1-10,analista,CE,email,REP-000008,em_qualificacao
+LEA-007859,2026-11-13,Azevedo e Filhos,Indústria,51-200,gerente,PR,organico,REP-000003,em_qualificacao
+LEA-007860,2026-11-13,Barbosa,Varejo,51-200,diretor,BA,email,REP-000003,em_qualificacao
+LEA-007861,2026-11-13,Mendes - EI,Saúde,11-50,analista,MA,google_ads,REP-000011,em_qualificacao
+LEA-007862,2026-11-13,Campos e Filhos,Indústria,1000+,analista,TO,google_ads,REP-000014,em_qualificacao
+LEA-007863,2026-11-13,Gonçalves,Logística,11-50,coordenador,MG,linkedin_ads,REP-000003,em_qualificacao
+LEA-007864,2026-11-13,Nunes,Tecnologia,11-50,gerente,RR,indicacao,REP-000008,em_qualificacao
+LEA-007865,2026-11-13,Gomes - EI,Tecnologia,1-10,coordenador,PA,indicacao,REP-000015,em_qualificacao
+LEA-007866,2026-11-14,Porto - ME,Varejo,201-1000,analista,AL,email,REP-000005,em_qualificacao
+LEA-007867,2026-11-15,Oliveira e Filhos,Saúde,201-1000,analista,SC,linkedin_ads,REP-000005,em_qualificacao
+LEA-007868,2026-11-15,Freitas S/A,Agronegócio,11-50,coordenador,AM,evento,REP-000014,em_qualificacao
+LEA-007870,2026-11-16,Barbosa - EI,Logística,1000+,diretor,MS,google_ads,REP-000015,novo
+LEA-007871,2026-11-16,Pimenta,Indústria,1000+,diretor,TO,organico,REP-000011,novo
+LEA-007872,2026-11-16,Aparecida Câmara - EI,Tecnologia,51-200,analista,AL,organico,REP-000008,novo
+LEA-007873,2026-11-16,da Conceição,Logística,201-1000,coordenador,PE,webinar,REP-000005,novo
+LEA-007874,2026-11-16,Moraes Mendes - EI,Varejo,11-50,analista,RJ,organico,REP-000006,novo
+LEA-007875,2026-11-16,da Paz,Varejo,1-10,c-level,MT,google_ads,REP-000006,novo
+LEA-007876,2026-11-16,Lima,Agronegócio,11-50,coordenador,SP,webinar,REP-000008,novo
+LEA-007877,2026-11-16,Vargas Ltda.,Logística,11-50,coordenador,SC,webinar,REP-000003,novo
+LEA-007878,2026-11-17,Barros S.A.,Logística,11-50,coordenador,AL,linkedin_ads,REP-000009,novo
+LEA-007879,2026-11-17,Gomes Novais Ltda.,Logística,51-200,coordenador,AC,email,REP-000002,novo
+LEA-007880,2026-11-17,Castro,Saúde,51-200,coordenador,TO,evento,REP-000006,novo
+LEA-007881,2026-11-17,Ferreira Camargo - EI,Logística,11-50,gerente,SP,google_ads,REP-000009,novo
+LEA-007882,2026-11-17,Lima,Logística,1-10,gerente,DF,google_ads,REP-000008,novo
+LEA-007883,2026-11-17,Lopes,Logística,1000+,analista,PI,indicacao,REP-000001,novo
+LEA-007884,2026-11-17,Montenegro e Filhos,Saúde,51-200,c-level,MG,google_ads,REP-000001,novo
+LEA-007885,2026-11-17,da Cunha Novais - EI,Educação,1-10,coordenador,MS,google_ads,REP-000003,novo
+LEA-007886,2026-11-18,Vargas,Varejo,201-1000,coordenador,PA,organico,REP-000013,novo
+LEA-007888,2026-11-18,Barbosa Ltda.,Varejo,1-10,coordenador,DF,indicacao,REP-000013,novo
+LEA-007889,2026-11-18,Cunha,Serviços Financeiros,11-50,analista,PR,google_ads,REP-000013,novo
+LEA-007890,2026-11-18,Peixoto,Saúde,11-50,analista,RN,indicacao,REP-000009,novo
+LEA-007891,2026-11-18,Machado S/A,Serviços Financeiros,51-200,analista,SE,google_ads,REP-000015,novo
+LEA-007892,2026-11-18,Guerra,Indústria,51-200,analista,RS,indicacao,REP-000015,novo
+LEA-007893,2026-11-18,Peixoto Guerra - EI,Logística,11-50,gerente,PI,webinar,REP-000002,novo
+LEA-007894,2026-11-18,Gonçalves,Educação,1000+,coordenador,RS,linkedin_ads,REP-000011,novo
+LEA-007895,2026-11-18,da Rocha,Saúde,51-200,analista,CE,google_ads,REP-000004,novo
+LEA-007896,2026-11-19,Azevedo Alves Ltda.,Saúde,201-1000,coordenador,SE,linkedin_ads,REP-000014,novo
+LEA-007897,2026-11-19,Mendonça,Educação,201-1000,gerente,RO,google_ads,REP-000009,novo
+LEA-007898,2026-11-19,Martins - EI,Indústria,11-50,coordenador,CE,webinar,REP-000004,novo
+LEA-007899,2026-11-19,Santos - ME,Saúde,1-10,gerente,SP,google_ads,REP-000004,novo
+LEA-007900,2026-11-19,da Conceição Montenegro Ltda.,Tecnologia,11-50,coordenador,BA,email,REP-000009,novo
+LEA-007901,2026-11-19,Carvalho,Varejo,1000+,diretor,MG,webinar,REP-000001,novo
+LEA-007902,2026-11-19,Correia,Educação,11-50,gerente,ES,google_ads,REP-000013,novo
+LEA-007903,2026-11-19,Andrade,Varejo,11-50,analista,PE,email,REP-000014,novo
+LEA-007904,2026-11-19,Melo da Cruz Ltda.,Serviços Financeiros,11-50,coordenador,MG,linkedin_ads,REP-000006,novo
+LEA-007905,2026-11-19,Pires,Agronegócio,11-50,c-level,SC,linkedin_ads,REP-000012,novo
+LEA-007906,2026-11-19,Machado,Varejo,51-200,analista,CE,linkedin_ads,REP-000003,novo
+LEA-007907,2026-11-19,Pastor Costa e Filhos,Educação,51-200,gerente,RO,linkedin_ads,REP-000003,novo
+LEA-007908,2026-11-19,Costela,Tecnologia,11-50,analista,PE,google_ads,REP-000012,novo
+LEA-007909,2026-11-20,Barros,Tecnologia,51-200,coordenador,PI,webinar,REP-000005,novo
+LEA-007910,2026-11-20,Moraes,Saúde,11-50,c-level,DF,google_ads,REP-000004,novo
+LEA-007911,2026-11-20,Barbosa S/A,Varejo,11-50,analista,ES,organico,REP-000005,novo
+LEA-007912,2026-11-20,Sá Aragão S.A.,Tecnologia,11-50,coordenador,AC,google_ads,REP-000002,novo
+LEA-007913,2026-11-20,da Conceição Campos - ME,Educação,51-200,coordenador,PB,linkedin_ads,REP-000012,novo
+LEA-007915,2026-11-20,da Cruz e Filhos,Logística,11-50,gerente,DF,evento,REP-000014,novo
+LEA-007916,2026-11-20,Abreu Barbosa - ME,Educação,11-50,analista,PE,evento,REP-000007,novo
+LEA-007917,2026-11-20,Novais,Tecnologia,11-50,analista,BA,linkedin_ads,REP-000004,novo
+LEA-007918,2026-11-20,Silveira - ME,Tecnologia,51-200,gerente,RS,google_ads,REP-000007,novo
+LEA-007920,2026-11-20,Siqueira Montenegro - ME,Indústria,11-50,analista,CE,linkedin_ads,REP-000001,novo
+LEA-007921,2026-11-20,Jesus,Tecnologia,1-10,analista,PI,organico,REP-000007,novo
+LEA-007922,2026-11-20,Almeida da Rocha - ME,Logística,11-50,analista,SP,email,REP-000013,novo
+LEA-007923,2026-11-21,Lopes,Tecnologia,201-1000,coordenador,PE,indicacao,REP-000007,novo
+LEA-007924,2026-11-21,Ribeiro,Logística,51-200,diretor,SC,email,REP-000010,novo
+LEA-007925,2026-11-22,Silva Ltda.,Indústria,201-1000,coordenador,MG,organico,REP-000010,novo
+LEA-007926,2026-11-22,Macedo - ME,Saúde,1-10,gerente,MA,email,REP-000005,novo
+LEA-007927,2026-11-22,Siqueira,Varejo,11-50,analista,SE,google_ads,REP-000001,novo
+LEA-007928,2026-11-22,Casa Grande Teixeira S.A.,Tecnologia,51-200,coordenador,CE,indicacao,REP-000001,novo
+LEA-007929,2026-11-22,Moraes,Agronegócio,11-50,analista,SC,indicacao,REP-000011,novo
+LEA-007930,2026-11-22,Almeida,Logística,11-50,analista,RN,email,REP-000014,novo
+LEA-007931,2026-11-22,Rios Pastor Ltda.,Varejo,1-10,analista,AP,google_ads,REP-000011,novo
+LEA-007932,2026-11-22,Macedo,Varejo,201-1000,analista,PB,google_ads,REP-000009,novo
+LEA-007933,2026-11-23,Ferreira,Agronegócio,1-10,analista,RS,evento,REP-000013,novo
+LEA-007934,2026-11-23,Mendonça Marques S.A.,Agronegócio,11-50,gerente,AM,google_ads,REP-000015,novo
+LEA-007935,2026-11-23,Souza Nascimento S/A,Indústria,1-10,gerente,MG,linkedin_ads,REP-000012,novo
+LEA-007936,2026-11-24,Andrade S.A.,Tecnologia,11-50,diretor,MT,webinar,REP-000011,novo
+LEA-007937,2026-11-24,da Cunha,Agronegócio,11-50,gerente,PI,organico,REP-000011,novo
+LEA-007938,2026-11-24,Mendonça,Indústria,1-10,coordenador,MT,organico,REP-000001,novo
+LEA-007939,2026-11-24,Silveira - EI,Varejo,51-200,analista,DF,organico,REP-000007,novo
+LEA-007940,2026-11-24,Porto S/A,Educação,11-50,analista,CE,linkedin_ads,REP-000007,novo
+LEA-007941,2026-11-24,Pinto,Logística,201-1000,analista,SE,indicacao,REP-000007,novo
+LEA-007942,2026-11-24,Mendes das Neves - EI,Varejo,11-50,analista,PA,google_ads,REP-000001,novo
+LEA-007943,2026-11-24,Oliveira,Agronegócio,201-1000,coordenador,AM,evento,REP-000010,novo
+LEA-007944,2026-11-25,Mendes,Varejo,1-10,analista,PA,linkedin_ads,REP-000003,novo
+LEA-007945,2026-11-25,Duarte,Varejo,1000+,coordenador,DF,linkedin_ads,REP-000004,novo
+LEA-007946,2026-11-25,Araújo,Educação,11-50,coordenador,PI,google_ads,REP-000013,novo
+LEA-007947,2026-11-25,Fernandes Vargas Ltda.,Serviços Financeiros,51-200,diretor,DF,google_ads,REP-000010,novo
+LEA-007948,2026-11-25,Nascimento,Educação,11-50,analista,RJ,organico,REP-000001,novo
+LEA-007949,2026-11-25,Martins,Tecnologia,51-200,coordenador,RN,google_ads,REP-000011,novo
+LEA-007950,2026-11-25,Gomes S/A,Saúde,11-50,gerente,AM,organico,REP-000015,novo
+LEA-007951,2026-11-25,Gomes Cavalcante - EI,Indústria,1-10,analista,PA,organico,REP-000004,novo
+LEA-007952,2026-11-25,Santos,Agronegócio,51-200,coordenador,RO,email,REP-000012,novo
+LEA-007953,2026-11-25,Cassiano Nogueira Ltda.,Agronegócio,1000+,gerente,MG,google_ads,REP-000007,novo
+LEA-007954,2026-11-25,Cavalcante Mendonça e Filhos,Educação,11-50,analista,GO,indicacao,REP-000015,novo
+LEA-007955,2026-11-26,Aparecida Dias - EI,Saúde,51-200,diretor,GO,google_ads,REP-000002,novo
+LEA-007956,2026-11-26,Moraes Campos e Filhos,Logística,11-50,analista,PA,linkedin_ads,REP-000012,novo
+LEA-007957,2026-11-26,Vasconcelos Costela S.A.,Educação,1-10,diretor,ES,google_ads,REP-000003,novo
+LEA-007958,2026-11-26,Peixoto,Varejo,201-1000,analista,SE,email,REP-000015,novo
+LEA-007959,2026-11-26,Garcia,Saúde,11-50,analista,MA,google_ads,REP-000014,novo
+LEA-007960,2026-11-26,Pacheco e Filhos,Tecnologia,1-10,gerente,MG,organico,REP-000006,novo
+LEA-007961,2026-11-26,Cardoso - EI,Tecnologia,11-50,coordenador,TO,email,REP-000008,novo
+LEA-007962,2026-11-26,Alves Ltda.,Indústria,11-50,analista,MS,google_ads,REP-000009,novo
+LEA-007963,2026-11-26,da Luz Ltda.,Serviços Financeiros,11-50,coordenador,SP,organico,REP-000003,novo
+LEA-007964,2026-11-26,Borges Lopes - ME,Educação,11-50,coordenador,BA,google_ads,REP-000006,novo
+LEA-007965,2026-11-26,da Rocha S/A,Indústria,201-1000,c-level,TO,email,REP-000002,novo
+LEA-007966,2026-11-26,Silveira,Serviços Financeiros,1000+,analista,AM,organico,REP-000009,novo
+LEA-007967,2026-11-26,Garcia Cardoso e Filhos,Educação,51-200,analista,MT,google_ads,REP-000001,novo
+LEA-007968,2026-11-26,Jesus - EI,Agronegócio,1-10,coordenador,DF,email,REP-000011,novo
+LEA-007969,2026-11-26,Vargas,Indústria,201-1000,coordenador,SE,google_ads,REP-000010,novo
+LEA-007970,2026-11-27,Moraes,Agronegócio,201-1000,coordenador,TO,evento,REP-000001,novo
+LEA-007971,2026-11-27,Nogueira,Serviços Financeiros,1-10,diretor,RJ,evento,REP-000011,novo
+LEA-007972,2026-11-27,Sousa,Tecnologia,1000+,coordenador,AC,webinar,REP-000010,novo
+LEA-007973,2026-11-27,Sales,Logística,11-50,gerente,DF,indicacao,REP-000013,novo
+LEA-007974,2026-11-27,da Luz,Logística,11-50,gerente,PR,email,REP-000005,novo
+LEA-007975,2026-11-27,Pacheco - EI,Agronegócio,201-1000,coordenador,SE,google_ads,REP-000009,novo
+LEA-007976,2026-11-27,Montenegro,Serviços Financeiros,11-50,gerente,SE,google_ads,REP-000010,novo
+LEA-007977,2026-11-27,Leão,Logística,11-50,c-level,PA,evento,REP-000012,novo
+LEA-007978,2026-11-27,Freitas - EI,Indústria,1-10,coordenador,MS,evento,REP-000007,novo
+LEA-007979,2026-11-27,Albuquerque - ME,Educação,51-200,analista,GO,linkedin_ads,REP-000010,novo
+LEA-007980,2026-11-28,Cavalcante Dias S/A,Agronegócio,51-200,analista,CE,linkedin_ads,REP-000003,novo
+LEA-007981,2026-11-28,Teixeira e Filhos,Serviços Financeiros,51-200,analista,ES,webinar,REP-000001,novo
+LEA-007982,2026-11-29,Garcia Cirino S/A,Varejo,1-10,gerente,RN,email,REP-000008,novo
+LEA-007983,2026-11-29,Aparecida Almeida - EI,Indústria,201-1000,analista,SP,linkedin_ads,REP-000005,novo
+LEA-007984,2026-11-29,Silveira - ME,Saúde,11-50,analista,MS,google_ads,REP-000015,novo
+LEA-007985,2026-11-29,Pimenta,Serviços Financeiros,51-200,analista,RN,webinar,REP-000009,novo
+LEA-007986,2026-11-30,Barros Sousa S.A.,Logística,1-10,diretor,ES,organico,REP-000010,novo
+LEA-007987,2026-11-30,das Neves,Varejo,51-200,analista,MS,webinar,REP-000006,novo
+LEA-007988,2026-11-30,Barros Dias - EI,Serviços Financeiros,11-50,gerente,MT,webinar,REP-000005,novo
+LEA-007989,2026-11-30,Martins,Varejo,11-50,analista,MT,linkedin_ads,REP-000011,novo
+LEA-007990,2026-11-30,Oliveira,Serviços Financeiros,51-200,coordenador,AL,webinar,REP-000005,novo
+LEA-007991,2026-11-30,Souza,Logística,11-50,c-level,MG,google_ads,REP-000015,novo
+LEA-007992,2026-11-30,Azevedo,Logística,1-10,analista,MA,indicacao,REP-000013,novo
+LEA-007993,2026-11-30,Martins e Filhos,Varejo,201-1000,coordenador,CE,email,REP-000014,novo
+LEA-007994,2026-11-30,Ribeiro,Varejo,51-200,analista,PR,google_ads,REP-000002,novo
+LEA-007995,2026-11-30,Barbosa e Filhos,Educação,51-200,analista,PB,email,REP-000005,novo
+LEA-007996,2026-11-30,Azevedo Macedo e Filhos,Saúde,51-200,coordenador,RN,google_ads,REP-000001,novo
+LEA-007997,2026-11-30,Costela Rezende S.A.,Logística,51-200,analista,RS,indicacao,REP-000008,novo
+LEA-007998,2026-11-30,Ramos,Indústria,11-50,analista,RJ,email,REP-000001,novo
+LEA-007999,2026-11-30,Viana Alves - ME,Saúde,11-50,c-level,RO,google_ads,REP-000015,novo
+LEA-008000,2026-11-30,Carvalho - EI,Logística,11-50,analista,PA,linkedin_ads,REP-000013,novo
