@@ -3,6 +3,7 @@
 python -m cockpit.contratos baixar   # baixa de novo as releases e confere o hash
 """
 import hashlib
+import os
 import sys
 import urllib.request
 from collections.abc import Callable
@@ -15,6 +16,11 @@ import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "dados" / "modelos"
+
+
+def pasta_modelos() -> Path:
+    """COCKPIT_MODELOS troca a pasta dos arquivos: é assim que as falhas são provocadas."""
+    return Path(os.environ.get("COCKPIT_MODELOS", PASTA))
 VELHO_DIAS = 45
 
 
@@ -151,8 +157,9 @@ def validar(fonte: Fonte, conteudo: bytes) -> tuple[pd.DataFrame | None, list[st
     return (None if erros else d), erros
 
 
-def carregar(nome: str, pasta: Path = PASTA, hoje: date | None = None) -> Carga:
+def carregar(nome: str, pasta: Path | None = None, hoje: date | None = None) -> Carga:
     fonte = FONTES[nome]
+    pasta = pasta or pasta_modelos()
     idade = ((hoje or date.today()) - fonte.publicado).days
     arq = pasta / fonte.arquivo
     if not arq.exists():

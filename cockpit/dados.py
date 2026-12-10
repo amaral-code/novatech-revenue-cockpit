@@ -1,11 +1,13 @@
 """Camada de dados: junta CRM e modelos, e aplica o escopo do usuário antes de qualquer tela."""
+import os
 from dataclasses import dataclass
 from datetime import date
 from functools import lru_cache
+from pathlib import Path
 
 import pandas as pd
 
-from cockpit.contratos import RAIZ, Carga, carregar
+from cockpit.contratos import RAIZ, Carga, carregar, pasta_modelos
 
 CRM = RAIZ / "dados" / "crm"
 DATA_REF = date(2026, 11, 30)  # último dia do gerador
@@ -52,12 +54,15 @@ def oportunidades() -> pd.DataFrame:
 
 
 @lru_cache
-def _cargas(hoje: date) -> dict[str, Carga]:
-    return {n: carregar(n, hoje=hoje) for n in ("previsao", "leads", "churn", "cross")}
+def _cargas(hoje: date, pasta: str) -> dict[str, Carga]:
+    return {n: carregar(n, pasta=Path(pasta), hoje=hoje) for n in ("previsao", "leads", "churn", "cross")}
 
 
 def cargas(hoje: date | None = None) -> dict[str, Carga]:
-    return _cargas(hoje or date.today())
+    """Os arquivos são lidos uma vez por dia e por pasta. COCKPIT_HOJE simula outra data."""
+    if hoje is None:
+        hoje = date.fromisoformat(os.environ["COCKPIT_HOJE"]) if "COCKPIT_HOJE" in os.environ else date.today()
+    return _cargas(hoje, str(pasta_modelos()))
 
 
 def leads(carga: Carga) -> pd.DataFrame:
