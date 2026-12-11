@@ -95,33 +95,35 @@ def _cross(d: pd.DataFrame) -> list[str]:
 
 FONTES = {
     "previsao": Fonte(
-        "previsao", "Previsão de receita (projeto 16)", "sales-forecasting", "v1.0.0", "proximo_trimestre.csv",
-        "e2ea6791591791439aa56368d85705658c0fcd99a1ed8f7a479a8835e06ac4b2", date(2026, 12, 2),
+        "previsao", "Previsão de receita (projeto 16)", "sales-forecasting", "v1.1.0", "proximo_trimestre.csv",
+        "0afafb758911aa8e0445c5fe160d31f46f2e1fc77a1f0a3abeb1b9714acbc481", date(2026, 12, 10),
         ("serie", "mes", "previsto", "baixo", "alto"), _previsao,
-        "Na receita, a reta (deriva) venceu o backtest com 3,1% de erro; o intervalo de 80% acertou 11 de 12 meses.",
-        "A reta ficou abaixo do real em 10 de 12 meses: a receita acelera e a previsão tende a ficar baixa. "
+        "Na receita, a reta (deriva) errou 2,6% no teste, empatada com o SARIMA; o intervalo de 80% acertou 12 de 12 meses.",
+        "A reta ficou abaixo do real em 10 de 12 meses, mas só 1,1% em média em 11 seeds. "
         "A previsão mensal de vendas errou 39,4% e não é mostrada como número.",
     ),
     "leads": Fonte(
-        "leads", "Lead scoring (projeto 14)", "lead-scoring-ml", "v1.0.0", "score_dos_leads.csv",
-        "8ea48dbda6dc655c5a189507c46b70ff3293b8301e1100d5074bb7c4149a7f5f", date(2026, 12, 2),
+        "leads", "Lead scoring (projeto 14)", "lead-scoring-ml", "v1.1.0", "score_dos_leads.csv",
+        "d69f287fb8291f4e19a3eb33b4ba0c334665ff8b280756536666ede62039b3d5", date(2026, 12, 10),
         ("ID_NovaTech__c", "Score_do_Lead__c", "Faixa_do_Score__c", "Motivos_do_Score__c"), _leads,
-        "AUC de 0,716 no teste; ligar para os 20% de maior score alcança 41,5% das conversões.",
-        "O score é a chance na entrada do lead. Lead aberto há mais de 60 dias tem menos chance do que o score diz.",
+        "O score é a chance de hoje: lead parado perde chance. Em 6 fotos de 2026, os 20% de cima pegaram 69,0% das conversões.",
+        "A chance de hoje usa a demora até converter do treino. Os cortes de faixa são fixos: com o desconto, sobram poucos Quentes.",
     ),
     "churn": Fonte(
-        "churn", "Churn (projeto 15)", "churn-prediction", "v1.0.0", "lista_de_retencao.csv",
-        "14c7dd0949d9ecbd007e10771861c580c88699bc3201d5accd0ec4fe0c53fb43", date(2026, 12, 2),
+        "churn", "Churn (projeto 15)", "churn-prediction", "v1.1.0", "lista_de_retencao.csv",
+        "403f1a685cc5732cc6fa93f8941635f3636c5a61524386f02875285df0f20046", date(2026, 12, 10),
         ("ID_NovaTech__c", "Contatar", "Chance_3m", "MRR", "Valor_esperado", "Chamados_180", "Atrasos_180", "Meses_de_casa"), _churn,
-        "AUC de 0,685 no teste: o sinal é fraco. A lista marca 64 clientes para contatar.",
-        "O lucro da lista não pode ser prometido: o intervalo passa pelo zero, e depende de o contato segurar 14,3% de quem ia sair.",
+        "AUC de 0,685 no teste: o sinal é fraco. A lista marca 165 clientes para contatar; "
+        "no teste, ganhou R$ 212 mil (R$ 65 mil a R$ 370 mil).",
+        "O ganho supõe que o contato segura 20% de quem ia sair, e ninguém mediu: a lista empata com 9,6%.",
     ),
     "cross": Fonte(
-        "cross", "Cross-sell (projeto 18)", "cross-sell-recommender", "v1.0.0", "ofertas_por_cliente.csv",
-        "5cf946ca908e9c40b856ae81a69b0729614c95e9ca0c1cbdc1015f2f7f24165e", date(2026, 12, 3),
+        "cross", "Cross-sell (projeto 18)", "cross-sell-recommender", "v1.1.0", "ofertas_por_cliente.csv",
+        "6776ccb524cb2ad01f6939e201821b657943d834e5711917ee485c67559cedaa", date(2026, 12, 11),
         ("ID_NovaTech__c", "Oferta_1", "Preco_1", "Oferta_2", "Preco_2", "Regras_confirmadas", "MRR_atual"), _cross,
-        "4 regras de associação se confirmaram em contas novas; 194 clientes têm oferta apoiada numa delas.",
-        "Nenhum modelo provou escolher a próxima oferta melhor do que a popularidade. São sugestões, não previsões.",
+        "4 regras confirmadas em contas novas, mostradas só no sentido em que valem; 121 clientes têm oferta apoiada numa delas.",
+        "A ordem das ofertas é do item a item, escolhido contra a verdade do gerador; "
+        "o teste real (54 expansões) não o separou da popularidade.",
     ),
 }
 

@@ -30,7 +30,7 @@ def test_toda_pagina_abre_para_todo_papel(nome, papel):
 def test_visao_geral_responde_as_6_perguntas():
     at = pagina("Visão geral", USUARIOS["diretoria"])
     assert len(at.metric) == 5 and len(at.dataframe) == 1  # 5 números + a tabela de quem precisa de atenção
-    assert [m.value for m in at.metric] == ["R$ 2,91 mi", "R$ 2,29 mi", "89", "R$ 263 mil", "R$ 457 mil"]
+    assert [m.value for m in at.metric] == ["R$ 2,91 mi", "R$ 2,29 mi", "20", "R$ 539 mil", "R$ 510 mil"]
 
 
 def test_login_e_registro_sem_senha(tmp_path, monkeypatch):
@@ -73,3 +73,9 @@ def test_sem_o_score_a_visao_geral_avisa_em_vez_de_mostrar_zero(tmp_path, monkey
     assert not at.exception
     assert "Leads quentes" not in [m.label for m in at.metric]
     assert any("Score dos leads indisponível" in e.value for e in at.error)
+
+
+@pytest.mark.xfail(strict=True, reason="achado: com o lead scoring v1.1.0, nenhum Quente fica parado")
+def test_ordem_de_atencao_ainda_separa_vendedores():
+    a = D.atencao(USUARIOS["diretoria"])
+    assert a.filter(like="quentes").iloc[:, 0].gt(0).any()

@@ -1,386 +1,386 @@
 ID_NovaTech__c,Oferta_1,Preco_1,Oferta_2,Preco_2,Regras_confirmadas,MRR_atual
 ACC-000413,API e Integrações,420.0,,,Automação de Marketing > API e Integrações; NovaCRM Enterprise > API e Integrações,6711.0
-ACC-000776,Analytics,690.0,,,Assistente IA > Analytics,6435.0
-ACC-000601,Automação de Marketing,750.0,,,API e Integrações > Automação de Marketing,6339.0
-ACC-000585,Automação de Marketing,750.0,,,API e Integrações > Automação de Marketing,6326.0
-ACC-000325,Automação de Marketing,750.0,,,API e Integrações > Automação de Marketing,6297.5
+ACC-000776,Analytics,690.0,,,,6435.0
+ACC-000601,Automação de Marketing,750.0,,,,6339.0
+ACC-000585,Automação de Marketing,750.0,,,,6326.0
+ACC-000325,Automação de Marketing,750.0,,,,6297.5
 ACC-000833,Assistente IA,890.0,,,Analytics > Assistente IA,6255.0
 ACC-001420,Assistente IA,890.0,,,Analytics > Assistente IA,6206.5
-ACC-001521,Analytics,690.0,,,Assistente IA > Analytics,6031.0
+ACC-001521,Analytics,690.0,,,,6031.0
 ACC-000650,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5968.0
 ACC-001137,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5800.5
 ACC-001467,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5766.0
 ACC-001324,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5595.5
-ACC-000700,Analytics,690.0,Assistente IA,890.0,,5582.5
-ACC-001022,Analytics,690.0,Assistente IA,890.0,,5582.5
-ACC-000357,Analytics,690.0,Assistente IA,890.0,,5578.0
-ACC-000970,Analytics,690.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing; Assistente IA > Analytics,5565.0
-ACC-000557,Assistente IA,890.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,5560.0
-ACC-000775,Analytics,690.0,Assistente IA,890.0,,5545.0
-ACC-000618,Analytics,690.0,Assistente IA,890.0,,5544.0
-ACC-001225,Analytics,690.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing; Assistente IA > Analytics,5544.0
-ACC-001007,Assistente IA,890.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,5525.5
-ACC-000842,Analytics,690.0,Assistente IA,890.0,,5503.0
-ACC-000896,Analytics,690.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing; Assistente IA > Analytics,5349.0
+ACC-000700,Assistente IA,890.0,Analytics,690.0,,5582.5
+ACC-001022,Assistente IA,890.0,Analytics,690.0,,5582.5
+ACC-000357,Assistente IA,890.0,Analytics,690.0,,5578.0
+ACC-000970,Analytics,690.0,Automação de Marketing,750.0,,5565.0
+ACC-000557,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,5560.0
+ACC-000775,Assistente IA,890.0,Analytics,690.0,,5545.0
+ACC-000618,Assistente IA,890.0,Analytics,690.0,,5544.0
+ACC-001225,Analytics,690.0,Automação de Marketing,750.0,,5544.0
+ACC-001007,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,5525.5
+ACC-000842,Assistente IA,890.0,Analytics,690.0,,5503.0
+ACC-000896,Analytics,690.0,Automação de Marketing,750.0,,5349.0
 ACC-001347,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5331.5
-ACC-000531,Analytics,690.0,Assistente IA,890.0,,5329.0
+ACC-000531,Assistente IA,890.0,Analytics,690.0,,5329.0
 ACC-001045,API e Integrações,420.0,Automação de Marketing,750.0,NovaCRM Enterprise > API e Integrações,5284.0
-ACC-000971,Analytics,690.0,API e Integrações,420.0,Assistente IA > Analytics; NovaCRM Enterprise > API e Integrações,5257.5
-ACC-001565,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing; Assistente IA > Analytics; NovaCRM Enterprise > Suporte Premium,5210.0
+ACC-000971,API e Integrações,420.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações,5257.5
+ACC-001565,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > Suporte Premium,5210.0
 ACC-000154,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA; NovaCRM Enterprise > API e Integrações,5112.5
 ACC-000625,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA; NovaCRM Enterprise > API e Integrações,5112.5
 ACC-001024,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA; NovaCRM Enterprise > API e Integrações,5105.5
-ACC-001120,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações; NovaCRM Enterprise > API e Integrações,5070.0
-ACC-000208,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > Suporte Premium,4969.5
+ACC-001120,API e Integrações,420.0,Assistente IA,890.0,Automação de Marketing > API e Integrações; NovaCRM Enterprise > API e Integrações,5070.0
+ACC-000208,Suporte Premium,550.0,Assistente IA,890.0,NovaCRM Enterprise > Suporte Premium,4969.5
 ACC-001059,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,4966.5
-ACC-000008,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-000048,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-000164,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-000809,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-001161,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-001352,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4870.0
-ACC-000446,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4849.0
-ACC-000828,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4849.0
-ACC-000172,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4842.5
-ACC-001280,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4842.5
-ACC-000087,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4815.0
-ACC-001142,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações; NovaCRM Enterprise > API e Integrações,4810.0
-ACC-001464,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4675.0
-ACC-000895,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,4590.0
-ACC-001444,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4529.5
-ACC-000030,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4450.0
-ACC-000215,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4450.0
-ACC-000317,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4450.0
-ACC-001293,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4450.0
-ACC-001425,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4450.0
-ACC-000808,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4395.0
-ACC-001370,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4395.0
-ACC-000014,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4367.5
-ACC-000580,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4355.5
-ACC-000852,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing; NovaCRM Enterprise > Suporte Premium,4320.0
-ACC-000201,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4285.0
-ACC-000130,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4255.0
-ACC-000910,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4255.0
-ACC-000912,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4255.0
-ACC-001344,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,4230.0
-ACC-000363,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4227.5
-ACC-000952,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4060.0
-ACC-000581,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,4032.5
+ACC-000008,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-000048,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-000164,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-000809,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-001161,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-001352,Automação de Marketing,750.0,Assistente IA,890.0,,4870.0
+ACC-000446,Automação de Marketing,750.0,Assistente IA,890.0,,4849.0
+ACC-000828,Automação de Marketing,750.0,Assistente IA,890.0,,4849.0
+ACC-000172,Automação de Marketing,750.0,Assistente IA,890.0,,4842.5
+ACC-001280,Automação de Marketing,750.0,Assistente IA,890.0,,4842.5
+ACC-000087,Automação de Marketing,750.0,Assistente IA,890.0,,4815.0
+ACC-001142,API e Integrações,420.0,Assistente IA,890.0,Automação de Marketing > API e Integrações; NovaCRM Enterprise > API e Integrações,4810.0
+ACC-001464,Automação de Marketing,750.0,Assistente IA,890.0,,4675.0
+ACC-000895,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA; NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,4590.0
+ACC-001444,Automação de Marketing,750.0,Assistente IA,890.0,,4529.5
+ACC-000030,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4450.0
+ACC-000215,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4450.0
+ACC-000317,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4450.0
+ACC-001293,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4450.0
+ACC-001425,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4450.0
+ACC-000808,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4395.0
+ACC-001370,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4395.0
+ACC-000014,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4367.5
+ACC-000580,Automação de Marketing,750.0,Assistente IA,890.0,,4355.5
+ACC-000852,Suporte Premium,550.0,Automação de Marketing,750.0,NovaCRM Enterprise > Suporte Premium,4320.0
+ACC-000201,Automação de Marketing,750.0,Assistente IA,890.0,,4285.0
+ACC-000130,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4255.0
+ACC-000910,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4255.0
+ACC-000912,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4255.0
+ACC-001344,Automação de Marketing,750.0,Assistente IA,890.0,,4230.0
+ACC-000363,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4227.5
+ACC-000952,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4060.0
+ACC-000581,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,4032.5
 ACC-001311,Suporte Premium,550.0,,,,4002.5
-ACC-000074,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,3977.5
-ACC-001034,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,3977.5
-ACC-001077,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3900.0
-ACC-001145,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3900.0
-ACC-001242,Analytics,690.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações,3865.0
+ACC-000074,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,3977.5
+ACC-001034,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,3977.5
+ACC-001077,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3900.0
+ACC-001145,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3900.0
+ACC-001242,API e Integrações,420.0,Assistente IA,890.0,NovaCRM Enterprise > API e Integrações,3865.0
 ACC-001318,Suporte Premium,550.0,,,,3862.0
 ACC-000858,Suporte Premium,550.0,,,,3821.0
 ACC-000510,Suporte Premium,550.0,,,,3800.0
 ACC-000982,Suporte Premium,550.0,,,,3794.0
-ACC-000539,Analytics,690.0,,,Assistente IA > Analytics,3743.5
-ACC-001394,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3705.0
-ACC-001399,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3705.0
-ACC-000669,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing; NovaCRM Enterprise > Suporte Premium,3672.0
-ACC-000659,Automação de Marketing,750.0,,,API e Integrações > Automação de Marketing,3658.5
-ACC-000687,Suporte Premium,550.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,3551.0
-ACC-000609,Suporte Premium,550.0,Analytics,690.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3510.0
-ACC-001286,Suporte Premium,550.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,3431.5
-ACC-001428,Suporte Premium,550.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,3429.0
+ACC-000539,Analytics,690.0,,,,3743.5
+ACC-001394,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3705.0
+ACC-001399,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3705.0
+ACC-000669,Suporte Premium,550.0,Automação de Marketing,750.0,NovaCRM Enterprise > Suporte Premium,3672.0
+ACC-000659,Automação de Marketing,750.0,,,,3658.5
+ACC-000687,API e Integrações,420.0,Suporte Premium,550.0,Automação de Marketing > API e Integrações,3551.0
+ACC-000609,Suporte Premium,550.0,API e Integrações,420.0,NovaCRM Enterprise > API e Integrações; NovaCRM Enterprise > Suporte Premium,3510.0
+ACC-001286,API e Integrações,420.0,Suporte Premium,550.0,Automação de Marketing > API e Integrações,3431.5
+ACC-001428,API e Integrações,420.0,Suporte Premium,550.0,Automação de Marketing > API e Integrações,3429.0
 ACC-001402,API e Integrações,420.0,Automação de Marketing,750.0,,3337.5
 ACC-000358,API e Integrações,420.0,,,Automação de Marketing > API e Integrações,3296.5
-ACC-001445,Suporte Premium,550.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing,3255.5
+ACC-001445,Automação de Marketing,750.0,Suporte Premium,550.0,,3255.5
 ACC-001285,API e Integrações,420.0,Automação de Marketing,750.0,,3252.0
-ACC-000767,Suporte Premium,550.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing,3211.0
+ACC-000767,Automação de Marketing,750.0,Suporte Premium,550.0,,3211.0
 ACC-001253,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,3211.0
-ACC-000855,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,3195.5
+ACC-000855,Analytics,690.0,Suporte Premium,550.0,,3195.5
 ACC-001135,API e Integrações,420.0,Automação de Marketing,750.0,,3167.5
-ACC-001184,Analytics,690.0,API e Integrações,420.0,Assistente IA > Analytics; Automação de Marketing > API e Integrações,3151.5
-ACC-000636,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,3150.0
-ACC-001038,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,3150.0
-ACC-001224,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,3039.5
-ACC-000988,Analytics,690.0,,,Assistente IA > Analytics,2957.0
-ACC-001070,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,2952.0
-ACC-000160,Analytics,690.0,,,Assistente IA > Analytics,2944.5
-ACC-000303,Analytics,690.0,,,Assistente IA > Analytics,2944.0
+ACC-001184,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,3151.5
+ACC-000636,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,3150.0
+ACC-001038,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,3150.0
+ACC-001224,Analytics,690.0,Suporte Premium,550.0,,3039.5
+ACC-000988,Analytics,690.0,,,,2957.0
+ACC-001070,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,2952.0
+ACC-000160,Analytics,690.0,,,,2944.5
+ACC-000303,Analytics,690.0,,,,2944.0
 ACC-000996,Analytics,690.0,Assistente IA,890.0,,2903.5
-ACC-001198,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics; Automação de Marketing > API e Integrações,2885.5
+ACC-001198,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,2885.5
 ACC-000566,Analytics,690.0,Assistente IA,890.0,,2876.5
-ACC-000001,Suporte Premium,550.0,API e Integrações,420.0,,2870.0
-ACC-000459,Suporte Premium,550.0,API e Integrações,420.0,,2870.0
-ACC-001484,Suporte Premium,550.0,API e Integrações,420.0,,2870.0
+ACC-000001,Automação de Marketing,750.0,API e Integrações,420.0,,2870.0
+ACC-000459,Automação de Marketing,750.0,API e Integrações,420.0,,2870.0
+ACC-001484,Automação de Marketing,750.0,API e Integrações,420.0,,2870.0
 ACC-000258,Assistente IA,890.0,,,Analytics > Assistente IA,2838.0
-ACC-000449,Suporte Premium,550.0,API e Integrações,420.0,,2835.5
-ACC-000674,Suporte Premium,550.0,API e Integrações,420.0,,2835.5
+ACC-000449,Automação de Marketing,750.0,API e Integrações,420.0,,2835.5
+ACC-000674,Automação de Marketing,750.0,API e Integrações,420.0,,2835.5
 ACC-000853,Assistente IA,890.0,,,Analytics > Assistente IA,2833.5
-ACC-000004,Suporte Premium,550.0,API e Integrações,420.0,,2766.5
-ACC-000236,Suporte Premium,550.0,API e Integrações,420.0,,2761.0
-ACC-000759,Suporte Premium,550.0,API e Integrações,420.0,,2761.0
-ACC-001563,Suporte Premium,550.0,API e Integrações,420.0,,2756.5
-ACC-000901,Suporte Premium,550.0,API e Integrações,420.0,,2736.5
-ACC-001337,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2730.0
-ACC-000843,Suporte Premium,550.0,API e Integrações,420.0,,2702.0
-ACC-000478,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics; Automação de Marketing > API e Integrações,2688.5
-ACC-001132,Suporte Premium,550.0,API e Integrações,420.0,,2677.5
-ACC-000646,Suporte Premium,550.0,API e Integrações,420.0,,2676.5
-ACC-001296,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics; Automação de Marketing > API e Integrações,2657.0
-ACC-001143,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2655.0
-ACC-001369,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2655.0
-ACC-001393,Suporte Premium,550.0,API e Integrações,420.0,,2652.0
-ACC-000098,Suporte Premium,550.0,API e Integrações,420.0,,2607.5
-ACC-001002,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2562.0
-ACC-001265,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,2535.0
-ACC-001351,Suporte Premium,550.0,API e Integrações,420.0,,2474.0
-ACC-000928,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA,2461.0
-ACC-000491,Suporte Premium,550.0,Analytics,690.0,,2439.0
-ACC-000603,Suporte Premium,550.0,Analytics,690.0,,2439.0
-ACC-001057,Suporte Premium,550.0,Analytics,690.0,,2439.0
-ACC-000930,Suporte Premium,550.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing,2424.5
-ACC-001451,Suporte Premium,550.0,Analytics,690.0,,2418.0
-ACC-001138,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,2413.0
-ACC-000545,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA,2401.0
-ACC-000117,Suporte Premium,550.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing,2396.5
-ACC-001486,Suporte Premium,550.0,Automação de Marketing,750.0,API e Integrações > Automação de Marketing,2356.5
-ACC-000031,Suporte Premium,550.0,Analytics,690.0,,2347.5
-ACC-001065,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,2337.0
-ACC-001157,Suporte Premium,550.0,Analytics,690.0,,2337.0
-ACC-000360,Suporte Premium,550.0,Analytics,690.0,,2331.0
-ACC-001488,Suporte Premium,550.0,Analytics,690.0,,2326.5
-ACC-000573,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,2315.5
-ACC-001155,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,2291.0
-ACC-001259,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,2272.5
-ACC-000021,Suporte Premium,550.0,Analytics,690.0,,2245.5
+ACC-000004,Automação de Marketing,750.0,API e Integrações,420.0,,2766.5
+ACC-000236,Automação de Marketing,750.0,API e Integrações,420.0,,2761.0
+ACC-000759,Automação de Marketing,750.0,API e Integrações,420.0,,2761.0
+ACC-001563,Automação de Marketing,750.0,API e Integrações,420.0,,2756.5
+ACC-000901,Automação de Marketing,750.0,API e Integrações,420.0,,2736.5
+ACC-001337,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2730.0
+ACC-000843,Automação de Marketing,750.0,API e Integrações,420.0,,2702.0
+ACC-000478,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,2688.5
+ACC-001132,Automação de Marketing,750.0,API e Integrações,420.0,,2677.5
+ACC-000646,Automação de Marketing,750.0,API e Integrações,420.0,,2676.5
+ACC-001296,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,2657.0
+ACC-001143,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2655.0
+ACC-001369,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2655.0
+ACC-001393,Automação de Marketing,750.0,API e Integrações,420.0,,2652.0
+ACC-000098,Automação de Marketing,750.0,API e Integrações,420.0,,2607.5
+ACC-001002,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2562.0
+ACC-001265,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2535.0
+ACC-001351,Automação de Marketing,750.0,API e Integrações,420.0,,2474.0
+ACC-000928,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,2461.0
+ACC-000491,Analytics,690.0,Assistente IA,890.0,,2439.0
+ACC-000603,Analytics,690.0,Assistente IA,890.0,,2439.0
+ACC-001057,Analytics,690.0,Assistente IA,890.0,,2439.0
+ACC-000930,Automação de Marketing,750.0,Suporte Premium,550.0,,2424.5
+ACC-001451,Analytics,690.0,Assistente IA,890.0,,2418.0
+ACC-001138,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2413.0
+ACC-000545,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,2401.0
+ACC-000117,Automação de Marketing,750.0,Suporte Premium,550.0,,2396.5
+ACC-001486,Automação de Marketing,750.0,Suporte Premium,550.0,,2356.5
+ACC-000031,Analytics,690.0,Assistente IA,890.0,,2347.5
+ACC-001065,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,2337.0
+ACC-001157,Analytics,690.0,Assistente IA,890.0,,2337.0
+ACC-000360,Analytics,690.0,Assistente IA,890.0,,2331.0
+ACC-001488,Analytics,690.0,Assistente IA,890.0,,2326.5
+ACC-000573,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,2315.5
+ACC-001155,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,2291.0
+ACC-001259,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,2272.5
+ACC-000021,Analytics,690.0,Assistente IA,890.0,,2245.5
 ACC-000149,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,2243.5
-ACC-000841,Suporte Premium,550.0,Assistente IA,890.0,Analytics > Assistente IA,2239.0
-ACC-001403,Suporte Premium,550.0,Analytics,690.0,,2235.0
-ACC-001410,Suporte Premium,550.0,Analytics,690.0,,2218.5
-ACC-001228,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,2206.5
-ACC-000727,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,2184.0
-ACC-000221,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2180.0
-ACC-000810,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2180.0
+ACC-000841,Assistente IA,890.0,Suporte Premium,550.0,Analytics > Assistente IA,2239.0
+ACC-001403,Analytics,690.0,Assistente IA,890.0,,2235.0
+ACC-001410,Analytics,690.0,Assistente IA,890.0,,2218.5
+ACC-001228,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,2206.5
+ACC-000727,Automação de Marketing,750.0,Analytics,690.0,,2184.0
+ACC-000221,Analytics,690.0,Automação de Marketing,750.0,,2180.0
+ACC-000810,Analytics,690.0,Automação de Marketing,750.0,,2180.0
 ACC-000073,Analytics,690.0,Assistente IA,890.0,,2135.0
-ACC-000322,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2115.5
-ACC-001046,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2115.5
-ACC-001227,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2091.0
-ACC-001249,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2091.0
-ACC-000006,Suporte Premium,550.0,API e Integrações,420.0,,2070.0
-ACC-000790,Suporte Premium,550.0,API e Integrações,420.0,,2070.0
-ACC-001439,Suporte Premium,550.0,API e Integrações,420.0,,2070.0
-ACC-000318,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,2051.0
-ACC-000005,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
-ACC-000882,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
-ACC-001237,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
-ACC-001392,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
-ACC-001306,Suporte Premium,550.0,API e Integrações,420.0,,2021.0
-ACC-001050,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,2002.5
-ACC-000552,Suporte Premium,550.0,API e Integrações,420.0,,1996.5
-ACC-001553,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1986.5
-ACC-000431,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1980.0
-ACC-001093,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1980.0
-ACC-001148,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1980.0
-ACC-000958,Suporte Premium,550.0,API e Integrações,420.0,,1976.5
-ACC-000414,Suporte Premium,550.0,API e Integrações,420.0,,1966.5
-ACC-001000,Suporte Premium,550.0,API e Integrações,420.0,,1966.5
-ACC-000121,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1965.0
-ACC-001186,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1962.0
-ACC-000773,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1945.5
-ACC-001268,Suporte Premium,550.0,API e Integrações,420.0,,1932.0
-ACC-001502,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1911.0
-ACC-001139,Suporte Premium,550.0,API e Integrações,420.0,,1907.5
-ACC-001432,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1900.5
-ACC-000255,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,1855.0
-ACC-000406,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1851.0
-ACC-001087,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1851.0
-ACC-001594,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1851.0
-ACC-000497,Analytics,690.0,API e Integrações,420.0,,1840.0
-ACC-001001,Analytics,690.0,API e Integrações,420.0,,1840.0
-ACC-001387,Analytics,690.0,API e Integrações,420.0,,1840.0
-ACC-000026,Analytics,690.0,API e Integrações,420.0,,1812.5
-ACC-000658,Analytics,690.0,API e Integrações,420.0,,1812.5
-ACC-000883,Analytics,690.0,API e Integrações,420.0,,1812.5
-ACC-001441,Analytics,690.0,API e Integrações,420.0,,1812.5
-ACC-000886,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1809.0
-ACC-000846,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1786.5
-ACC-001011,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1786.5
-ACC-001476,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1786.5
-ACC-000481,Analytics,690.0,API e Integrações,420.0,,1785.0
-ACC-001043,Analytics,690.0,API e Integrações,420.0,,1785.0
-ACC-000814,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1782.0
-ACC-001326,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1782.0
-ACC-001170,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,1765.5
-ACC-000663,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA,1730.0
-ACC-000702,Analytics,690.0,API e Integrações,420.0,,1720.5
-ACC-001386,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1717.5
-ACC-000503,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,1715.0
-ACC-000693,Analytics,690.0,API e Integrações,420.0,Automação de Marketing > API e Integrações,1715.0
-ACC-000527,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1710.0
-ACC-000816,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1710.0
-ACC-001334,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1710.0
-ACC-000028,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1689.0
-ACC-001510,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1689.0
-ACC-000934,Analytics,690.0,API e Integrações,420.0,,1656.0
-ACC-000647,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA,1653.5
+ACC-000322,Analytics,690.0,Automação de Marketing,750.0,,2115.5
+ACC-001046,Analytics,690.0,Automação de Marketing,750.0,,2115.5
+ACC-001227,Analytics,690.0,Automação de Marketing,750.0,,2091.0
+ACC-001249,Analytics,690.0,Automação de Marketing,750.0,,2091.0
+ACC-000006,API e Integrações,420.0,Automação de Marketing,750.0,,2070.0
+ACC-000790,API e Integrações,420.0,Automação de Marketing,750.0,,2070.0
+ACC-001439,API e Integrações,420.0,Automação de Marketing,750.0,,2070.0
+ACC-000318,Analytics,690.0,Automação de Marketing,750.0,,2051.0
+ACC-000005,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
+ACC-000882,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
+ACC-001237,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
+ACC-001392,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2040.0
+ACC-001306,API e Integrações,420.0,Automação de Marketing,750.0,,2021.0
+ACC-001050,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,2002.5
+ACC-000552,API e Integrações,420.0,Automação de Marketing,750.0,,1996.5
+ACC-001553,Analytics,690.0,Automação de Marketing,750.0,,1986.5
+ACC-000431,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1980.0
+ACC-001093,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1980.0
+ACC-001148,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1980.0
+ACC-000958,API e Integrações,420.0,Automação de Marketing,750.0,,1976.5
+ACC-000414,API e Integrações,420.0,Automação de Marketing,750.0,,1966.5
+ACC-001000,API e Integrações,420.0,Automação de Marketing,750.0,,1966.5
+ACC-000121,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1965.0
+ACC-001186,Analytics,690.0,Automação de Marketing,750.0,,1962.0
+ACC-000773,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1945.5
+ACC-001268,API e Integrações,420.0,Automação de Marketing,750.0,,1932.0
+ACC-001502,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1911.0
+ACC-001139,API e Integrações,420.0,Automação de Marketing,750.0,,1907.5
+ACC-001432,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1900.5
+ACC-000255,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA; Automação de Marketing > API e Integrações,1855.0
+ACC-000406,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1851.0
+ACC-001087,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1851.0
+ACC-001594,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1851.0
+ACC-000497,API e Integrações,420.0,Automação de Marketing,750.0,,1840.0
+ACC-001001,API e Integrações,420.0,Automação de Marketing,750.0,,1840.0
+ACC-001387,API e Integrações,420.0,Automação de Marketing,750.0,,1840.0
+ACC-000026,API e Integrações,420.0,Automação de Marketing,750.0,,1812.5
+ACC-000658,API e Integrações,420.0,Automação de Marketing,750.0,,1812.5
+ACC-000883,API e Integrações,420.0,Automação de Marketing,750.0,,1812.5
+ACC-001441,API e Integrações,420.0,Automação de Marketing,750.0,,1812.5
+ACC-000886,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1809.0
+ACC-000846,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1786.5
+ACC-001011,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1786.5
+ACC-001476,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1786.5
+ACC-000481,API e Integrações,420.0,Automação de Marketing,750.0,,1785.0
+ACC-001043,API e Integrações,420.0,Automação de Marketing,750.0,,1785.0
+ACC-000814,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1782.0
+ACC-001326,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1782.0
+ACC-001170,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1765.5
+ACC-000663,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1730.0
+ACC-000702,API e Integrações,420.0,Automação de Marketing,750.0,,1720.5
+ACC-001386,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1717.5
+ACC-000503,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1715.0
+ACC-000693,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1715.0
+ACC-000527,Automação de Marketing,750.0,Analytics,690.0,,1710.0
+ACC-000816,Automação de Marketing,750.0,Analytics,690.0,,1710.0
+ACC-001334,Automação de Marketing,750.0,Analytics,690.0,,1710.0
+ACC-000028,Automação de Marketing,750.0,Analytics,690.0,,1689.0
+ACC-001510,Automação de Marketing,750.0,Analytics,690.0,,1689.0
+ACC-000934,API e Integrações,420.0,Automação de Marketing,750.0,,1656.0
+ACC-000647,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1653.5
 ACC-000490,Suporte Premium,550.0,Analytics,690.0,,1639.0
 ACC-000544,Suporte Premium,550.0,Analytics,690.0,,1639.0
 ACC-000469,Suporte Premium,550.0,Analytics,690.0,,1635.5
-ACC-000394,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1624.5
-ACC-000637,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1624.5
-ACC-000760,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1624.5
-ACC-000774,API e Integrações,420.0,Assistente IA,890.0,Analytics > Assistente IA,1623.0
+ACC-000394,Automação de Marketing,750.0,Analytics,690.0,,1624.5
+ACC-000637,Automação de Marketing,750.0,Analytics,690.0,,1624.5
+ACC-000760,Automação de Marketing,750.0,Analytics,690.0,,1624.5
+ACC-000774,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1623.0
 ACC-000135,Suporte Premium,550.0,Analytics,690.0,,1622.5
-ACC-000873,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,1600.0
+ACC-000873,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1600.0
 ACC-001236,Suporte Premium,550.0,Analytics,690.0,,1585.0
-ACC-001187,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,1526.5
+ACC-001187,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1526.5
 ACC-000525,Suporte Premium,550.0,Analytics,690.0,,1523.5
-ACC-000311,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1518.0
-ACC-000417,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1516.5
-ACC-000976,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,1516.5
-ACC-000654,Suporte Premium,550.0,Assistente IA,890.0,API e Integrações > Automação de Marketing; Analytics > Assistente IA,1463.5
-ACC-001114,Analytics,690.0,Assistente IA,890.0,API e Integrações > Automação de Marketing,1460.0
-ACC-000387,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1380.0
-ACC-000753,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1380.0
-ACC-000836,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1380.0
-ACC-001536,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1380.0
-ACC-001541,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1380.0
-ACC-001381,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1331.0
-ACC-000341,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1306.5
-ACC-000291,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000335,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000475,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000479,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000504,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000536,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000570,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000623,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000673,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000739,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000782,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000787,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000854,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000911,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000916,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-000923,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001023,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001158,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001166,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001169,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001177,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001250,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001279,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001284,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001309,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001332,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001375,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001385,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001388,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001395,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001431,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001442,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001498,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001550,Suporte Premium,550.0,Analytics,690.0,,1290.0
-ACC-001146,Suporte Premium,550.0,Analytics,690.0,Assistente IA > Analytics,1246.5
-ACC-000422,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
-ACC-001062,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
-ACC-001081,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
-ACC-000243,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000392,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000645,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000758,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000777,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000813,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000831,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000859,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000863,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000919,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000977,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000998,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001029,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001107,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001108,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001197,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001247,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001380,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001406,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001409,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-001483,Suporte Premium,550.0,Analytics,690.0,,1225.5
-ACC-000555,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1202.5
-ACC-001131,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1191.0
-ACC-000574,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1180.0
-ACC-000724,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1180.0
-ACC-000015,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-000147,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-000655,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-000756,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-000874,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001212,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001270,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001290,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001348,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001389,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-001479,Suporte Premium,550.0,Analytics,690.0,,1161.0
-ACC-000426,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1145.5
-ACC-000616,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1145.5
-ACC-000699,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1131.0
-ACC-001204,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1121.0
-ACC-000917,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1111.0
-ACC-000137,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000218,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000254,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000336,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000521,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000800,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-000867,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-001256,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-001304,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-001434,Suporte Premium,550.0,Analytics,690.0,,1096.5
-ACC-001202,Suporte Premium,550.0,Analytics,690.0,Automação de Marketing > API e Integrações,1078.5
-ACC-001367,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1076.5
-ACC-000757,Suporte Premium,550.0,API e Integrações,420.0,Analytics > Assistente IA,1052.0
-ACC-000401,Analytics,690.0,API e Integrações,420.0,,1040.0
-ACC-000127,Analytics,690.0,API e Integrações,420.0,,1015.5
-ACC-000310,Analytics,690.0,API e Integrações,420.0,,1015.5
-ACC-000622,Analytics,690.0,API e Integrações,420.0,,991.0
-ACC-001121,Analytics,690.0,API e Integrações,420.0,,985.0
-ACC-001153,Analytics,690.0,API e Integrações,420.0,,985.0
-ACC-000754,Analytics,690.0,API e Integrações,420.0,,966.5
-ACC-001085,Analytics,690.0,API e Integrações,420.0,,957.5
-ACC-000718,Analytics,690.0,API e Integrações,420.0,,936.0
-ACC-000214,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,910.0
-ACC-001246,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,889.0
-ACC-001013,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,885.5
-ACC-001300,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,861.0
-ACC-000838,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,840.0
-ACC-000372,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,822.5
-ACC-001310,Suporte Premium,550.0,Analytics,690.0,API e Integrações > Automação de Marketing,819.0
-ACC-000350,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000399,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000509,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000651,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000865,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000890,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000913,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000987,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001109,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001110,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001199,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001301,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001317,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001371,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001459,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001470,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001477,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001538,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-001557,Suporte Premium,550.0,Analytics,690.0,,490.0
-ACC-000652,Suporte Premium,550.0,Analytics,690.0,,465.5
-ACC-000779,Suporte Premium,550.0,Analytics,690.0,,465.5
-ACC-001018,Suporte Premium,550.0,Analytics,690.0,,465.5
-ACC-000327,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-000346,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-000371,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-000672,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-001208,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-001448,Suporte Premium,550.0,Analytics,690.0,,441.0
-ACC-000136,Suporte Premium,550.0,Analytics,690.0,,416.5
-ACC-000556,Suporte Premium,550.0,Analytics,690.0,,416.5
-ACC-000989,Suporte Premium,550.0,Analytics,690.0,,416.5
-ACC-001297,Suporte Premium,550.0,Analytics,690.0,,416.5
-ACC-001414,Suporte Premium,550.0,Analytics,690.0,,416.5
-ACC-001435,Suporte Premium,550.0,Analytics,690.0,,416.5
+ACC-000311,Automação de Marketing,750.0,Analytics,690.0,,1518.0
+ACC-000417,Automação de Marketing,750.0,Analytics,690.0,,1516.5
+ACC-000976,Automação de Marketing,750.0,Analytics,690.0,,1516.5
+ACC-000654,Assistente IA,890.0,Automação de Marketing,750.0,Analytics > Assistente IA,1463.5
+ACC-001114,Automação de Marketing,750.0,Analytics,690.0,,1460.0
+ACC-000387,Analytics,690.0,Suporte Premium,550.0,,1380.0
+ACC-000753,Analytics,690.0,Suporte Premium,550.0,,1380.0
+ACC-000836,Analytics,690.0,Suporte Premium,550.0,,1380.0
+ACC-001536,Analytics,690.0,Suporte Premium,550.0,,1380.0
+ACC-001541,Analytics,690.0,Suporte Premium,550.0,,1380.0
+ACC-001381,Analytics,690.0,Suporte Premium,550.0,,1331.0
+ACC-000341,Analytics,690.0,Suporte Premium,550.0,,1306.5
+ACC-000291,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000335,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000475,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000479,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000504,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000536,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000570,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000623,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000673,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000739,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000782,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000787,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000854,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000911,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000916,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-000923,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001023,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001158,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001166,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001169,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001177,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001250,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001279,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001284,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001309,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001332,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001375,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001385,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001388,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001395,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001431,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001442,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001498,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001550,Analytics,690.0,Automação de Marketing,750.0,,1290.0
+ACC-001146,Analytics,690.0,Suporte Premium,550.0,,1246.5
+ACC-000422,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
+ACC-001062,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
+ACC-001081,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1240.0
+ACC-000243,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000392,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000645,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000758,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000777,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000813,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000831,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000859,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000863,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000919,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000977,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000998,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001029,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001107,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001108,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001197,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001247,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001380,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001406,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001409,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-001483,Analytics,690.0,Automação de Marketing,750.0,,1225.5
+ACC-000555,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1202.5
+ACC-001131,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1191.0
+ACC-000574,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1180.0
+ACC-000724,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1180.0
+ACC-000015,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-000147,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-000655,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-000756,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-000874,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001212,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001270,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001290,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001348,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001389,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-001479,Analytics,690.0,Automação de Marketing,750.0,,1161.0
+ACC-000426,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1145.5
+ACC-000616,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1145.5
+ACC-000699,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1131.0
+ACC-001204,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1121.0
+ACC-000917,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1111.0
+ACC-000137,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000218,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000254,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000336,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000521,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000800,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-000867,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-001256,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-001304,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-001434,Analytics,690.0,Automação de Marketing,750.0,,1096.5
+ACC-001202,API e Integrações,420.0,Analytics,690.0,Automação de Marketing > API e Integrações,1078.5
+ACC-001367,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1076.5
+ACC-000757,Assistente IA,890.0,API e Integrações,420.0,Analytics > Assistente IA,1052.0
+ACC-000401,API e Integrações,420.0,Analytics,690.0,,1040.0
+ACC-000127,API e Integrações,420.0,Analytics,690.0,,1015.5
+ACC-000310,API e Integrações,420.0,Analytics,690.0,,1015.5
+ACC-000622,API e Integrações,420.0,Analytics,690.0,,991.0
+ACC-001121,API e Integrações,420.0,Analytics,690.0,,985.0
+ACC-001153,API e Integrações,420.0,Analytics,690.0,,985.0
+ACC-000754,API e Integrações,420.0,Analytics,690.0,,966.5
+ACC-001085,API e Integrações,420.0,Analytics,690.0,,957.5
+ACC-000718,API e Integrações,420.0,Analytics,690.0,,936.0
+ACC-000214,Automação de Marketing,750.0,Suporte Premium,550.0,,910.0
+ACC-001246,Automação de Marketing,750.0,Suporte Premium,550.0,,889.0
+ACC-001013,Automação de Marketing,750.0,Suporte Premium,550.0,,885.5
+ACC-001300,Automação de Marketing,750.0,Suporte Premium,550.0,,861.0
+ACC-000838,Automação de Marketing,750.0,Suporte Premium,550.0,,840.0
+ACC-000372,Automação de Marketing,750.0,Suporte Premium,550.0,,822.5
+ACC-001310,Automação de Marketing,750.0,Suporte Premium,550.0,,819.0
+ACC-000350,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000399,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000509,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000651,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000865,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000890,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000913,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000987,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001109,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001110,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001199,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001301,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001317,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001371,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001459,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001470,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001477,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001538,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-001557,Analytics,690.0,Automação de Marketing,750.0,,490.0
+ACC-000652,Analytics,690.0,Automação de Marketing,750.0,,465.5
+ACC-000779,Analytics,690.0,Automação de Marketing,750.0,,465.5
+ACC-001018,Analytics,690.0,Automação de Marketing,750.0,,465.5
+ACC-000327,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-000346,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-000371,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-000672,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-001208,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-001448,Analytics,690.0,Automação de Marketing,750.0,,441.0
+ACC-000136,Analytics,690.0,Automação de Marketing,750.0,,416.5
+ACC-000556,Analytics,690.0,Automação de Marketing,750.0,,416.5
+ACC-000989,Analytics,690.0,Automação de Marketing,750.0,,416.5
+ACC-001297,Analytics,690.0,Automação de Marketing,750.0,,416.5
+ACC-001414,Analytics,690.0,Automação de Marketing,750.0,,416.5
+ACC-001435,Analytics,690.0,Automação de Marketing,750.0,,416.5
