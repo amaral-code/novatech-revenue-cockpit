@@ -11,7 +11,7 @@ from cockpit.contratos import RAIZ, Carga, carregar, pasta_modelos
 
 CRM = RAIZ / "dados" / "crm"
 DATA_REF = date(2026, 11, 30)  # último dia do gerador
-PARADO_DIAS = 60  # o projeto 14 avisa que o score perde valor depois disso
+PARADO_DIAS = 60  # coluna informativa: desde o lead scoring v1.1.0, o score já desconta o tempo aberto
 ETAPAS = ["Qualificação", "Descoberta", "Proposta", "Negociação"]
 
 
@@ -146,15 +146,19 @@ def visao_geral(u: Usuario, filtro: Filtro = Filtro(), hoje: date | None = None)
 
 
 def atencao(u: Usuario, filtro: Filtro = Filtro(), hoje: date | None = None) -> pd.DataFrame:
-    """Por vendedor: pipeline ponderado, leads quentes parados e receita mensal em risco."""
+    """Por vendedor: leads quentes na fila, pipeline ponderado e receita mensal em risco.
+
+    Até o lead scoring v1.0.0, a 1ª chave era "quentes parados". Na v1.1.0 o score desconta o tempo aberto, e nenhum
+    Quente passa de 60 dias: a chave ficou 0 para os 15 vendedores. Agora é o número de Quentes na fila.
+    """
     cg = cargas(hoje)
     base = aplicar_escopo(reps(), u, filtro)[["rep_id", "vendedor", "regiao"]].set_index("rep_id")
     base["pipeline_ponderado"] = aplicar_escopo(oportunidades(), u, filtro).groupby("rep_id").ponderado.sum()
     ordem = ["pipeline_ponderado"]
     if cg["leads"].ok:
         ld = aplicar_escopo(leads(cg["leads"]), u, filtro)
-        base["quentes_parados"] = ld[(ld.faixa == "Quente") & ld.parado].groupby("rep_id").size()
-        ordem = ["quentes_parados", *ordem]
+        base["quentes"] = ld[ld.faixa == "Quente"].groupby("rep_id").size()
+        ordem = ["quentes", *ordem]
     rk = aplicar_escopo(risco(cg["churn"]), u, filtro)
     if not rk.empty:
         base["mrr_em_risco"] = rk[rk.Contatar == "sim"].groupby("rep_id").MRR.sum()

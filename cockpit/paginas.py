@@ -56,7 +56,7 @@ def visao_geral() -> None:
     if "leads" in v:
         ld = v["leads"]
         c3.metric("Leads quentes", ld["quentes"], help="Faixa Quente do lead scoring (projeto 14)")
-        c3.caption(f"{ld['parados']} parados há mais de {D.PARADO_DIAS} dias")
+        c3.caption(f"de {ld['abertos']} abertos · o score já desconta o tempo parado")
     else:
         c3.error("Score dos leads indisponível")
     c4, c5, _ = st.columns(3)
@@ -75,11 +75,11 @@ def visao_geral() -> None:
     st.subheader("Quem precisa de atenção")
     a = v["atencao"]
     st.dataframe(a.rename(columns={"vendedor": "Vendedor", "regiao": "Região", "pipeline_ponderado": "Pipeline ponderado",
-                                   "quentes_parados": "Quentes parados", "mrr_em_risco": "MRR em risco"}).drop(columns="rep_id"),
+                                   "quentes": "Leads quentes", "mrr_em_risco": "MRR em risco"}).drop(columns="rep_id"),
                  hide_index=True, width="stretch",
                  column_config={"Pipeline ponderado": st.column_config.NumberColumn("Pipeline ponderado (R$)", format="localized"),
                                 "MRR em risco": st.column_config.NumberColumn("MRR em risco (R$)", format="localized")})
-    st.caption("Ordem: mais leads quentes parados primeiro; no empate, menos pipeline ponderado.")
+    st.caption("Ordem: mais leads quentes na fila primeiro; no empate, menos pipeline ponderado.")
     for c in v["cargas"].values():
         if not c.ok or c.velho:
             selo(c)
@@ -146,7 +146,7 @@ def leads() -> None:
         return
     faixas = st.segmented_control("Faixa", ["Quente", "Morno", "Frio"], default="Quente", selection_mode="single") or "Quente"
     t = ld[ld.faixa == faixas]
-    st.caption(f"{len(t)} leads · {int(t.parado.sum())} abertos há mais de {D.PARADO_DIAS} dias (o score vale menos)")
+    st.caption(f"{len(t)} leads · {int(t.parado.sum())} abertos há mais de {D.PARADO_DIAS} dias (o score já desconta)")
     st.dataframe(t[["score", "company", "vendedor", "regiao", "dias_aberto", "parado", "motivos"]], hide_index=True,
                  width="stretch",
                  column_config={"score": st.column_config.ProgressColumn("score", min_value=0, max_value=100, format="%d"),

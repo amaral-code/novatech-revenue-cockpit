@@ -75,7 +75,6 @@ def test_sem_o_score_a_visao_geral_avisa_em_vez_de_mostrar_zero(tmp_path, monkey
     assert any("Score dos leads indisponível" in e.value for e in at.error)
 
 
-@pytest.mark.xfail(strict=True, reason="achado: com o lead scoring v1.1.0, nenhum Quente fica parado")
 def test_ordem_de_atencao_ainda_separa_vendedores():
     a = D.atencao(USUARIOS["diretoria"])
     assert a.filter(like="quentes").iloc[:, 0].gt(0).any()
