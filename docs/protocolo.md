@@ -8,10 +8,10 @@ O cockpit não treina modelo. Ele junta, numa tela para a diretoria e numa tela 
 
 | Painel | Projeto | Release | Arquivo |
 | --- | --- | --- | --- |
-| Previsão do trimestre | [sales-forecasting](https://github.com/amaral-code/sales-forecasting) (16) | v1.0.0 | `proximo_trimestre.csv` |
-| Leads quentes | [lead-scoring-ml](https://github.com/amaral-code/lead-scoring-ml) (14) | v1.0.0 | `score_dos_leads.csv` |
-| Clientes em risco | [churn-prediction](https://github.com/amaral-code/churn-prediction) (15) | v1.0.0 | `lista_de_retencao.csv` |
-| Cross-sell | [cross-sell-recommender](https://github.com/amaral-code/cross-sell-recommender) (18) | v1.0.0 | `ofertas_por_cliente.csv` |
+| Previsão do trimestre | [sales-forecasting](https://github.com/amaral-code/sales-forecasting) (16) | v1.1.0 | `proximo_trimestre.csv` |
+| Leads quentes | [lead-scoring-ml](https://github.com/amaral-code/lead-scoring-ml) (14) | v1.1.0 | `score_dos_leads.csv` |
+| Clientes em risco | [churn-prediction](https://github.com/amaral-code/churn-prediction) (15) | v1.1.0 | `lista_de_retencao.csv` |
+| Cross-sell | [cross-sell-recommender](https://github.com/amaral-code/cross-sell-recommender) (18) | v1.1.0 | `ofertas_por_cliente.csv` |
 
 O pipeline e os donos de cada conta e de cada lead vêm do gerador (projeto 01), sem dado pessoal (`cockpit/crm.py`): 94 oportunidades abertas, 1.653 contas, 697 leads abertos e 15 vendedores.
 
@@ -46,8 +46,9 @@ O pipeline e os donos de cada conta e de cada lead vêm do gerador (projeto 01),
 
 ## Desvios
 
-1. **Pergunta 3, "leads sem dono".** Os 697 leads abertos têm dono no gerador, então "sem dono" daria sempre 0. O card mostra os leads quentes e quantos estão **parados** há mais de 60 dias (21 de 89).
+1. **Pergunta 3, "leads sem dono".** Os 697 leads abertos têm dono no gerador, então "sem dono" daria sempre 0. O card mostrava os leads quentes e quantos estão **parados** há mais de 60 dias (21 de 89, com o lead scoring v1.0.0). Na v1.1.0 o score desconta o tempo aberto: são 20 Quentes, nenhum parado, e o card mostra os Quentes de todos os abertos.
 2. **Falha "coluna renomeada" e "valor alterado".** No experimento, os dois são barrados pelo hash, antes de o app olhar as colunas. A checagem de colunas e de faixas é testada à parte, com o hash recalculado (`tests/test_contratos.py`), para provar que ela também segura o erro.
 3. **Achado do experimento de falhas, corrigido.** Com o arquivo do score estragado, a visão geral mostrava **"Leads quentes: 0"** em vez de avisar. O commit `eba08be` registra o achado; o seguinte troca o card por um aviso e acrescenta um teste. Depois disso, nenhum dos 7 cenários mostra número falso.
 4. **Usuários por variável de ambiente.** O protocolo previa só `st.secrets`. O Streamlit não lê secrets do ambiente, e no container eles chegam pelo Secrets Manager. Por isso o app aceita também `COCKPIT_USUARIOS`, no mesmo formato.
 5. **O tempo medido é o do servidor.** O AppTest roda o script inteiro, mas não mede a rede nem a renderização no navegador. No uso real, a tela demora mais do que os 0,58 s do pior p95.
+5. **Troca para a v1.1.0 dos 4 modelos.** A ordem de atenção usava "quentes parados" como 1ª chave, e ela ficou 0 para os 15 vendedores. Um teste xfail estrito registrou o achado (`c24ebc9`); a chave passou a ser os Quentes na fila (`1cc4a8c`).

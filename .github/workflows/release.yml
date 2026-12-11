@@ -1,0 +1,37 @@
+name: release
+
+# CD: cada tag vX.Y.Z testa de novo, refaz as falhas provocadas e o tempo, e publica relatórios, contratos e infra.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check . && pytest -q -p no:warnings
+      - run: python -m experimentos.falhas && python -m experimentos.tempo
+      - run: |
+          python -c "
+          import pandas as pd
+          assert pd.read_csv('relatorio/falhas.csv').excecoes.sum() == 0
+          assert pd.read_csv('relatorio/tempo.csv').p95_s.max() < 1.5"
+      - run: docker build -t cockpit .
+      - run: zip -qr infra.zip infra -x "infra/.terraform/*" "infra/*.tfstate*" && zip -qr app.zip app.py cockpit config Dockerfile requirements.txt dados
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          arquivos="app.zip infra.zip relatorio/falhas.csv relatorio/tempo.csv cockpit/contratos.py docs/protocolo.md docs/decisoes.md docs/runbook.md"
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" $arquivos --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" $arquivos --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi

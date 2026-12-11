@@ -2,7 +2,7 @@
 
 ## 1. O cockpit consome releases, não treina modelos
 
-**Contexto.** Cada modelo já tem repositório, protocolo, testes e uma release v1.0.0 com o arquivo de entrega.
+**Contexto.** Cada modelo já tem repositório, protocolo, testes e uma release com o arquivo de entrega (fixadas na v1.0.0 e, desde 11/12/2026, na v1.1.0).
 
 **Decisão.** O cockpit baixa o arquivo de uma versão fixa (`cockpit/contratos.py`), confere o hash SHA-256 e o formato, e só então usa. Trocar de versão é um PR que muda a versão e o hash, e passa pelos testes de contrato.
 
